@@ -1,0 +1,19 @@
+{
+  "story": "UNEXPECTED ITEM",
+  "slug": "02-unexpected-item",
+  "lines": [
+    {"id": "01-kiosk-unexpected-item-in-bagging-area", "character": "KIOSK", "voice": "af_nicole", "text": "UNEXPECTED ITEM IN BAGGING AREA.", "tts": "Unexpected item in bagging area.", "speed": 0.95},
+    {"id": "02-dev-its-a-cupcake", "character": "DEV", "voice": "am_echo", "text": "It's a cupcake."},
+    {"id": "03-kiosk-its-eleven-fifty-two", "character": "KIOSK", "voice": "af_nicole", "text": "It's eleven fifty-two.", "speed": 0.95},
+    {"id": "04-kiosk-one-candle", "character": "KIOSK", "voice": "af_nicole", "text": "One candle.", "speed": 0.95},
+    {"id": "05-dev-yep", "character": "DEV", "voice": "am_echo", "text": "Yep."},
+    {"id": "06-kiosk-todays-your-birthday", "character": "KIOSK", "voice": "af_nicole", "text": "Today's your birthday?", "speed": 0.95},
+    {"id": "07-dev-power-outage", "character": "DEV", "voice": "am_echo", "text": "Power outage."},
+    {"id": "08-kiosk-please-wait-for-assistance", "character": "KIOSK", "voice": "af_nicole", "text": "Please wait for assistance.", "speed": 0.95},
+    {"id": "09-dev-dont-call-the", "character": "DEV", "voice": "am_echo", "text": "No. No, no. Don't call the...", "speed": 1.05},
+    {"id": "10-brenda-i-need-to-see-id", "character": "BRENDA", "voice": "bf_emma", "text": "I need to see ID.", "tts": "I need to see I.D."},
+    {"id": "11-dev-for-a-cupcake", "character": "DEV", "voice": "am_echo", "text": "For a cupcake?"},
+    {"id": "12-brenda-price-check-on-dev", "character": "BRENDA", "voice": "bf_emma", "text": "Price check on Dev."},
+    {"id": "13-kiosk-unexpected-item", "character": "KIOSK", "voice": "af_nicole", "text": "Unexpected item.", "speed": 0.9}
+  ]
+}

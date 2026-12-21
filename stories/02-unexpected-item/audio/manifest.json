@@ -1,0 +1,121 @@
+{
+  "lines": [
+    {
+      "id": "01-kiosk-unexpected-item-in-bagging-area",
+      "character": "KIOSK",
+      "voice": "af_nicole",
+      "text": "UNEXPECTED ITEM IN BAGGING AREA.",
+      "tts": "Unexpected item in bagging area.",
+      "file": "audio/01-kiosk-unexpected-item-in-bagging-area.wav",
+      "duration": 3.029
+    },
+    {
+      "id": "02-dev-its-a-cupcake",
+      "character": "DEV",
+      "voice": "am_echo",
+      "text": "It's a cupcake.",
+      "tts": "It's a cupcake.",
+      "file": "audio/02-dev-its-a-cupcake.wav",
+      "duration": 1.451
+    },
+    {
+      "id": "03-kiosk-its-eleven-fifty-two",
+      "character": "KIOSK",
+      "voice": "af_nicole",
+      "text": "It's eleven fifty-two.",
+      "tts": "It's eleven fifty-two.",
+      "file": "audio/03-kiosk-its-eleven-fifty-two.wav",
+      "duration": 1.707
+    },
+    {
+      "id": "04-kiosk-one-candle",
+      "character": "KIOSK",
+      "voice": "af_nicole",
+      "text": "One candle.",
+      "tts": "One candle.",
+      "file": "audio/04-kiosk-one-candle.wav",
+      "duration": 1.323
+    },
+    {
+      "id": "05-dev-yep",
+      "character": "DEV",
+      "voice": "am_echo",
+      "text": "Yep.",
+      "tts": "Yep.",
+      "file": "audio/05-dev-yep.wav",
+      "duration": 0.747
+    },
+    {
+      "id": "06-kiosk-todays-your-birthday",
+      "character": "KIOSK",
+      "voice": "af_nicole",
+      "text": "Today's your birthday?",
+      "tts": "Today's your birthday?",
+      "file": "audio/06-kiosk-todays-your-birthday.wav",
+      "duration": 1.643
+    },
+    {
+      "id": "07-dev-power-outage",
+      "character": "DEV",
+      "voice": "am_echo",
+      "text": "Power outage.",
+      "tts": "Power outage.",
+      "file": "audio/07-dev-power-outage.wav",
+      "duration": 1.323
+    },
+    {
+      "id": "08-kiosk-please-wait-for-assistance",
+      "character": "KIOSK",
+      "voice": "af_nicole",
+      "text": "Please wait for assistance.",
+      "tts": "Please wait for assistance.",
+      "file": "audio/08-kiosk-please-wait-for-assistance.wav",
+      "duration": 2.133
+    },
+    {
+      "id": "09-dev-dont-call-the",
+      "character": "DEV",
+      "voice": "am_echo",
+      "text": "No. No, no. Don't call the...",
+      "tts": "No. No, no. Don't call the...",
+      "file": "audio/09-dev-dont-call-the.wav",
+      "duration": 2.091
+    },
+    {
+      "id": "10-brenda-i-need-to-see-id",
+      "character": "BRENDA",
+      "voice": "bf_emma",
+      "text": "I need to see ID.",
+      "tts": "I need to see I.D.",
+      "file": "audio/10-brenda-i-need-to-see-id.wav",
+      "duration": 1.621
+    },
+    {
+      "id": "11-dev-for-a-cupcake",
+      "character": "DEV",
+      "voice": "am_echo",
+      "text": "For a cupcake?",
+      "tts": "For a cupcake?",
+      "file": "audio/11-dev-for-a-cupcake.wav",
+      "duration": 1.408
+    },
+    {
+      "id": "12-brenda-price-check-on-dev",
+      "character": "BRENDA",
+      "voice": "bf_emma",
+      "text": "Price check on Dev.",
+      "tts": "Price check on Dev.",
+      "file": "audio/12-brenda-price-check-on-dev.wav",
+      "duration": 1.408
+    },
+    {
+      "id": "13-kiosk-unexpected-item",
+      "character": "KIOSK",
+      "voice": "af_nicole",
+      "text": "Unexpected item.",
+      "tts": "Unexpected item.",
+      "file": "audio/13-kiosk-unexpected-item.wav",
+      "duration": 1.557
+    }
+  ]
+}
