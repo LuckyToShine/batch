@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GET OUT · Assets & palette</title>
+  <link rel="stylesheet" href="../../styles/m3-tokens.css" />
+  <link rel="stylesheet" href="../../styles/preview.css" />
+  <style>
+    [data-theme="light"] { --story-accent: #4c4f9c; --on-story-accent: #ffffff; --story-container: #e0e0ff; --on-story-container: #14185a; --story-1: #ecebff; --story-2: #2a2552; --story-3: #8d4a72; --on-story-3: #ffffff; --story-4: #8ea4e0; --on-story-4: #141c40; --story-5: #d79a62; --on-story-5: #3b1f05; --story-6: #c9a43a; --on-story-6: #2c2300; --char-ghost: #4c4f9c; --on-char-ghost: #ffffff; --char-milo: #8d4a72; --on-char-milo: #ffffff; --char-friend: #2e6a66; --on-char-friend: #ffffff }
+    [data-theme="dark"]  { --story-accent: #bfc2ff; --on-story-accent: #1f2266; --story-container: #363a80; --on-story-container: #e0e0ff; --story-1: #d4d3f7; --story-2: #221d45; --story-3: #d98cb8; --on-story-3: #3a0f2c; --story-4: #7389c9; --on-story-4: #0d1433; --story-5: #e2ad7c; --on-story-5: #3b1f05; --story-6: #e0c065; --on-story-6: #2c2300; --char-ghost: #c4c6ff; --on-char-ghost: #1f2266; --char-milo: #ffb0d8; --on-char-milo: #4a1438; --char-friend: #8fd4cd; --on-char-friend: #00363a }
+    .asset figcaption .chips { margin-top: var(--m3-space-2); }
+  </style>
+</head>
+<body>
+  <header class="top-bar">
+    <a class="crumb" href="../../index.html">batch</a> <span>/</span> <b>GET OUT</b>
+    <span class="spacer"></span>
+    <div class="theme-toggle" role="group" aria-label="Theme">
+      <button data-set-theme="light" aria-pressed="true">Claro</button>
+      <button data-set-theme="dark" aria-pressed="false">Oscuro</button>
+    </div>
+  </header>
+  <main class="page">
+    <section class="hero">
+      <div>
+        <span class="eyebrow">Story 01</span>
+        <h1>GET OUT</h1>
+        <p class="riddle">The ghost thinks it wants an empty house. It has had one for 90 years.</p>
+      </div>
+      <svg class="shape-svg hero-shape" viewBox="0 0 100 100" data-shapes="arch,soft-burst,clamshell,heart" aria-label="Morph the ghost shape"><path/></svg>
+    </section>
+    <section class="section" id="palette"><h2>Palette <small>harmonized with #6750A4</small></h2>
+      <div class="swatches">
+        <button class="swatch" data-hex="#4c4f9c" data-var="--story-accent" style="--sw: var(--story-accent); --sw-on: var(--on-story-accent)">
+          <span class="fill">Aa <small>7.2:1</small></span>
+          <span class="meta"><b>Ghost glow</b><code>--story-accent</code><code>#4c4f9c / #bfc2ff</code>
+            <span class="contrast">7.23:1 / 8.37:1 with --on-story-accent</span><span class="contrast">Buttons, play buttons, badges, hero shape</span></span>
+        </button>
+        <button class="swatch" data-hex="#e0e0ff" data-var="--story-container" style="--sw: var(--story-container); --sw-on: var(--on-story-container)">
+          <span class="fill">Aa <small>7.8:1</small></span>
+          <span class="meta"><b>Haunted wall</b><code>--story-container</code><code>#e0e0ff / #363a80</code>
+            <span class="contrast">12.44:1 / 7.85:1 with --on-story-container</span><span class="contrast">Tonal cards, playing voice row</span></span>
+        </button>
+        <button class="swatch" data-hex="#ecebff" data-var="--story-1" style="--sw: var(--story-1); --sw-on: var(--story-2)">
+          <span class="fill">Aa <small>10.9:1</small></span>
+          <span class="meta"><b>Ectoplasm</b><code>--story-1</code><code>#ecebff / #d4d3f7</code>
+            <span class="contrast">12.05:1 / 10.87:1 with --story-2</span><span class="contrast">Ghost body (inflated and tiny)</span></span>
+        </button>
+        <button class="swatch" data-hex="#2a2552" data-var="--story-2" style="--sw: var(--story-2); --sw-on: var(--story-1)">
+          <span class="fill">Aa <small>10.9:1</small></span>
+          <span class="meta"><b>Ghost ink</b><code>--story-2</code><code>#2a2552 / #221d45</code>
+            <span class="contrast">12.05:1 / 10.87:1 with --story-1</span><span class="contrast">Ghost eyes, mouth, outlines</span></span>
+        </button>
+        <button class="swatch" data-hex="#8d4a72" data-var="--story-3" style="--sw: var(--story-3); --sw-on: var(--on-story-3)">
+          <span class="fill">Aa <small>6.3:1</small></span>
+          <span class="meta"><b>Parka</b><code>--story-3</code><code>#8d4a72 / #d98cb8</code>
+            <span class="contrast">6.26:1 / 6.53:1 with --on-story-3</span><span class="contrast">Milo&#x27;s winter coat, scarf</span></span>
+        </button>
+        <button class="swatch" data-hex="#8ea4e0" data-var="--story-4" style="--sw: var(--story-4); --sw-on: var(--on-story-4)">
+          <span class="fill">Aa <small>5.3:1</small></span>
+          <span class="meta"><b>Flannel</b><code>--story-4</code><code>#8ea4e0 / #7389c9</code>
+            <span class="contrast">6.72:1 / 5.28:1 with --on-story-4</span><span class="contrast">Milo&#x27;s pajamas, paper plate rim</span></span>
+        </button>
+        <button class="swatch" data-hex="#d79a62" data-var="--story-5" style="--sw: var(--story-5); --sw-on: var(--on-story-5)">
+          <span class="fill">Aa <small>6.3:1</small></span>
+          <span class="meta"><b>Cardboard</b><code>--story-5</code><code>#d79a62 / #e2ad7c</code>
+            <span class="contrast">6.28:1 / 7.59:1 with --on-story-5</span><span class="contrast">Cereal box, pizza box, Milo&#x27;s skin shadow</span></span>
+        </button>
+        <button class="swatch" data-hex="#c9a43a" data-var="--story-6" style="--sw: var(--story-6); --sw-on: var(--on-story-6)">
+          <span class="fill">Aa <small>6.6:1</small></span>
+          <span class="meta"><b>Brass key</b><code>--story-6</code><code>#c9a43a / #e0c065</code>
+            <span class="contrast">6.57:1 / 8.83:1 with --on-story-6</span><span class="contrast">Keys, pizza cheese, night badge stars</span></span>
+        </button>
+        <button class="swatch" data-hex="#4c4f9c" data-var="--char-ghost" style="--sw: var(--char-ghost); --sw-on: var(--on-char-ghost)">
+          <span class="fill">Aa <small>7.2:1</small></span>
+          <span class="meta"><b>GHOST</b><code>--char-ghost</code><code>#4c4f9c / #c4c6ff</code>
+            <span class="contrast">7.23:1 / 8.70:1 with --on-char-ghost</span><span class="contrast">GHOST voice badge</span></span>
+        </button>
+        <button class="swatch" data-hex="#8d4a72" data-var="--char-milo" style="--sw: var(--char-milo); --sw-on: var(--on-char-milo)">
+          <span class="fill">Aa <small>6.3:1</small></span>
+          <span class="meta"><b>MILO</b><code>--char-milo</code><code>#8d4a72 / #ffb0d8</code>
+            <span class="contrast">6.26:1 / 8.60:1 with --on-char-milo</span><span class="contrast">MILO voice badge</span></span>
+        </button>
+        <button class="swatch" data-hex="#2e6a66" data-var="--char-friend" style="--sw: var(--char-friend); --sw-on: var(--on-char-friend)">
+          <span class="fill">Aa <small>6.2:1</small></span>
+          <span class="meta"><b>FRIEND</b><code>--char-friend</code><code>#2e6a66 / #8fd4cd</code>
+            <span class="contrast">6.23:1 / 7.85:1 with --on-char-friend</span><span class="contrast">FRIEND voice badge</span></span>
+        </button>
+      </div>
+    </section>
+    <section class="section" id="assets"><h2>Assets</h2>
+      <div class="assets">
+      <figure class="asset">
+        <div class="stage">
+          <svg viewBox="0 0 260 220" role="img" aria-label="Giant ghost inflated against the ceiling, eyes furious, mouth wide open mid-shout">
+            <rect x="0" y="0" width="260" height="18" fill="var(--surface-container-highest)"/>
+            <line x1="0" y1="18" x2="260" y2="18" stroke="var(--outline-variant)" stroke-width="2"/>
+            <path d="M52 18l8 10l-4 8M206 18l-6 9l5 6" fill="none" stroke="var(--outline)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <g id="s01-ghost-big-arms" fill="var(--story-1)" stroke="var(--story-2)" stroke-width="3">
+              <ellipse cx="24" cy="112" rx="26" ry="13" transform="rotate(-28 24 112)"/>
+              <ellipse cx="236" cy="112" rx="26" ry="13" transform="rotate(28 236 112)"/>
+            </g>
+            <path id="s01-ghost-big-body" d="M30 18H230V158c0 18-10 30-25 30c-12 0-18-10-25-10c-8 0-14 12-25 12c-11 0-17-12-25-12c-8 0-14 12-25 12c-11 0-17-12-25-12c-8 0-14 12-25 12c-12 0-25-10-25-36Z" fill="var(--story-1)" stroke="var(--story-2)" stroke-width="3" stroke-linejoin="round"/>
+            <g fill="var(--story-2)">
+              <ellipse cx="98" cy="86" rx="15" ry="19"/>
+              <ellipse cx="162" cy="86" rx="15" ry="19"/>
+              <path d="M76 58l38 16l-3 8l-38-14Z"/>
+              <path d="M184 58l-38 16l3 8l38-14Z"/>
+              <ellipse cx="130" cy="140" rx="30" ry="24"/>
+            </g>
+            <circle cx="103" cy="81" r="4" fill="var(--story-1)"/>
+            <circle cx="157" cy="81" r="4" fill="var(--story-1)"/>
+            <ellipse cx="130" cy="154" rx="16" ry="8" fill="var(--story-3)"/>
+            <g fill="var(--story-3)" opacity="0.35">
+              <ellipse cx="70" cy="118" rx="14" ry="8"/>
+              <ellipse cx="190" cy="118" rx="14" ry="8"/>
+            </g>
+            <g stroke="var(--story-accent)" stroke-width="4" stroke-linecap="round">
+              <path d="M8 172l14-10M4 196l20-6M252 172l-14-10M256 196l-20-6"/>
+            </g>
+          </svg>
+        </div>
+        <figcaption><b>Ceiling ghost</b><span>Inflated: full 90-year volume, wall to wall</span></figcaption>
+      </figure>
+      <figure class="asset">
+        <div class="stage">
+          <svg viewBox="0 0 260 200" role="img" aria-label="Couch with a tiny shy ghost sitting on the cushion beside a pillow">
+            <line x1="0" y1="182" x2="260" y2="182" stroke="var(--outline-variant)" stroke-width="2"/>
+            <g fill="var(--story-2)">
+              <rect x="44" y="166" width="10" height="16" rx="3"/>
+              <rect x="206" y="166" width="10" height="16" rx="3"/>
+            </g>
+            <rect id="s01-couch-back" x="38" y="70" width="184" height="66" rx="24" fill="var(--story-container)" stroke="var(--story-accent)" stroke-width="3"/>
+            <rect x="44" y="124" width="172" height="44" rx="14" fill="var(--story-container)" stroke="var(--story-accent)" stroke-width="3"/>
+            <line x1="130" y1="126" x2="130" y2="146" stroke="var(--story-accent)" stroke-width="3" stroke-linecap="round"/>
+            <rect x="18" y="100" width="40" height="70" rx="18" fill="var(--story-accent)"/>
+            <rect x="202" y="100" width="40" height="70" rx="18" fill="var(--story-accent)"/>
+            <rect x="68" y="92" width="44" height="36" rx="12" fill="var(--story-3)" transform="rotate(-12 90 110)"/>
+            <path d="M80 100l20 18M100 98l-18 22" stroke="var(--on-story-3)" stroke-width="2" opacity="0.5" stroke-linecap="round" transform="rotate(-12 90 110)"/>
+            <path id="s01-ghost-tiny" d="M150 126c0-13 8-21 17-21s17 8 17 21v10q-2.8 4-5.7 0q-2.8-4-5.6 0q-2.9 4-5.7 0q-2.8-4-5.7 0q-2.8 4-5.6 0q-2.9-4-5.7 0Z" fill="var(--story-1)" stroke="var(--story-2)" stroke-width="2.5" stroke-linejoin="round"/>
+            <g fill="var(--story-2)">
+              <circle cx="162" cy="121" r="2.4"/>
+              <circle cx="172" cy="121" r="2.4"/>
+              <ellipse cx="167" cy="128" rx="2" ry="2.4"/>
+            </g>
+            <g fill="var(--story-3)" opacity="0.45">
+              <ellipse cx="157" cy="126" rx="3" ry="1.8"/>
+              <ellipse cx="177" cy="126" rx="3" ry="1.8"/>
+            </g>
+            <path d="M190 104q4-6 8 0M196 96q3-4 6 0" fill="none" stroke="var(--story-accent)" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <figcaption><b>Couch ghost</b><span>Tiny: deflated, sitting with company</span></figcaption>
+      </figure>
+      <figure class="asset">
+        <div class="stage">
+          <svg viewBox="0 0 200 240" role="img" aria-label="Milo in an open winter parka over striped pajamas and slippers, tired eyes, messy hair">
+            <line x1="20" y1="226" x2="180" y2="226" stroke="var(--outline-variant)" stroke-width="2"/>
+            <g fill="var(--story-4)">
+              <rect x="78" y="164" width="21" height="54" rx="8"/>
+              <rect x="101" y="164" width="21" height="54" rx="8"/>
+            </g>
+            <path d="M85 168v46M92 168v46M108 168v46M115 168v46" stroke="var(--on-story-4)" stroke-width="2" opacity="0.3"/>
+            <g fill="var(--story-2)">
+              <ellipse cx="86" cy="222" rx="16" ry="7"/>
+              <ellipse cx="114" cy="222" rx="16" ry="7"/>
+            </g>
+            <g fill="var(--story-3)">
+              <rect x="44" y="96" width="22" height="70" rx="11" transform="rotate(10 55 100)"/>
+              <rect x="134" y="96" width="22" height="70" rx="11" transform="rotate(-10 145 100)"/>
+            </g>
+            <g fill="color-mix(in srgb, var(--story-5) 50%, white)">
+              <circle cx="49" cy="168" r="9"/>
+              <circle cx="151" cy="168" r="9"/>
+            </g>
+            <path id="s01-milo-coat" d="M68 90Q100 78 132 90L148 178Q100 190 52 178Z" fill="var(--story-3)"/>
+            <path d="M92 94L108 94L113 182L87 182Z" fill="var(--story-4)"/>
+            <g fill="var(--on-story-4)" opacity="0.55">
+              <circle cx="100" cy="112" r="2.5"/>
+              <circle cx="100" cy="132" r="2.5"/>
+              <circle cx="100" cy="152" r="2.5"/>
+            </g>
+            <path d="M88 94L82 180M112 94L118 180" stroke="var(--on-story-3)" stroke-width="2" opacity="0.35"/>
+            <rect x="60" y="140" width="20" height="16" rx="4" fill="none" stroke="var(--on-story-3)" stroke-width="2" opacity="0.35"/>
+            <ellipse id="s01-milo-hood" cx="100" cy="88" rx="38" ry="13" fill="var(--story-1)" stroke="var(--story-2)" stroke-width="2"/>
+            <circle cx="100" cy="56" r="27" fill="color-mix(in srgb, var(--story-5) 50%, white)"/>
+            <path d="M72 54c-4-16 6-30 22-32c-2-6 8-8 12-2c6-6 16-2 14 6c10 2 14 14 8 26c-4-8-10-12-16-12c-4 6-12 8-18 6c-4 4-12 6-22 8Z" fill="var(--story-2)"/>
+            <g stroke="var(--story-2)" stroke-width="2.5" stroke-linecap="round" fill="none">
+              <path d="M84 57h10M106 57h10"/>
+              <path d="M86 63q4 3 8 0M106 63q4 3 8 0" opacity="0.5"/>
+              <path d="M94 72q6-3 12 1"/>
+            </g>
+          </svg>
+        </div>
+        <figcaption><b>Milo</b><span>Winter coat over pajamas: dressed for out, not ready</span></figcaption>
+      </figure>
+      <figure class="asset">
+        <div class="stage">
+          <svg viewBox="0 0 200 220" role="img" aria-label="Cereal box labelled LOOPS with a NO MILK sticker and dry loops spilled on the floor">
+            <line x1="10" y1="196" x2="190" y2="196" stroke="var(--outline-variant)" stroke-width="2"/>
+            <polygon points="50,24 72,10 172,10 150,24" fill="color-mix(in srgb, var(--story-5) 70%, white)"/>
+            <polygon points="150,24 172,10 172,182 150,196" fill="color-mix(in srgb, var(--story-5) 75%, black)"/>
+            <rect id="s01-cereal-front" x="50" y="24" width="100" height="172" rx="4" fill="var(--story-5)"/>
+            <rect x="60" y="38" width="80" height="32" rx="16" fill="var(--story-3)"/>
+            <text x="100" y="60" text-anchor="middle" fill="var(--on-story-3)" style="font: 800 17px var(--m3-font); letter-spacing: 0.06em">LOOPS</text>
+            <path d="M64 118h72a36 30 0 0 1-72 0Z" fill="var(--story-1)" stroke="var(--story-2)" stroke-width="2.5"/>
+            <g fill="none" stroke="var(--story-6)" stroke-width="5">
+              <circle cx="82" cy="112" r="6"/>
+              <circle cx="98" cy="108" r="6"/>
+              <circle cx="114" cy="112" r="6"/>
+              <circle cx="104" cy="100" r="6"/>
+            </g>
+            <circle cx="128" cy="168" r="16" fill="var(--story-6)"/>
+            <text x="128" y="166" text-anchor="middle" fill="var(--on-story-6)" style="font: 800 7px var(--m3-font)">NO</text>
+            <text x="128" y="174" text-anchor="middle" fill="var(--on-story-6)" style="font: 800 7px var(--m3-font)">MILK</text>
+            <g fill="none" stroke="var(--story-6)" stroke-width="4">
+              <circle cx="30" cy="190" r="5"/>
+              <circle cx="42" cy="184" r="5"/>
+              <circle cx="168" cy="190" r="5"/>
+              <circle cx="184" cy="186" r="5"/>
+            </g>
+          </svg>
+        </div>
+        <figcaption><b>Dry cereal box</b><span>Dinner, three weeks running</span></figcaption>
+      </figure>
+      <figure class="asset">
+        <div class="stage">
+          <svg viewBox="0 0 240 200" role="img" aria-label="Striped knit scarf draped beside a key ring with two brass keys and a tiny ghost fob">
+            <path id="s01-scarf" d="M24 62C74 18 140 104 196 50C214 90 192 130 206 172" fill="none" stroke="var(--story-3)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M24 62C74 18 140 104 196 50C214 90 192 130 206 172" fill="none" stroke="var(--story-1)" stroke-width="26" stroke-dasharray="7 21" opacity="0.8"/>
+            <path d="M196 182v10M203 184v10M210 184v10M217 182v10" stroke="var(--story-3)" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="70" cy="136" r="18" fill="none" stroke="var(--story-6)" stroke-width="5"/>
+            <g id="s01-key-a" fill="var(--story-6)" transform="rotate(18 90 146)">
+              <circle cx="96" cy="146" r="13"/>
+              <rect x="104" y="142" width="54" height="9" rx="3"/>
+              <path d="M136 151h6v8h-6ZM146 151h5v6h-5Z"/>
+            </g>
+            <circle cx="96" cy="146" r="4.5" fill="var(--surface-container-high)" transform="rotate(18 90 146)"/>
+            <g fill="color-mix(in srgb, var(--story-6) 75%, black)" transform="rotate(62 76 150)">
+              <circle cx="86" cy="150" r="11"/>
+              <rect x="92" y="146.5" width="44" height="8" rx="3"/>
+              <path d="M118 154.5h5v7h-5ZM127 154.5h4v5h-4Z"/>
+            </g>
+            <path d="M44 140c0-8 6-13 12-13s12 5 12 13v10q-2-3-4 0q-2 3-4 0q-2-3-4 0q-2 3-4 0q-2-3-4 0q-2 3-4 0Z" fill="var(--story-1)" stroke="var(--story-2)" stroke-width="2" transform="translate(-18 6)"/>
+            <g fill="var(--story-2)" transform="translate(-18 6)">
+              <circle cx="52" cy="139" r="1.7"/>
+              <circle cx="60" cy="139" r="1.7"/>
+            </g>
+          </svg>
+        </div>
+        <figcaption><b>Keys &amp; scarf</b><span>Handed over by the ghost, one at a time</span></figcaption>
+      </figure>
+      <figure class="asset">
+        <div class="stage">
+          <svg viewBox="0 0 260 210" role="img" aria-label="Open pizza box with one slice missing, and that slice on a fluted paper plate">
+            <polygon points="40,20 220,20 232,94 28,94" fill="color-mix(in srgb, var(--story-5) 70%, white)"/>
+            <polygon points="54,30 206,30 214,84 46,84" fill="none" stroke="var(--story-5)" stroke-width="2"/>
+            <circle cx="130" cy="57" r="18" fill="var(--story-3)"/>
+            <text x="130" y="61" text-anchor="middle" fill="var(--on-story-3)" style="font: 800 10px var(--m3-font)">PIZZA</text>
+            <polygon id="s01-pizza-tray" points="28,94 232,94 248,148 12,148" fill="color-mix(in srgb, var(--story-5) 85%, black)"/>
+            <ellipse cx="130" cy="121" rx="94" ry="21" fill="var(--story-6)" stroke="color-mix(in srgb, var(--story-5) 90%, black)" stroke-width="6"/>
+            <g fill="var(--story-3)">
+              <ellipse cx="86" cy="116" rx="9" ry="4"/>
+              <ellipse cx="120" cy="128" rx="9" ry="4"/>
+              <ellipse cx="150" cy="112" rx="9" ry="4"/>
+              <ellipse cx="66" cy="128" rx="9" ry="4"/>
+            </g>
+            <polygon points="130,121 228,121 214,139" fill="color-mix(in srgb, var(--story-5) 85%, black)"/>
+            <rect x="12" y="148" width="236" height="14" fill="var(--story-5)"/>
+            <ellipse cx="196" cy="184" rx="52" ry="15" fill="var(--story-1)" stroke="var(--story-4)" stroke-width="3" stroke-dasharray="3 3"/>
+            <ellipse cx="196" cy="184" rx="36" ry="9" fill="none" stroke="var(--story-4)" stroke-width="1.5" opacity="0.6"/>
+            <polygon points="170,182 222,176 204,192" fill="var(--story-6)"/>
+            <path d="M222 176L204 192" stroke="var(--story-5)" stroke-width="5" stroke-linecap="round"/>
+            <ellipse cx="196" cy="183" rx="4" ry="2.2" fill="var(--story-3)"/>
+          </svg>
+        </div>
+        <figcaption><b>Pizza box + paper plate</b><span>Night 3: dinner for two, one of them dead</span></figcaption>
+      </figure>
+      <figure class="asset">
+        <div class="stage">
+          <svg viewBox="0 0 260 200" role="img" aria-label="Three night badges: NIGHT 1 with a crescent moon, NIGHT 2 with a half moon, NIGHT 3 with a full moon">
+            <g id="s01-night-1">
+              <rect x="30" y="18" width="200" height="46" rx="23" fill="var(--story-2)"/>
+              <circle cx="56" cy="41" r="13" fill="var(--story-6)"/>
+              <circle cx="62" cy="36" r="12" fill="var(--story-2)"/>
+              <text x="140" y="48" text-anchor="middle" fill="var(--story-1)" style="font: 800 19px var(--m3-font); letter-spacing: 0.1em">NIGHT 1</text>
+            </g>
+            <g id="s01-night-2">
+              <rect x="30" y="77" width="200" height="46" rx="23" fill="var(--story-accent)"/>
+              <path d="M56 87a13 13 0 0 1 0 26Z" fill="var(--story-6)"/>
+              <circle cx="56" cy="100" r="13" fill="none" stroke="var(--story-6)" stroke-width="2"/>
+              <text x="140" y="107" text-anchor="middle" fill="var(--on-story-accent)" style="font: 800 19px var(--m3-font); letter-spacing: 0.1em">NIGHT 2</text>
+            </g>
+            <g id="s01-night-3">
+              <rect x="30" y="136" width="200" height="46" rx="23" fill="var(--story-container)" stroke="var(--story-accent)" stroke-width="2"/>
+              <circle cx="56" cy="159" r="13" fill="var(--story-6)"/>
+              <text x="140" y="166" text-anchor="middle" fill="var(--on-story-container)" style="font: 800 19px var(--m3-font); letter-spacing: 0.1em">NIGHT 3</text>
+            </g>
+          </svg>
+        </div>
+        <figcaption><b>Night badges</b><span>Crescent to full: the house fills up</span>
+          <div class="chips"><span class="chip filled">NIGHT 1</span><span class="chip filled">NIGHT 2</span><span class="chip filled">NIGHT 3</span></div></figcaption>
+      </figure>
+      </div>
+    </section>
+    <section class="section" id="voices"><h2>Voices <small>Kokoro-82M</small></h2>
+      <button class="btn tonal" data-play-all>Play all, then clap</button>
+      <div class="voices">
+        <div class="voice" style="--badge: var(--char-ghost); --badge-on: var(--on-char-ghost)">
+          <span class="badge">GHOST</span>
+          <div><q>GET. OUT.</q><span class="meta">am_onyx · 1.09 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play GHOST: GET. OUT."><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/01-ghost-get-out.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-milo); --badge-on: var(--on-char-milo)">
+          <span class="badge">MILO</span>
+          <div><q>Yeah. You&#x27;re right. I haven&#x27;t been out in three weeks.</q><span class="meta">am_michael · 3.03 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play MILO: Yeah. You&#x27;re right. I haven&#x27;t been out in three weeks."><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/02-milo-yeah-youre-right.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-ghost); --badge-on: var(--on-char-ghost)">
+          <span class="badge">GHOST</span>
+          <div><q>...What?</q><span class="meta">am_onyx · 0.65 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play GHOST: ...What?"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/03-ghost-what.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-milo); --badge-on: var(--on-char-milo)">
+          <span class="badge">MILO</span>
+          <div><q>What if I say something weird?</q><span class="meta">am_michael · 1.75 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play MILO: What if I say something weird?"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/04-milo-something-weird.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-ghost); --badge-on: var(--on-char-ghost)">
+          <span class="badge">GHOST</span>
+          <div><q>I&#x27;ve said two words in ninety years.</q><span class="meta">am_onyx · 2.82 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play GHOST: I&#x27;ve said two words in ninety years."><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/05-ghost-two-words.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-ghost); --badge-on: var(--on-char-ghost)">
+          <span class="badge">GHOST</span>
+          <div><q>Get out! Get out, your keys! Get out, it&#x27;s trivia!</q><span class="meta">am_onyx · 3.03 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play GHOST: Get out! Get out, your keys! Get out, it&#x27;s trivia!"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/06-ghost-your-keys.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-ghost); --badge-on: var(--on-char-ghost)">
+          <span class="badge">GHOST</span>
+          <div><q>Get out.</q><span class="meta">am_onyx · (quiet) · 1.02 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play GHOST: Get out."><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/07-ghost-get-out-quiet.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-ghost); --badge-on: var(--on-char-ghost)">
+          <span class="badge">GHOST</span>
+          <div><q>GET... in. Get in. You&#x27;re letting the heat out.</q><span class="meta">am_onyx · 2.86 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play GHOST: GET... in. Get in. You&#x27;re letting the heat out."><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/08-ghost-get-in.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-friend); --badge-on: var(--on-char-friend)">
+          <span class="badge">FRIEND</span>
+          <div><q>Is that your roommate?</q><span class="meta">af_sky · 1.43 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play FRIEND: Is that your roommate?"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/09-friend-roommate.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-milo); --badge-on: var(--on-char-milo)">
+          <span class="badge">MILO</span>
+          <div><q>Yeah.</q><span class="meta">am_michael · 0.68 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play MILO: Yeah."><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/10-milo-yeah.wav"></audio>
+        </div>
+      </div>
+    </section>
+    <footer class="bravo-credit" id="credit">
+      <svg class="shape-svg burst" viewBox="0 0 100 100" data-shapes="soft-burst,sided-cookie12,burst,flower" aria-label="Clap burst"><path/></svg>
+      <div>
+        <h2>Bravo!</h2>
+        <p>Stories broken &amp; written with the <code>bravo</code> skill.</p>
+        <button class="btn" data-clap>Play Bravo Clap</button>
+        <p class="bbc-note">Clap: BBC Sound Effects (<a href="https://sound-effects.bbcrewind.co.uk/">sound-effects.bbcrewind.co.uk</a>),
+          RemArc licence, kept local and never redistributed here; this public copy plays a synthetic FFmpeg applause.
+          See <a href="../../assets/audio/BBC-CLAP-ATTRIBUTION.md">BBC-CLAP-ATTRIBUTION.md</a>.</p>
+      </div>
+      <audio id="bravo-clap" preload="auto">
+        <source src="../../assets/audio/clap-final.wav" type="audio/wav" />
+        <source src="../../assets/audio/clap-preview.wav" type="audio/wav" />
+      </audio>
+    </footer>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/MorphSVGPlugin.min.js"></script>
+  <script src="../../assets/m3/lib/m3-shapes.js"></script>
+  <script src="../../scripts/preview.js"></script>
+</body>
+</html>

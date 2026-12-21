@@ -1,0 +1,161 @@
+{
+  "story": "GET OUT",
+  "slug": "01-get-out",
+  "seed": "#6750A4",
+  "tokens": [
+    {
+      "name": "Ghost glow",
+      "var": "--story-accent",
+      "light": "#4c4f9c",
+      "dark": "#bfc2ff",
+      "on": "--on-story-accent",
+      "on_light": "#ffffff",
+      "on_dark": "#1f2266",
+      "contrast": {
+        "light": "7.23:1 #ffffff on #4c4f9c",
+        "dark": "8.37:1 #1f2266 on #bfc2ff"
+      },
+      "use": "Buttons, play buttons, badges, hero shape"
+    },
+    {
+      "name": "Haunted wall",
+      "var": "--story-container",
+      "light": "#e0e0ff",
+      "dark": "#363a80",
+      "on": "--on-story-container",
+      "on_light": "#14185a",
+      "on_dark": "#e0e0ff",
+      "contrast": {
+        "light": "12.44:1 #14185a on #e0e0ff",
+        "dark": "7.85:1 #e0e0ff on #363a80"
+      },
+      "use": "Tonal cards, playing voice row"
+    },
+    {
+      "name": "Ectoplasm",
+      "var": "--story-1",
+      "light": "#ecebff",
+      "dark": "#d4d3f7",
+      "on": "--story-2",
+      "on_light": "#2a2552",
+      "on_dark": "#221d45",
+      "contrast": {
+        "light": "12.05:1 #2a2552 on #ecebff",
+        "dark": "10.87:1 #221d45 on #d4d3f7"
+      },
+      "use": "Ghost body (inflated and tiny)"
+    },
+    {
+      "name": "Ghost ink",
+      "var": "--story-2",
+      "light": "#2a2552",
+      "dark": "#221d45",
+      "on": "--story-1",
+      "on_light": "#ecebff",
+      "on_dark": "#d4d3f7",
+      "contrast": {
+        "light": "12.05:1 #ecebff on #2a2552",
+        "dark": "10.87:1 #d4d3f7 on #221d45"
+      },
+      "use": "Ghost eyes, mouth, outlines"
+    },
+    {
+      "name": "Parka",
+      "var": "--story-3",
+      "light": "#8d4a72",
+      "dark": "#d98cb8",
+      "on": "--on-story-3",
+      "on_light": "#ffffff",
+      "on_dark": "#3a0f2c",
+      "contrast": {
+        "light": "6.26:1 #ffffff on #8d4a72",
+        "dark": "6.53:1 #3a0f2c on #d98cb8"
+      },
+      "use": "Milo's winter coat, scarf"
+    },
+    {
+      "name": "Flannel",
+      "var": "--story-4",
+      "light": "#8ea4e0",
+      "dark": "#7389c9",
+      "on": "--on-story-4",
+      "on_light": "#141c40",
+      "on_dark": "#0d1433",
+      "contrast": {
+        "light": "6.72:1 #141c40 on #8ea4e0",
+        "dark": "5.28:1 #0d1433 on #7389c9"
+      },
+      "use": "Milo's pajamas, paper plate rim"
+    },
+    {
+      "name": "Cardboard",
+      "var": "--story-5",
+      "light": "#d79a62",
+      "dark": "#e2ad7c",
+      "on": "--on-story-5",
+      "on_light": "#3b1f05",
+      "on_dark": "#3b1f05",
+      "contrast": {
+        "light": "6.28:1 #3b1f05 on #d79a62",
+        "dark": "7.59:1 #3b1f05 on #e2ad7c"
+      },
+      "use": "Cereal box, pizza box, Milo's skin shadow"
+    },
+    {
+      "name": "Brass key",
+      "var": "--story-6",
+      "light": "#c9a43a",
+      "dark": "#e0c065",
+      "on": "--on-story-6",
+      "on_light": "#2c2300",
+      "on_dark": "#2c2300",
+      "contrast": {
+        "light": "6.57:1 #2c2300 on #c9a43a",
+        "dark": "8.83:1 #2c2300 on #e0c065"
+      },
+      "use": "Keys, pizza cheese, night badge stars"
+    },
+    {
+      "name": "GHOST",
+      "var": "--char-ghost",
+      "light": "#4c4f9c",
+      "dark": "#c4c6ff",
+      "on": "--on-char-ghost",
+      "on_light": "#ffffff",
+      "on_dark": "#1f2266",
+      "contrast": {
+        "light": "7.23:1 #ffffff on #4c4f9c",
+        "dark": "8.70:1 #1f2266 on #c4c6ff"
+      },
+      "use": "GHOST voice badge"
+    },
+    {
+      "name": "MILO",
+      "var": "--char-milo",
+      "light": "#8d4a72",
+      "dark": "#ffb0d8",
+      "on": "--on-char-milo",
+      "on_light": "#ffffff",
+      "on_dark": "#4a1438",
+      "contrast": {
+        "light": "6.26:1 #ffffff on #8d4a72",
+        "dark": "8.60:1 #4a1438 on #ffb0d8"
+      },
+      "use": "MILO voice badge"
+    },
+    {
+      "name": "FRIEND",
+      "var": "--char-friend",
+      "light": "#2e6a66",
+      "dark": "#8fd4cd",
+      "on": "--on-char-friend",
+      "on_light": "#ffffff",
+      "on_dark": "#00363a",
+      "contrast": {
+        "light": "6.23:1 #ffffff on #2e6a66",
+        "dark": "7.85:1 #00363a on #8fd4cd"
+      },
+      "use": "FRIEND voice badge"
+    }
+  ]
+}

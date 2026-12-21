@@ -1,0 +1,16 @@
+{
+  "story": "GET OUT",
+  "slug": "01-get-out",
+  "lines": [
+    {"id": "01-ghost-get-out", "character": "GHOST", "voice": "am_onyx", "text": "GET. OUT.", "tts": "Get. Out!", "speed": 0.85},
+    {"id": "02-milo-yeah-youre-right", "character": "MILO", "voice": "am_michael", "text": "Yeah. You're right. I haven't been out in three weeks.", "speed": 1.0},
+    {"id": "03-ghost-what", "character": "GHOST", "voice": "am_onyx", "text": "...What?", "tts": "What?", "speed": 0.9},
+    {"id": "04-milo-something-weird", "character": "MILO", "voice": "am_michael", "text": "What if I say something weird?", "speed": 1.0},
+    {"id": "05-ghost-two-words", "character": "GHOST", "voice": "am_onyx", "text": "I've said two words in ninety years.", "speed": 0.95},
+    {"id": "06-ghost-your-keys", "character": "GHOST", "voice": "am_onyx", "text": "Get out! Get out, your keys! Get out, it's trivia!", "speed": 1.05},
+    {"id": "07-ghost-get-out-quiet", "character": "GHOST", "voice": "am_onyx", "text": "Get out.", "speed": 0.85, "quiet": true},
+    {"id": "08-ghost-get-in", "character": "GHOST", "voice": "am_onyx", "text": "GET... in. Get in. You're letting the heat out.", "tts": "Get... in. Get in. You're letting the heat out.", "speed": 0.95},
+    {"id": "09-friend-roommate", "character": "FRIEND", "voice": "af_sky", "text": "Is that your roommate?", "speed": 1.0},
+    {"id": "10-milo-yeah", "character": "MILO", "voice": "am_michael", "text": "Yeah.", "speed": 1.0}
+  ]
+}
