@@ -1,0 +1,18 @@
+{"lines": [
+ {"id": "01-walt-scam-hello", "character": "WALT", "voice": "bm_george", "speed": 0.9, "text": "Scam! Hello!", "tts": "Scam! Hello!"},
+ {"id": "02-kyle-computer-virus", "character": "KYLE", "voice": "am_adam", "text": "Sir, your computer has a virus."},
+ {"id": "03-walt-is-it-eating", "character": "WALT", "voice": "bm_george", "speed": 0.9, "text": "Oh no. Is it eating?"},
+ {"id": "04-kyle-card-numbers", "character": "KYLE", "voice": "am_adam", "text": "I need the numbers on your card."},
+ {"id": "05-walt-my-glasses", "character": "WALT", "voice": "bm_george", "speed": 0.9, "text": "Let me get my glasses."},
+ {"id": "06-walt-two-cups-barley", "character": "WALT", "voice": "bm_george", "speed": 0.85, "text": "Okay. Two. Cups of barley.", "tts": "Okay. Two... cups of barley."},
+ {"id": "07-kyle-sir-the-card", "character": "KYLE", "voice": "am_adam", "text": "Sir. The card."},
+ {"id": "08-walt-ruths-card", "character": "WALT", "voice": "bm_george", "speed": 0.9, "text": "This is the card. It's Ruth's."},
+ {"id": "09-walt-do-you-have-a-pot", "character": "WALT", "voice": "bm_george", "speed": 0.9, "text": "Do you have a pot, Scam?"},
+ {"id": "10-kyle-what-size-pot", "character": "KYLE", "voice": "am_adam", "speed": 0.9, "text": "...What size pot?", "tts": "Hm. What size pot?"},
+ {"id": "11-walt-lemon-goes-last", "character": "WALT", "voice": "bm_george", "speed": 0.9, "text": "Lemon goes in last. People forget the lemon."},
+ {"id": "12-kyle-sir-your-computer", "character": "KYLE", "voice": "am_adam", "text": "Sir, your computer...", "tts": "Sir, your computer"},
+ {"id": "13-walt-did-you-do-lemon", "character": "WALT", "voice": "bm_george", "speed": 0.9, "text": "Did you do the lemon?"},
+ {"id": "14-kyle-i-did-the-lemon", "character": "KYLE", "voice": "am_adam", "speed": 0.92, "text": "I did the lemon."},
+ {"id": "15-walt-eat-scam", "character": "WALT", "voice": "bm_george", "speed": 0.85, "text": "Eat, Scam."},
+ {"id": "16-kyle-its-kyle", "character": "KYLE", "voice": "am_adam", "speed": 0.92, "text": "It's Kyle."}
+]}

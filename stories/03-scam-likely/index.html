@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SCAM LIKELY · Assets & palette</title>
+  <link rel="stylesheet" href="../../styles/m3-tokens.css" />
+  <link rel="stylesheet" href="../../styles/preview.css" />
+  <style>
+    [data-theme="light"] {
+      --story-accent: #8a3562; --on-story-accent: #ffffff;
+      --story-container: #ffd8e8; --on-story-container: #3a0b26;
+      --story-1: #f2c94c; --story-2: #d9b26f; --story-3: #f6ecd4;
+      --story-4: #4f7fb0; --story-5: #c8434f; --story-6: #3b2a33;
+      --char-walt: #6b4521; --on-char-walt: #ffffff;
+      --char-kyle: #2f5a8c; --on-char-kyle: #ffffff;
+      --s03-on-graphic: #ffffff; /* swatch label helper on --story-4/5 */
+    }
+    [data-theme="dark"] {
+      --story-accent: #ffb0d3; --on-story-accent: #3e0021;
+      --story-container: #6d2049; --on-story-container: #ffd8e8;
+      --story-1: #ffd966; --story-2: #c99a55; --story-3: #e9dcc0;
+      --story-4: #8bb4e3; --story-5: #ff8a8f; --story-6: #2a1d24;
+      --char-walt: #f2c38e; --on-char-walt: #3b2200;
+      --char-kyle: #a9c8ff; --on-char-kyle: #00315b;
+      --s03-on-graphic: #2a1d24;
+    }
+    /* SVG paint helpers, scoped to this story's assets */
+    .s03 .f1 { fill: var(--story-1); } .s03 .f2 { fill: var(--story-2); } .s03 .f3 { fill: var(--story-3); }
+    .s03 .f4 { fill: var(--story-4); } .s03 .f5 { fill: var(--story-5); } .s03 .f6 { fill: var(--story-6); }
+    .s03 .acc { fill: var(--story-accent); } .s03 .cont { fill: var(--story-container); }
+    .s03 .oncont { fill: var(--on-story-container); }
+    .s03 .walt { fill: var(--char-walt); } .s03 .kyle { fill: var(--char-kyle); } .s03 .onkyle { fill: var(--on-char-kyle); }
+    .s03 .skin { fill: color-mix(in srgb, var(--story-2) 45%, var(--story-3)); }
+    .s03 .shade { fill: var(--story-2); opacity: 0.55; }
+    .s03 .ln { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .s03 .k6 { stroke: var(--story-6); } .s03 .k2 { stroke: var(--story-2); } .s03 .k3 { stroke: var(--story-3); }
+    .s03 .k4 { stroke: var(--story-4); } .s03 .k5 { stroke: var(--story-5); } .s03 .ka { stroke: var(--story-accent); }
+    .s03 .steam { stroke: var(--outline); }
+    .s03 .rim { stroke: var(--outline); stroke-width: 2; }
+    .s03 text { font-family: var(--m3-font); }
+    .s03 .hand { font-family: "Segoe Script", "Bradley Hand", "Comic Sans MS", cursive; }
+    .asset figcaption .chips { margin-top: var(--m3-space-2); }
+  </style>
+</head>
+<body>
+  <header class="top-bar">
+    <a class="crumb" href="../../index.html">batch</a> <span>/</span> <b>SCAM LIKELY</b>
+    <span class="spacer"></span>
+    <div class="theme-toggle" role="group" aria-label="Theme">
+      <button data-set-theme="light" aria-pressed="true">Claro</button>
+      <button data-set-theme="dark" aria-pressed="false">Oscuro</button>
+    </div>
+  </header>
+  <main class="page">
+    <section class="hero">
+      <div>
+        <span class="eyebrow">Story 03</span>
+        <h1>SCAM LIKELY</h1>
+        <p class="riddle">Kyle needs a card number. Walt needs someone to cook with.</p>
+      </div>
+      <svg class="shape-svg hero-shape" viewBox="0 0 100 100" data-shapes="sided-cookie9,heart,soft-burst,circle" aria-label="Morph shape: cookie, heart, burst, bowl"><path/></svg>
+    </section>
+
+    <section class="section" id="palette"><h2>Palette</h2><div class="swatches">
+      <button class="swatch" data-hex="#8a3562" data-var="--story-accent" style="--sw: var(--story-accent); --sw-on: var(--on-story-accent)">
+        <span class="fill">Aa <small>7.6:1</small></span>
+        <span class="meta"><b>Caller berry</b><code>--story-accent</code><code>#8a3562 / #ffb0d3</code>
+          <span class="contrast">7.59:1 / 10.11:1 with --on-story-accent</span></span>
+      </button>
+      <button class="swatch" data-hex="#ffffff" data-var="--on-story-accent" style="--sw: var(--on-story-accent); --sw-on: var(--story-accent)">
+        <span class="fill">Aa <small>7.6:1</small></span>
+        <span class="meta"><b>On caller berry</b><code>--on-story-accent</code><code>#ffffff / #3e0021</code>
+          <span class="contrast">7.59:1 / 10.11:1 on --story-accent</span></span>
+      </button>
+      <button class="swatch" data-hex="#ffd8e8" data-var="--story-container" style="--sw: var(--story-container); --sw-on: var(--on-story-container)">
+        <span class="fill">Aa <small>12.9:1</small></span>
+        <span class="meta"><b>Phone glow</b><code>--story-container</code><code>#ffd8e8 / #6d2049</code>
+          <span class="contrast">12.93:1 / 8.31:1 with --on-story-container</span></span>
+      </button>
+      <button class="swatch" data-hex="#3a0b26" data-var="--on-story-container" style="--sw: var(--on-story-container); --sw-on: var(--story-container)">
+        <span class="fill">Aa <small>12.9:1</small></span>
+        <span class="meta"><b>On phone glow</b><code>--on-story-container</code><code>#3a0b26 / #ffd8e8</code>
+          <span class="contrast">12.93:1 / 8.31:1 on --story-container</span></span>
+      </button>
+      <button class="swatch" data-hex="#f2c94c" data-var="--story-1" style="--sw: var(--story-1); --sw-on: var(--story-6)">
+        <span class="fill">Aa <small>8.5:1</small></span>
+        <span class="meta"><b>Lemon</b><code>--story-1</code><code>#f2c94c / #ffd966</code>
+          <span class="contrast">8.46:1 / 11.83:1 with --story-6</span></span>
+      </button>
+      <button class="swatch" data-hex="#d9b26f" data-var="--story-2" style="--sw: var(--story-2); --sw-on: var(--story-6)">
+        <span class="fill">Aa <small>6.7:1</small></span>
+        <span class="meta"><b>Barley broth</b><code>--story-2</code><code>#d9b26f / #c99a55</code>
+          <span class="contrast">6.74:1 / 6.34:1 with --story-6</span></span>
+      </button>
+      <button class="swatch" data-hex="#f6ecd4" data-var="--story-3" style="--sw: var(--story-3); --sw-on: var(--story-6)">
+        <span class="fill">Aa <small>11.4:1</small></span>
+        <span class="meta"><b>Recipe card</b><code>--story-3</code><code>#f6ecd4 / #e9dcc0</code>
+          <span class="contrast">11.42:1 / 11.90:1 with --story-6</span></span>
+      </button>
+      <button class="swatch" data-hex="#4f7fb0" data-var="--story-4" style="--sw: var(--story-4); --sw-on: var(--s03-on-graphic)">
+        <span class="fill">Aa <small>4.2:1</small></span>
+        <span class="meta"><b>Headset blue</b><code>--story-4</code><code>#4f7fb0 / #8bb4e3</code>
+          <span class="contrast">4.20:1 (graphic) / 7.49:1 with ink</span></span>
+      </button>
+      <button class="swatch" data-hex="#c8434f" data-var="--story-5" style="--sw: var(--story-5); --sw-on: var(--s03-on-graphic)">
+        <span class="fill">Aa <small>4.8:1</small></span>
+        <span class="meta"><b>Scam red</b><code>--story-5</code><code>#c8434f / #ff8a8f</code>
+          <span class="contrast">4.80:1 white / 7.14:1 with ink</span></span>
+      </button>
+      <button class="swatch" data-hex="#3b2a33" data-var="--story-6" style="--sw: var(--story-6); --sw-on: var(--story-3)">
+        <span class="fill">Aa <small>11.4:1</small></span>
+        <span class="meta"><b>Kitchen ink</b><code>--story-6</code><code>#3b2a33 / #2a1d24</code>
+          <span class="contrast">11.42:1 / 11.90:1 with --story-3</span></span>
+      </button>
+      <button class="swatch" data-hex="#6b4521" data-var="--char-walt" style="--sw: var(--char-walt); --sw-on: var(--on-char-walt)">
+        <span class="fill">WALT <small>8.4:1</small></span>
+        <span class="meta"><b>Walt</b><code>--char-walt</code><code>#6b4521 / #f2c38e</code>
+          <span class="contrast">8.41:1 / 9.17:1 with --on-char-walt</span></span>
+      </button>
+      <button class="swatch" data-hex="#ffffff" data-var="--on-char-walt" style="--sw: var(--on-char-walt); --sw-on: var(--char-walt)">
+        <span class="fill">WALT <small>8.4:1</small></span>
+        <span class="meta"><b>On Walt</b><code>--on-char-walt</code><code>#ffffff / #3b2200</code>
+          <span class="contrast">8.41:1 / 9.17:1 on --char-walt</span></span>
+      </button>
+      <button class="swatch" data-hex="#2f5a8c" data-var="--char-kyle" style="--sw: var(--char-kyle); --sw-on: var(--on-char-kyle)">
+        <span class="fill">KYLE <small>7.1:1</small></span>
+        <span class="meta"><b>Kyle</b><code>--char-kyle</code><code>#2f5a8c / #a9c8ff</code>
+          <span class="contrast">7.09:1 / 7.79:1 with --on-char-kyle</span></span>
+      </button>
+      <button class="swatch" data-hex="#ffffff" data-var="--on-char-kyle" style="--sw: var(--on-char-kyle); --sw-on: var(--char-kyle)">
+        <span class="fill">KYLE <small>7.1:1</small></span>
+        <span class="meta"><b>On Kyle</b><code>--on-char-kyle</code><code>#ffffff / #00315b</code>
+          <span class="contrast">7.09:1 / 7.79:1 on --char-kyle</span></span>
+      </button>
+    </div></section>
+
+    <section class="section" id="assets"><h2>Assets</h2><div class="assets">
+
+      <figure class="asset"><div class="stage">
+        <svg class="s03" viewBox="0 0 220 240" role="img" aria-label="Phone ringing, caller ID reads SCAM LIKELY">
+          <g class="ln ka" stroke-width="3">
+            <path d="M44 70 q-10 14 0 28"/><path d="M34 62 q-16 22 0 44"/>
+            <path d="M176 70 q10 14 0 28"/><path d="M186 62 q16 22 0 44"/>
+          </g>
+          <rect class="f6 rim" x="55" y="8" width="110" height="224" rx="22"/>
+          <rect class="cont" x="62" y="18" width="96" height="204" rx="15"/>
+          <rect class="f6" x="96" y="23" width="28" height="6" rx="3"/>
+          <text class="oncont" x="110" y="46" font-size="8" text-anchor="middle" font-weight="600">Incoming call</text>
+          <circle class="f3" cx="110" cy="78" r="19" stroke="var(--story-5)" stroke-width="4"/>
+          <rect class="f6" x="107" y="64" width="6" height="18" rx="3"/>
+          <circle class="f6" cx="110" cy="89" r="3.5"/>
+          <text class="f5" x="110" y="124" font-size="21" font-weight="900" text-anchor="middle" letter-spacing="1">SCAM</text>
+          <text class="f5" x="110" y="146" font-size="17" font-weight="900" text-anchor="middle" letter-spacing="1">LIKELY</text>
+          <text class="oncont" x="110" y="163" font-size="8" text-anchor="middle" opacity="0.8">(555) 010-2047</text>
+          <circle class="f5" cx="85" cy="196" r="12"/>
+          <path class="f3" transform="translate(85 196) rotate(135) translate(-7 -7) scale(0.58)" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+          <circle class="f4" cx="135" cy="196" r="12"/>
+          <path class="f3" transform="translate(128 189) scale(0.58)" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+        </svg></div>
+        <figcaption><b>Caller ID: SCAM LIKELY</b><span>Ring 1. Walt picks up anyway.</span>
+          <div class="chips"><span class="chip"><span class="dot" style="color: var(--story-5)"></span>Spam risk</span></div></figcaption></figure>
+
+      <figure class="asset"><div class="stage">
+        <svg class="s03" viewBox="0 0 220 240" role="img" aria-label="Phone ringing, caller ID reads KYLE LIKELY, saved contact">
+          <g class="ln ka" stroke-width="3">
+            <path d="M44 70 q-10 14 0 28"/><path d="M176 70 q10 14 0 28"/>
+          </g>
+          <rect class="f6 rim" x="55" y="8" width="110" height="224" rx="22"/>
+          <rect class="cont" x="62" y="18" width="96" height="204" rx="15"/>
+          <rect class="f6" x="96" y="23" width="28" height="6" rx="3"/>
+          <text class="oncont" x="110" y="46" font-size="8" text-anchor="middle" font-weight="600">Incoming call</text>
+          <circle class="kyle" cx="110" cy="78" r="19"/>
+          <text class="onkyle" x="110" y="86" font-size="22" font-weight="800" text-anchor="middle">K</text>
+          <text class="kyle" x="110" y="124" font-size="21" font-weight="900" text-anchor="middle" letter-spacing="1">KYLE</text>
+          <text class="kyle" x="110" y="146" font-size="17" font-weight="900" text-anchor="middle" letter-spacing="1">LIKELY</text>
+          <rect class="f3" x="76" y="155" width="68" height="14" rx="7"/>
+          <path class="f2" d="M84 160 h12 a6 6 0 0 1 -12 0 z"/>
+          <text class="f6" x="116" y="165" font-size="7" font-weight="700" text-anchor="middle">Sundays</text>
+          <circle class="f5" cx="85" cy="196" r="12"/>
+          <path class="f3" transform="translate(85 196) rotate(135) translate(-7 -7) scale(0.58)" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+          <circle class="f4" cx="135" cy="196" r="14"/>
+          <path class="f3" transform="translate(128 189) scale(0.58)" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+        </svg></div>
+        <figcaption><b>Caller ID: KYLE LIKELY</b><span>Renamed by Walt. Saved contact.</span>
+          <div class="chips"><span class="chip filled">Saved contact</span></div></figcaption></figure>
+
+      <figure class="asset"><div class="stage">
+        <svg class="s03" viewBox="0 0 220 220" role="img" aria-label="Walt, 84, in a cardigan, reading glasses low on his nose">
+          <path class="walt" d="M36 220 C36 172 68 150 110 150 C152 150 184 172 184 220 Z"/>
+          <path class="f3" d="M94 151 L110 186 L126 151 Z"/>
+          <circle class="f3" cx="110" cy="198" r="3.5"/><circle class="f3" cx="110" cy="211" r="3.5"/>
+          <rect class="f2" x="140" y="180" width="22" height="20" rx="4"/>
+          <rect class="f5" x="146" y="168" width="3" height="16" rx="1.5"/>
+          <rect class="skin" x="98" y="128" width="24" height="28" rx="6"/>
+          <ellipse class="skin" cx="66" cy="98" rx="10" ry="14"/>
+          <ellipse class="skin" cx="154" cy="98" rx="10" ry="14"/>
+          <ellipse class="skin" cx="110" cy="92" rx="44" ry="50"/>
+          <ellipse class="f3" cx="70" cy="74" rx="9" ry="15" stroke="var(--outline)" stroke-width="1"/>
+          <ellipse class="f3" cx="150" cy="74" rx="9" ry="15" stroke="var(--outline)" stroke-width="1"/>
+          <g class="ln k3" stroke-width="3"><path d="M100 46 q4 -10 10 -4"/><path d="M112 44 q6 -9 11 0"/></g>
+          <g class="ln k6" stroke-width="2" opacity="0.35"><path d="M90 62 q20 -7 40 0"/><path d="M95 53 q15 -5 30 0"/><path d="M82 112 q4 8 0 14"/><path d="M138 112 q-4 8 0 14"/></g>
+          <path class="f6" opacity="0.55" d="M80 86 C82 76 96 74 104 80 C98 82 90 82 80 86 Z"/>
+          <path class="f6" opacity="0.55" d="M140 86 C138 76 124 74 116 80 C122 82 130 82 140 86 Z"/>
+          <g class="ln k6" stroke-width="3"><path d="M85 96 q7 -5 14 0"/><path d="M121 96 q7 -5 14 0"/></g>
+          <ellipse class="shade" cx="110" cy="112" rx="8" ry="10"/>
+          <circle class="f5" cx="84" cy="120" r="7" opacity="0.2"/><circle class="f5" cx="136" cy="120" r="7" opacity="0.2"/>
+          <g class="ln k6" stroke-width="3">
+            <rect x="80" y="104" width="25" height="17" rx="8" fill="var(--story-3)" fill-opacity="0.3"/>
+            <rect x="115" y="104" width="25" height="17" rx="8" fill="var(--story-3)" fill-opacity="0.3"/>
+            <path d="M105 110 q5 -4 10 0"/><path d="M80 108 L68 98"/><path d="M140 108 L152 98"/>
+          </g>
+          <path class="ln k6" stroke-width="3" d="M97 130 q13 9 26 0"/>
+        </svg></div>
+        <figcaption><b>Walt, 84</b><span>Reading glasses on, peering over them.</span>
+          <div class="chips"><span class="chip"><span class="dot" style="color: var(--char-walt)"></span>bm_george</span></div></figcaption></figure>
+
+      <figure class="asset"><div class="stage">
+        <svg class="s03" viewBox="0 0 240 200" role="img" aria-label="Ruth's handwritten barley soup recipe card, stained, lemon last underlined">
+          <g transform="rotate(-4 120 100)">
+            <rect class="f3" x="20" y="22" width="200" height="154" rx="6" stroke="var(--story-6)" stroke-width="1.5"/>
+            <path class="f2" opacity="0.55" d="M200 176 L220 156 L220 170 a6 6 0 0 1 -6 6 Z"/>
+            <path class="ln k5" stroke-width="2" d="M20 54 H220"/>
+            <g class="ln k4" stroke-width="1" opacity="0.5"><path d="M20 74 H220"/><path d="M20 92 H220"/><path d="M20 110 H220"/><path d="M20 128 H220"/><path d="M20 146 H220"/><path d="M20 164 H220"/></g>
+            <circle class="ln k2" cx="182" cy="124" r="19" stroke-width="5" opacity="0.6"/>
+            <path class="f2" opacity="0.45" d="M34 140 c8 -8 22 -4 20 6 c-2 10 -16 12 -22 6 c-4 -4 -2 -8 2 -12 Z"/>
+            <circle class="f2" cx="62" cy="158" r="3" opacity="0.5"/><circle class="f2" cx="70" cy="150" r="2" opacity="0.5"/>
+            <text class="f6 hand" x="30" y="47" font-size="16">Ruth's Barley Soup</text>
+            <g class="f6 hand" font-size="11">
+              <text x="32" y="71">2 cups barley</text>
+              <text x="32" y="89">1 onion, 2 carrots, celery</text>
+              <text x="32" y="107">6 cups broth, bay leaf</text>
+              <text x="32" y="125">simmer 1 hr, stir</text>
+              <text x="70" y="143" font-weight="700">LEMON goes in LAST!</text>
+              <text x="122" y="161" font-size="9">people forget</text>
+            </g>
+            <ellipse class="ln k5" cx="129" cy="139" rx="64" ry="11" stroke-width="2" transform="rotate(-2 129 139)"/>
+          </g>
+        </svg></div>
+        <figcaption><b>Ruth's recipe card</b><span>"This is the card." Broth rings, a thumb stain.</span></figcaption></figure>
+
+      <figure class="asset"><div class="stage">
+        <svg class="s03" viewBox="0 0 240 220" role="img" aria-label="Kyle in a call-centre headset, tired, with a cold cup of instant noodles">
+          <path class="kyle" d="M30 220 C30 176 56 158 95 158 C134 158 160 176 160 220 Z"/>
+          <path class="f3" d="M80 158 L95 178 L110 158 Z"/>
+          <rect class="skin" x="84" y="136" width="22" height="26" rx="6"/>
+          <ellipse class="skin" cx="95" cy="100" rx="40" ry="44"/>
+          <path class="f6" d="M55 96 C50 58 78 46 98 50 C120 44 142 60 136 94 C128 78 116 72 104 76 C92 68 74 74 66 90 Z"/>
+          <path class="ln k4" stroke-width="7" d="M53 102 C50 44 140 44 137 102"/>
+          <rect class="f4" x="45" y="88" width="15" height="28" rx="7"/>
+          <rect class="f4" x="130" y="88" width="15" height="28" rx="7"/>
+          <path class="ln k4" stroke-width="4" d="M53 114 C56 134 70 140 84 138"/>
+          <circle class="f6" cx="87" cy="138" r="5"/>
+          <g class="ln k6" stroke-width="3"><path d="M74 96 h12"/><path d="M104 96 h12"/></g>
+          <ellipse class="f6" cx="80" cy="101" rx="3.5" ry="2.5"/><ellipse class="f6" cx="110" cy="101" rx="3.5" ry="2.5"/>
+          <g class="ln k6" stroke-width="1.5" opacity="0.35"><path d="M74 108 q6 3 12 0"/><path d="M104 108 q6 3 12 0"/></g>
+          <path class="ln k6" stroke-width="3" d="M90 124 h14"/>
+          <rect class="f2" x="0" y="196" width="240" height="24" rx="4"/>
+          <path class="ln k2" stroke-width="3" d="M178 140 q4 -10 8 0 q4 -10 8 0 q4 -10 8 0"/>
+          <path class="f3" d="M172 140 L212 140 L206 196 L178 196 Z" stroke="var(--story-6)" stroke-width="2" stroke-linejoin="round"/>
+          <path class="f5" d="M173.6 158 L210.4 158 L209.1 174 L174.9 174 Z"/>
+          <rect class="f3" x="168" y="134" width="48" height="7" rx="3.5" stroke="var(--story-6)" stroke-width="2"/>
+          <path class="f3" d="M200 135 L214 116 L222 122 L210 136 Z" stroke="var(--story-6)" stroke-width="2" stroke-linejoin="round"/>
+          <g class="ln k6" stroke-width="3"><path d="M190 136 L198 104"/><path d="M194 106 L197 96"/><path d="M199 107 L202 97"/></g>
+        </svg></div>
+        <figcaption><b>Kyle, cold noodles</b><span>Headset on, cup gone cold. No steam.</span>
+          <div class="chips"><span class="chip"><span class="dot" style="color: var(--char-kyle)"></span>am_adam</span></div></figcaption></figure>
+
+      <figure class="asset"><div class="stage">
+        <svg class="s03" viewBox="0 0 240 220" role="img" aria-label="Kyle in his headset, smiling over a steaming bowl of barley soup with lemon">
+          <path class="kyle" d="M30 220 C30 176 56 158 95 158 C134 158 160 176 160 220 Z"/>
+          <path class="f3" d="M80 158 L95 178 L110 158 Z"/>
+          <rect class="skin" x="84" y="136" width="22" height="26" rx="6"/>
+          <ellipse class="skin" cx="95" cy="100" rx="40" ry="44"/>
+          <path class="f6" d="M55 96 C50 58 78 46 98 50 C120 44 142 60 136 94 C128 78 116 72 104 76 C92 68 74 74 66 90 Z"/>
+          <path class="ln k4" stroke-width="7" d="M53 102 C50 44 140 44 137 102"/>
+          <rect class="f4" x="45" y="88" width="15" height="28" rx="7"/>
+          <rect class="f4" x="130" y="88" width="15" height="28" rx="7"/>
+          <path class="ln k4" stroke-width="4" d="M53 114 C56 134 70 140 84 138"/>
+          <circle class="f6" cx="87" cy="138" r="5"/>
+          <g class="ln k6" stroke-width="3"><path d="M74 102 q6 -7 12 0"/><path d="M104 102 q6 -7 12 0"/></g>
+          <circle class="f5" cx="72" cy="114" r="6" opacity="0.25"/><circle class="f5" cx="118" cy="114" r="6" opacity="0.25"/>
+          <path class="f6" d="M84 118 q11 14 22 0 Z"/>
+          <rect class="f2" x="0" y="196" width="240" height="24" rx="4"/>
+          <g class="ln steam" stroke-width="3"><path d="M182 146 c-6 -9 6 -15 0 -24 c-6 -9 6 -15 0 -22"/><path d="M196 142 c-6 -9 6 -15 0 -24 c-6 -9 6 -15 0 -22"/><path d="M210 146 c-6 -9 6 -15 0 -24"/></g>
+          <path class="f3" d="M164 156 A32 32 0 0 0 228 156 Z" stroke="var(--story-6)" stroke-width="2" stroke-linejoin="round"/>
+          <ellipse class="f2" cx="196" cy="156" rx="31" ry="6"/>
+          <g class="f3"><circle cx="184" cy="156" r="2"/><circle cx="194" cy="154" r="2"/><circle cx="204" cy="157" r="2"/><circle cx="212" cy="155" r="2"/></g>
+          <rect class="f3" x="186" y="186" width="20" height="10" rx="3" stroke="var(--story-6)" stroke-width="2"/>
+          <path class="f1" d="M210 150 A10 10 0 0 0 230 150 Z" stroke="var(--story-6)" stroke-width="2" stroke-linejoin="round" transform="rotate(-20 220 150)"/>
+        </svg></div>
+        <figcaption><b>Kyle, hot soup</b><span>"I did the lemon." Same headset, steaming bowl.</span></figcaption></figure>
+
+      <figure class="asset"><div class="stage">
+        <svg class="s03" viewBox="0 0 200 200" role="img" aria-label="Lemon wedge with a seed and juice drops">
+          <g transform="rotate(-12 100 100)">
+            <path class="f1" d="M20 86 A80 80 0 0 0 180 86 Z" stroke="var(--story-6)" stroke-width="3" stroke-linejoin="round"/>
+            <path class="f3" d="M30 86 A70 70 0 0 0 170 86 Z"/>
+            <path class="f1" opacity="0.75" d="M36 86 A64 64 0 0 0 164 86 Z"/>
+            <g class="ln k3" stroke-width="4"><path d="M100 86 L155.4 118"/><path d="M100 86 L132 141.4"/><path d="M100 86 L100 150"/><path d="M100 86 L68 141.4"/><path d="M100 86 L44.6 118"/></g>
+            <path class="ln k6" stroke-width="3" d="M20 86 H180"/>
+            <ellipse class="f3" cx="116" cy="112" rx="4" ry="7" transform="rotate(-30 116 112)" stroke="var(--story-6)" stroke-width="1.5"/>
+          </g>
+          <g class="f1" stroke="var(--story-6)" stroke-width="2">
+            <path d="M70 40 c-6 9 -6 15 0 15 c6 0 6 -6 0 -15 Z"/>
+            <path d="M96 24 c-5 7 -5 12 0 12 c5 0 5 -5 0 -12 Z"/>
+            <path d="M124 44 c-4 6 -4 10 0 10 c4 0 4 -4 0 -10 Z"/>
+          </g>
+        </svg></div>
+        <figcaption><b>Lemon wedge</b><span>Goes in last. People forget the lemon.</span></figcaption></figure>
+
+      <figure class="asset"><div class="stage">
+        <svg class="s03" viewBox="0 0 260 200" role="img" aria-label="Table set for two with an empty chair, a steaming bowl, and a phone on speaker">
+          <rect class="f4" x="96" y="40" width="9" height="96" rx="4"/>
+          <rect class="f4" x="155" y="40" width="9" height="96" rx="4"/>
+          <rect class="f4" x="90" y="32" width="80" height="16" rx="8"/>
+          <rect class="f4" x="105" y="62" width="50" height="8" rx="4" opacity="0.75"/>
+          <rect class="f4" x="105" y="82" width="50" height="8" rx="4" opacity="0.75"/>
+          <g class="ln steam" stroke-width="2.5"><path d="M122 104 c-5 -7 5 -12 0 -19 c-5 -7 5 -12 0 -18"/><path d="M138 104 c-5 -7 5 -12 0 -19"/></g>
+          <path class="f3" d="M104 110 A26 20 0 0 0 156 110 Z" stroke="var(--story-6)" stroke-width="2" stroke-linejoin="round"/>
+          <ellipse class="f2" cx="130" cy="110" rx="25" ry="4"/>
+          <path class="f1" d="M146 108 A8 8 0 0 0 162 108 Z" stroke="var(--story-6)" stroke-width="1.5" stroke-linejoin="round" transform="rotate(-15 154 108)"/>
+          <path class="ln k6" stroke-width="3" d="M172 128 L180 102"/>
+          <ellipse class="f6" cx="181" cy="98" rx="4" ry="6" transform="rotate(18 181 98)"/>
+          <path class="f5" d="M66 130 L94 130 L80 114 Z"/>
+          <rect class="f6 rim" x="28" y="86" width="24" height="44" rx="4"/>
+          <rect class="cont" x="31" y="90" width="18" height="34" rx="2"/>
+          <text class="oncont" x="40" y="111" font-size="10" font-weight="800" text-anchor="middle">K</text>
+          <g class="ln ka" stroke-width="2.5"><path d="M57 98 q5 8 0 16"/><path d="M63 94 q9 12 0 24"/></g>
+          <rect class="f2" x="8" y="130" width="244" height="12" rx="6"/>
+          <rect class="f3" x="18" y="142" width="224" height="48" rx="4" stroke="var(--story-6)" stroke-width="1.5"/>
+          <g class="ln k5" stroke-width="3" opacity="0.4"><path d="M46 142 V190"/><path d="M82 142 V190"/><path d="M118 142 V190"/><path d="M154 142 V190"/><path d="M190 142 V190"/><path d="M226 142 V190"/><path d="M18 160 H242"/><path d="M18 176 H242"/></g>
+        </svg></div>
+        <figcaption><b>Ruth's chair</b><span>Place set, bowl hot, Kyle on speaker.</span></figcaption></figure>
+
+    </div></section>
+
+    <section class="section" id="voices"><h2>Voices <small>Kokoro-82M</small></h2>
+      <button class="btn tonal" data-play-all>Play all, then clap</button>
+      <div class="voices">
+        <div class="voice" style="--badge: var(--char-walt); --badge-on: var(--on-char-walt)">
+          <span class="badge">WALT</span>
+          <div><q>Scam! Hello!</q><span class="meta">bm_george · 1.51 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play WALT: Scam! Hello!"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/01-walt-scam-hello.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-kyle); --badge-on: var(--on-char-kyle)">
+          <span class="badge">KYLE</span>
+          <div><q>Sir, your computer has a virus.</q><span class="meta">am_adam · 1.77 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play KYLE: Sir, your computer has a virus."><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/02-kyle-computer-virus.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-walt); --badge-on: var(--on-char-walt)">
+          <span class="badge">WALT</span>
+          <div><q>Oh no. Is it eating?</q><span class="meta">bm_george · 1.92 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play WALT: Oh no. Is it eating?"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/03-walt-is-it-eating.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-kyle); --badge-on: var(--on-char-kyle)">
+          <span class="badge">KYLE</span>
+          <div><q>I need the numbers on your card.</q><span class="meta">am_adam · 1.66 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play KYLE: I need the numbers on your card."><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/04-kyle-card-numbers.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-walt); --badge-on: var(--on-char-walt)">
+          <span class="badge">WALT</span>
+          <div><q>Let me get my glasses.</q><span class="meta">bm_george · 1.79 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play WALT: Let me get my glasses."><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/05-walt-my-glasses.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-walt); --badge-on: var(--on-char-walt)">
+          <span class="badge">WALT</span>
+          <div><q>Okay. Two. Cups of barley.</q><span class="meta">bm_george · 2.56 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play WALT: Okay. Two. Cups of barley."><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/06-walt-two-cups-barley.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-kyle); --badge-on: var(--on-char-kyle)">
+          <span class="badge">KYLE</span>
+          <div><q>Sir. The card.</q><span class="meta">am_adam · 0.96 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play KYLE: Sir. The card."><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/07-kyle-sir-the-card.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-walt); --badge-on: var(--on-char-walt)">
+          <span class="badge">WALT</span>
+          <div><q>This is the card. It&#x27;s Ruth&#x27;s.</q><span class="meta">bm_george · 2.43 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play WALT: This is the card. It&#x27;s Ruth&#x27;s."><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/08-walt-ruths-card.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-walt); --badge-on: var(--on-char-walt)">
+          <span class="badge">WALT</span>
+          <div><q>Do you have a pot, Scam?</q><span class="meta">bm_george · 1.77 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play WALT: Do you have a pot, Scam?"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/09-walt-do-you-have-a-pot.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-kyle); --badge-on: var(--on-char-kyle)">
+          <span class="badge">KYLE</span>
+          <div><q>...What size pot?</q><span class="meta">am_adam · 1.75 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play KYLE: ...What size pot?"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/10-kyle-what-size-pot.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-walt); --badge-on: var(--on-char-walt)">
+          <span class="badge">WALT</span>
+          <div><q>Lemon goes in last. People forget the lemon.</q><span class="meta">bm_george · 3.50 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play WALT: Lemon goes in last. People forget the lemon."><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/11-walt-lemon-goes-last.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-kyle); --badge-on: var(--on-char-kyle)">
+          <span class="badge">KYLE</span>
+          <div><q>Sir, your computer...</q><span class="meta">am_adam · 1.09 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play KYLE: Sir, your computer..."><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/12-kyle-sir-your-computer.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-walt); --badge-on: var(--on-char-walt)">
+          <span class="badge">WALT</span>
+          <div><q>Did you do the lemon?</q><span class="meta">bm_george · 1.73 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play WALT: Did you do the lemon?"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/13-walt-did-you-do-lemon.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-kyle); --badge-on: var(--on-char-kyle)">
+          <span class="badge">KYLE</span>
+          <div><q>I did the lemon.</q><span class="meta">am_adam · 1.13 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play KYLE: I did the lemon."><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/14-kyle-i-did-the-lemon.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-walt); --badge-on: var(--on-char-walt)">
+          <span class="badge">WALT</span>
+          <div><q>Eat, Scam.</q><span class="meta">bm_george · 1.32 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play WALT: Eat, Scam."><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/15-walt-eat-scam.wav"></audio>
+        </div>
+        <div class="voice" style="--badge: var(--char-kyle); --badge-on: var(--on-char-kyle)">
+          <span class="badge">KYLE</span>
+          <div><q>It&#x27;s Kyle.</q><span class="meta">am_adam · 0.88 s</span><div class="progress"><i></i></div></div>
+          <button class="play" aria-label="Play KYLE: It&#x27;s Kyle."><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+          <audio preload="none" src="audio/16-kyle-its-kyle.wav"></audio>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bravo-credit" id="credit">
+      <svg class="shape-svg burst" viewBox="0 0 100 100" data-shapes="soft-burst,sided-cookie12,burst,flower" aria-label="Clap burst"><path/></svg>
+      <div>
+        <h2>Bravo!</h2>
+        <p>Stories broken &amp; written with the <code>bravo</code> skill.</p>
+        <button class="btn" data-clap>Play Bravo Clap</button>
+        <p class="bbc-note">Clap: BBC Sound Effects (<a href="https://sound-effects.bbcrewind.co.uk/">sound-effects.bbcrewind.co.uk</a>),
+          RemArc licence, kept local and never redistributed here; this public copy plays a synthetic FFmpeg applause.
+          See <a href="../../assets/audio/BBC-CLAP-ATTRIBUTION.md">BBC-CLAP-ATTRIBUTION.md</a>.</p>
+      </div>
+      <audio id="bravo-clap" preload="auto">
+        <source src="../../assets/audio/clap-final.wav" type="audio/wav" />
+        <source src="../../assets/audio/clap-preview.wav" type="audio/wav" />
+      </audio>
+    </footer>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/MorphSVGPlugin.min.js"></script>
+  <script src="../../assets/m3/lib/m3-shapes.js"></script>
+  <script src="../../scripts/preview.js"></script>
+</body>
+</html>
