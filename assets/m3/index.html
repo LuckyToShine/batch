@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kit M3 Expressive para HyperFrames</title>
+<meta name="claude:search" content="Galería de un kit de componentes Material 3 Expressive hechos con BeerCSS y animados con GSAP para hacer video con HyperFrames. Muestra seis previews en movimiento: botones píldora, chips, tarjetas, FAB, barras de progreso y formas que cambian, cada una en tema claro y oscuro con paleta morada #6750A4." />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/beercss@5.0.3/dist/cdn/beer.min.css" />
+<link rel="stylesheet" href="theme/m3-theme.css" />
+<link rel="stylesheet" href="theme/m3-masks.css" />
+<style>
+  :root { --font: "Google Sans Flex", sans-serif; --font-icon: "Material Symbols Rounded"; }
+  * { box-sizing: border-box; min-width: 0; }
+  body { margin: 0; font: 16px/1.55 var(--font); background: var(--background); color: var(--on-background); overflow-x: clip; }
+  main { max-width: 1240px; margin: 0 auto; padding: 40px 20px 64px; }
+  header { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 32px; align-items: center; margin-bottom: 40px; }
+  h1 { font-size: clamp(32px, 4.4vw, 52px); line-height: 1.05; font-weight: 750; font-stretch: 112%; margin: 0 0 16px; color: var(--on-background); }
+  header p { margin: 0 0 12px; max-width: 60ch; color: var(--on-surface-variant); }
+  .lead-frame { border-radius: 28px; overflow: hidden; box-shadow: var(--m3-elev); }
+  .pal { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .sw { display: flex; align-items: center; gap: 8px; padding: 6px 12px 6px 6px; border-radius: 999px; background: var(--surface-container-low); font-size: 13px; }
+  .sw b { width: 22px; height: 22px; border-radius: 50%; display: block; box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.08); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px; }
+  .tile { background: var(--surface-container-low); border-radius: 28px; overflow: hidden; display: flex; flex-direction: column; }
+  .frame { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #000; }
+  .frame iframe { position: absolute; top: 0; left: 0; width: 1920px; height: 1080px; border: 0; transform-origin: 0 0; pointer-events: none; }
+  .meta { padding: 16px 20px 20px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .meta h2 { font-size: 20px; line-height: 1.2; margin: 0; font-weight: 700; color: var(--on-background); }
+  .meta p { margin: 0; font-size: 15px; color: var(--on-surface-variant); }
+  .meta .row2 { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; padding-top: 10px; }
+  code { font-size: 13px; overflow-wrap: anywhere; color: var(--on-surface-variant); }
+  a.open { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 18px; border-radius: 999px; background: var(--primary); color: var(--on-primary); font-weight: 600; text-decoration: none; flex: none; }
+  a.open:focus-visible { outline: 3px solid var(--m3-icon); outline-offset: 2px; }
+  a.open i { font-size: 20px; }
+  .how { margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .how div { background: var(--surface-container-low); border-radius: 24px; padding: 20px; }
+  .how h3 { margin: 0 0 6px; font-size: 18px; color: var(--on-background); }
+  .how p { margin: 0; font-size: 15px; color: var(--on-surface-variant); }
+  .note { margin-top: 24px; font-size: 13px; color: var(--on-surface-variant); }
+  @media (max-width: 800px) { header { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body class="m3-light">
+<main>
+  <header>
+    <div>
+      <h1>Kit M3 Expressive para HyperFrames</h1>
+      <p>Seis componentes de BeerCSS 5.0.3 animados con GSAP, listos para tus composiciones de HyperFrames. Cada preview es una composición real de 1920×1080 y 6 segundos, con el tema claro a la izquierda y el oscuro a la derecha.</p>
+      <p>Paleta semilla #6750A4, tipografía Google Sans Flex e íconos Material Symbols Rounded, todo dentro del kit.</p>
+      <div class="pal" id="pal"></div>
+    </div>
+    <div class="lead-frame frame" data-src="previews/shapes.html"></div>
+  </header>
+
+  <section class="grid" id="grid"></section>
+
+  <section class="how">
+    <div><h3>Usar en una composición</h3><p>Copia el marcado de la preview, carga los mismos CSS y scripts, y llama a M3Motion.demo.chips(tl, clip, 0) o a las piezas sueltas (enter, press, select, progress, morph). Detalles en README.md.</p></div>
+    <div><h3>Claro u oscuro</h3><p>Pon la clase m3-light o m3-dark en el clip o en la raíz. Todos los componentes de BeerCSS adentro toman esa paleta.</p></div>
+    <div><h3>Renderizar</h3><p>Desde la carpeta del kit: npx hyperframes render -c ./previews/fab.html -o fab.mp4</p></div>
+  </section>
+  <p class="note">Las previews se reproducen en bucle en esta página; Abrir las muestra en grande con pausa y barra de tiempo. Al renderizar, HyperFrames controla cada cuadro.</p>
+</main>
+<script src="lib/player.js"></script>
+<script>
+{
+  const items = [
+    ["buttons", "Botones píldora", "Relleno, tonal, contorno y texto. Al presionar se aplastan y sus esquinas se cierran; grupo conectado que cambia de selección."],
+    ["chips", "Chips", "Asistencia, filtros con palomita que aparece, chip de entrada que se elimina y uno nuevo que entra."],
+    ["cards", "Tarjetas", "Elevada, rellena y con contorno, esquinas extra grandes, forma Expressive en la imagen y foco tipo transformación de contenedor."],
+    ["fab", "FAB", "Tres tamaños, FAB extendido que muestra su texto y menú FAB que abre tres opciones mientras el + gira a ×."],
+    ["progress", "Progreso", "Lineal, ondulada en movimiento, circular, circular ondulada e indicador de carga que cambia de forma."],
+    ["shapes", "Formas que cambian", "Morphing entre las formas de M3 Expressive (estallido, flor, sol, galleta, gema, corazón, píldora) y máscaras de BeerCSS."],
+  ];
+  const grid = document.getElementById("grid");
+  grid.innerHTML = items.map(([slug, name, text]) => `
+    <article class="tile">
+      <div class="frame" data-src="previews/${slug}.html"></div>
+      <div class="meta">
+        <h2>${name}</h2>
+        <p>${text}</p>
+        <div class="row2"><code>previews/${slug}.html</code><a class="open" href="play.html#${slug}"><i>open_in_new</i>Abrir</a></div>
+      </div>
+    </article>`).join("");
+
+  const pal = [
+    ["#6750A4", "primary claro"], ["#EADDFF", "primary container"], ["#E8DEF8", "secondary container"], ["#F3EDF7", "fondo claro"],
+    ["#D0BCFF", "primary oscuro"], ["#4F378B", "container oscuro"], ["#211F26", "fondo oscuro"], ["#8B6FE0", "íconos"],
+  ];
+  document.getElementById("pal").innerHTML = pal.map(([c, n]) => `<span class="sw"><b style="background:${c}"></b>${n} ${c}</span>`).join("");
+
+  for (const f of document.querySelectorAll(".frame[data-src]")) {
+    const ifr = document.createElement("iframe");
+    ifr.title = f.dataset.src;
+    ifr.src = f.dataset.src;
+    f.appendChild(ifr);
+    M3Player.fit(f, ifr);
+    M3Player.attach(ifr);
+  }
+
+  const root = document.documentElement;
+  const mq = matchMedia("(prefers-color-scheme: dark)");
+  const theme = () => {
+    const t = root.getAttribute("data-theme");
+    const dark = t ? t === "dark" : mq.matches;
+    document.body.classList.toggle("m3-dark", dark);
+    document.body.classList.toggle("m3-light", !dark);
+  };
+  theme();
+  mq.addEventListener("change", theme);
+  new MutationObserver(theme).observe(root, { attributes: true, attributeFilter: ["data-theme"] });
+}
+</script>
+</body>
+</html>

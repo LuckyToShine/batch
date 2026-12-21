@@ -1,0 +1,59 @@
+<!doctype html>
+<!-- M3 Expressive kit: starter composition. Copy this file into your HyperFrames project,
+     fix the ../ paths to where the kit lives, change the text, and build your timeline.
+     Theme: swap m3-dark for m3-light on #scene. Render: npx hyperframes render -c ./templates/starter.html -o starter.mp4 -->
+<html lang="es" class="m3-video">
+<head>
+<meta charset="UTF-8" />
+<title>M3 Kit · Starter</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/beercss@5.0.3/dist/cdn/beer.min.css" />
+<link rel="stylesheet" href="../theme/m3-theme.css" />
+<link rel="stylesheet" href="../theme/m3-masks.css" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/MorphSVGPlugin.min.js"></script>
+<script src="../lib/m3-shapes.js"></script>
+<script src="../lib/m3-motion.js"></script>
+<style>
+  #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+  #scene { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr; align-items: center; padding: 0 8rem; gap: 4rem; }
+  #scene .copy { display: flex; flex-direction: column; gap: 1.5rem; align-items: flex-start; }
+  #scene h1 { font-size: 4rem; line-height: 1.02; font-weight: 760; font-stretch: 115%; margin: 0; }
+  #scene p { font-size: 1.25rem; margin: 0; color: var(--on-surface-variant); }
+  #scene .bar { width: 100%; }
+  #scene .art { position: relative; width: 26rem; height: 26rem; justify-self: center; color: var(--on-primary-container); }
+  #scene .art .m3-morph { width: 100%; height: 100%; }
+  #scene .art .m3-shape-icon > i { font-size: 7rem; inline-size: 7rem; block-size: 7rem; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="m3-starter" data-start="0" data-duration="5" data-width="1920" data-height="1080">
+  <section id="scene" class="clip m3-dark m3-surface" data-start="0" data-duration="5" data-track-index="1">
+    <div class="copy">
+      <h1 data-m3="in">Tu título aquí</h1>
+      <p data-m3="in">Una línea que explica el video.</p>
+      <button class="extra" data-m3="in" data-role="cta"><i>play_arrow</i><span>Ver ahora</span></button>
+      <progress class="m3-progress wavy large bar" data-m3="in" data-role="bar" value="0" max="100"></progress>
+    </div>
+    <div class="art" data-m3="art">
+      <svg class="m3-morph" viewBox="0 0 100 100"><path data-shape="circle" /></svg>
+      <div class="m3-shape-icon"><i>movie</i></div>
+    </div>
+  </section>
+</div>
+<script>
+  window.__timelines = window.__timelines || {};
+  M3Motion.initShapes(document);
+  const s = document.getElementById("scene");
+  const tl = gsap.timeline({ paused: true });
+  M3Motion.enter(tl, s, "[data-m3=in]", 0.1, { stagger: 0.12 });
+  M3Motion.enter(tl, s, "[data-m3=art]", 0.2, { scale: 0.3, rotate: -90, y: 0, ease: M3Motion.EASE.spatialFast, duration: 1.1 });
+  M3Motion.shapeCycle(tl, s, "[data-m3=art] path", ["soft-burst", "sunny", "sided-cookie9", "flower"], 1.2, 0.8, { rotate: 45 });
+  M3Motion.progress(tl, s, "[data-role=bar]", 100, 0.9, { duration: 3 });
+  M3Motion.wave(tl, s, "[data-role=bar]", 0, 5, { distance: -600 });
+  M3Motion.press(tl, s, "[data-role=cta]", 2.6);
+  M3Motion.exit(tl, s, "[data-m3=in], [data-m3=art]", 4.4);
+  tl.set({}, {}, 5);
+  window.__timelines["m3-starter"] = tl;
+</script>
+</body>
+</html>

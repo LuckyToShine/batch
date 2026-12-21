@@ -1,0 +1,543 @@
+/* ==========================================================================
+   M3 Expressive kit for HyperFrames: shared theme
+   Seed #6750A4. Load AFTER https://cdn.jsdelivr.net/npm/beercss@5.0.3/dist/cdn/beer.min.css.
+   Put .m3-light or .m3-dark on any container (the composition root, a clip,
+   or a half of the frame) and every BeerCSS component inside follows it.
+   ========================================================================== */
+
+/* Google Sans Flex (OFL), the M3 Expressive typeface. Variable: wght 1-1000, wdth 25-151, ROND. */
+@font-face {
+  font-family: "Google Sans Flex";
+  font-style: normal;
+  font-display: block;
+  font-weight: 1 1000;
+  font-stretch: 25% 151%;
+  src: url(https://cdn.jsdelivr.net/npm/@fontsource-variable/google-sans-flex@5.3.5/files/google-sans-flex-latin-full-normal.woff2) format("woff2-variations");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Google Sans Flex";
+  font-style: normal;
+  font-display: block;
+  font-weight: 1 1000;
+  font-stretch: 25% 151%;
+  src: url(https://cdn.jsdelivr.net/npm/@fontsource-variable/google-sans-flex@5.3.5/files/google-sans-flex-latin-ext-full-normal.woff2) format("woff2-variations");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* --------------------------------------------------------------------------
+   Video defaults. Put class="m3-video" on <html>.
+   1rem = 24px, so BeerCSS components read well in a 1920x1080 frame.
+   Change --size to scale every component at once (e.g. 32px for 4K-ish UI).
+   -------------------------------------------------------------------------- */
+html.m3-video {
+  --size: 24px;
+  --font: "Google Sans Flex", sans-serif;
+  --font-icon: "Material Symbols Rounded";
+}
+html.m3-video body {
+  margin: 0;
+  overflow: hidden;
+  font-family: var(--font);
+}
+/* HyperFrames seeks the GSAP timeline frame by frame. CSS transitions and
+   BeerCSS's own looping animations would lag behind a seek, so the kit
+   turns them off and drives all motion from GSAP. */
+html.m3-video *,
+html.m3-video *::before,
+html.m3-video *::after {
+  transition: none !important;
+  animation: none !important;
+}
+
+/* --------------------------------------------------------------------------
+   Palette: light
+   -------------------------------------------------------------------------- */
+.m3-light {
+  --primary: #6750a4;
+  --on-primary: #ffffff;
+  --primary-container: #eaddff;
+  --on-primary-container: #21005d;
+  --secondary: #625b71;
+  --on-secondary: #ffffff;
+  --secondary-container: #e8def8;
+  --on-secondary-container: #4a4458;
+  --tertiary: #7d5260;
+  --on-tertiary: #ffffff;
+  --tertiary-container: #ffd8e4;
+  --on-tertiary-container: #31111d;
+  --error: #b3261e;
+  --on-error: #ffffff;
+  --error-container: #f9dedc;
+  --on-error-container: #410e0b;
+  --background: #f3edf7;
+  --on-background: #1d1b20;
+  --surface: #f3edf7;
+  --on-surface: #1d1b20;
+  --surface-variant: #e7e0ec;
+  --on-surface-variant: #49454f;
+  --outline: #79747e;
+  --outline-variant: #cac4d0;
+  --shadow: #000000;
+  --scrim: #000000;
+  --inverse-surface: #322f35;
+  --inverse-on-surface: #f5eff7;
+  --inverse-primary: #d0bcff;
+  --surface-dim: #ded8e1;
+  --surface-bright: #fef7ff;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #f7f2fa;
+  --surface-container: #fdf8ff;
+  --surface-container-high: #ece6f0;
+  --surface-container-highest: #e6e0e9;
+  --image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR4AWJiYGAQBgAAAP//ZyYa+wAAAAZJREFUAwAAIgAWeX9MsQAAAABJRU5ErkJggg==);
+  /* kit-only tokens */
+  --m3-icon: #8b6fe0;
+  --m3-track: #e8def8;
+  --m3-elev: 0 0.25rem 1rem rgb(103 80 164 / 0.18), 0 0.0625rem 0.1875rem rgb(0 0 0 / 0.12);
+  color-scheme: light;
+}
+
+/* --------------------------------------------------------------------------
+   Palette: dark
+   -------------------------------------------------------------------------- */
+.m3-dark {
+  --primary: #d0bcff;
+  --on-primary: #381e72;
+  --primary-container: #4f378b;
+  --on-primary-container: #eaddff;
+  --secondary: #ccc2dc;
+  --on-secondary: #332d41;
+  --secondary-container: #4a4458;
+  --on-secondary-container: #e8def8;
+  --tertiary: #efb8c8;
+  --on-tertiary: #492532;
+  --tertiary-container: #633b48;
+  --on-tertiary-container: #ffd8e4;
+  --error: #f2b8b5;
+  --on-error: #601410;
+  --error-container: #8c1d18;
+  --on-error-container: #f9dedc;
+  --background: #211f26;
+  --on-background: #e6e0e9;
+  --surface: #211f26;
+  --on-surface: #e6e0e9;
+  --surface-variant: #49454f;
+  --on-surface-variant: #cac4d0;
+  --outline: #938f99;
+  --outline-variant: #49454f;
+  --shadow: #000000;
+  --scrim: #000000;
+  --inverse-surface: #e6e0e9;
+  --inverse-on-surface: #322f35;
+  --inverse-primary: #6750a4;
+  --surface-dim: #141218;
+  --surface-bright: #3b383e;
+  --surface-container-lowest: #0f0d13;
+  --surface-container-low: #1d1b20;
+  --surface-container: #2b2930;
+  --surface-container-high: #322f37;
+  --surface-container-highest: #36343b;
+  --image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR4AWL6//+/FAAAAP//qSv5QwAAAAZJREFUAwAJIAMaJWjIvQAAAABJRU5ErkJggg==);
+  --m3-icon: #8b6fe0;
+  --m3-track: #4a4458;
+  --m3-elev: 0 0.25rem 1rem rgb(0 0 0 / 0.45), 0 0.0625rem 0.1875rem rgb(0 0 0 / 0.3);
+  color-scheme: dark;
+}
+
+/* A themed surface that fills its box. */
+.m3-light,
+.m3-dark {
+  color: var(--on-background);
+}
+.m3-surface {
+  background-color: var(--background);
+  color: var(--on-background);
+}
+
+/* --------------------------------------------------------------------------
+   Preview frame helpers (used by previews/*.html; optional elsewhere)
+   -------------------------------------------------------------------------- */
+.m3-frame {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+}
+/* Two halves of the frame: put .m3-light on one and .m3-dark on the other. */
+.m3-half {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 3rem 2.5rem;
+  box-sizing: border-box;
+}
+.m3-half.left { left: 0; }
+.m3-half.right { left: 50%; }
+.m3-full {
+  position: absolute;
+  inset: 0;
+}
+.m3-label {
+  position: absolute;
+  top: 1.5rem;
+  left: 2rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--on-surface-variant);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.m3-label i {
+  color: var(--m3-icon);
+  font-size: 1rem;
+}
+.m3-title {
+  font-size: 2.25rem;
+  line-height: 1.1;
+  font-weight: 700;
+  font-stretch: 110%;
+  margin: 0;
+  color: var(--on-background);
+}
+.m3-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Icons in the kit's accent color (#8B6FE0). */
+.m3-icon,
+i.m3-icon {
+  color: var(--m3-icon);
+}
+
+/* --------------------------------------------------------------------------
+   Buttons (BeerCSS <button>, pill by default)
+   -------------------------------------------------------------------------- */
+html.m3-video button,
+html.m3-video .button {
+  font-family: var(--font);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+/* Connected button group (M3 Expressive): inner corners small, outer pill. */
+.m3-group {
+  display: flex;
+  gap: 0.25rem;
+}
+.m3-group > button {
+  margin: 0;
+  border-radius: 0.5rem;
+}
+.m3-group > button:first-child {
+  border-radius: 2rem 0.5rem 0.5rem 2rem;
+}
+.m3-group > button:last-child {
+  border-radius: 0.5rem 2rem 2rem 0.5rem;
+}
+
+/* Reveal box: starts at width 0; M3Motion.reveal grows it to its content.
+   Add .open to start it already open. */
+.m3-reveal {
+  display: inline-flex;
+  align-items: center;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 0;
+  flex: none;
+}
+.m3-reveal.open {
+  width: auto;
+}
+
+/* --------------------------------------------------------------------------
+   Chips (BeerCSS .chip)
+   -------------------------------------------------------------------------- */
+html.m3-video .chip {
+  font-family: var(--font);
+  font-weight: 600;
+  margin: 0;
+}
+.chip.m3-selected {
+  background-color: var(--secondary-container);
+  color: var(--on-secondary-container);
+  border-color: transparent;
+}
+.m3-avatar {
+  inline-size: 1.5rem;
+  block-size: 1.5rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+/* --------------------------------------------------------------------------
+   Cards (BeerCSS <article>), M3 Expressive extra-large corners
+   -------------------------------------------------------------------------- */
+html.m3-video article {
+  border-radius: 1.75rem;
+  margin: 0;
+  padding: 1.5rem;
+  box-sizing: border-box;
+}
+article.m3-elevated {
+  background-color: var(--surface-container-low);
+  box-shadow: var(--m3-elev);
+}
+article.m3-filled {
+  background-color: var(--surface-container-highest);
+  box-shadow: none;
+}
+article.m3-outlined {
+  background-color: var(--surface);
+  border: 0.0625rem solid var(--outline-variant);
+  box-shadow: none;
+}
+article h5,
+article h6 {
+  font-family: var(--font);
+  font-weight: 650;
+  margin: 0;
+}
+article p {
+  margin: 0.25rem 0 0;
+  color: var(--on-surface-variant);
+}
+
+/* --------------------------------------------------------------------------
+   FAB (BeerCSS <button class="square extra">) with M3 Expressive corners
+   -------------------------------------------------------------------------- */
+button.m3-fab.m3-fab {
+  --_size: 3.5rem;
+  inline-size: var(--_size);
+  block-size: var(--_size);
+  padding: 0;
+  border-radius: 1rem;
+  background-color: var(--primary-container);
+  color: var(--on-primary-container);
+  box-shadow: var(--m3-elev);
+}
+button.m3-fab.m3-fab.medium {
+  --_size: 5rem;
+  border-radius: 1.25rem;
+}
+button.m3-fab.m3-fab.large {
+  --_size: 6rem;
+  border-radius: 1.75rem;
+}
+button.m3-fab.medium > i {
+  font-size: 1.75rem;
+  inline-size: 1.75rem;
+  block-size: 1.75rem;
+}
+button.m3-fab.large > i {
+  font-size: 2.25rem;
+  inline-size: 2.25rem;
+  block-size: 2.25rem;
+}
+button.m3-fab-extended {
+  --_size: 3.5rem;
+  block-size: var(--_size);
+  border-radius: 1rem;
+  padding: 0 1rem;
+  gap: 0;
+  background-color: var(--primary-container);
+  color: var(--on-primary-container);
+  box-shadow: var(--m3-elev);
+}
+button.m3-fab-extended .m3-reveal > span {
+  padding-inline-start: 0.75rem;
+}
+.m3-fab-menu {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+.m3-fab-menu > button {
+  margin: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Progress (BeerCSS <progress>). The kit drives value from GSAP and moves the
+   wave with --m3-wave (px).
+   -------------------------------------------------------------------------- */
+progress.m3-progress {
+  color: var(--primary);
+}
+progress.m3-progress:not(.circle) {
+  inline-size: 100%;
+}
+progress.m3-progress.wavy::-webkit-progress-value {
+  mask-position: var(--m3-wave, 0px) 50%;
+}
+progress.m3-progress.wavy::-moz-progress-bar {
+  mask-position: var(--m3-wave, 0px) 50%;
+}
+progress.m3-progress.circle {
+  --_value: 0;
+  background: conic-gradient(currentColor calc(var(--_value, 0) * 1%), var(--m3-track) 0%);
+}
+progress.m3-progress.circle.xl {
+  inline-size: 6rem;
+  block-size: 6rem;
+}
+
+/* --------------------------------------------------------------------------
+   Shapes: BeerCSS .shape masks plus the kit's morphing SVG (.m3-morph)
+   -------------------------------------------------------------------------- */
+.m3-morph {
+  display: block;
+  overflow: visible;
+}
+.m3-morph path {
+  fill: var(--primary-container);
+}
+.m3-shape-icon {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+/* --------------------------------------------------------------------------
+   Layout pieces used by the previews (reuse freely)
+   -------------------------------------------------------------------------- */
+button.m3-text {
+  background-color: transparent;
+  color: var(--primary);
+  box-shadow: none;
+}
+.chip:has(> .m3-reveal) {
+  gap: 0;
+}
+.chip > .m3-reveal > i {
+  margin-inline-end: 0.5rem;
+}
+.chip > i {
+  font-size: 1.125rem;
+}
+.m3-hero {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  width: 100%;
+}
+.m3-hero-media {
+  position: relative;
+  flex: none;
+  inline-size: 8rem;
+  block-size: 8rem;
+  color: var(--on-primary-container);
+}
+.m3-hero-media .m3-morph {
+  inline-size: 100%;
+  block-size: 100%;
+}
+.m3-shape-icon > i {
+  font-size: 2.75rem;
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+}
+.m3-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  width: 100%;
+}
+.m3-cards article > i {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+}
+.m3-fab-corner {
+  position: absolute;
+  right: 2.5rem;
+  bottom: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1rem;
+}
+button.m3-menu-item {
+  background-color: var(--primary-container);
+  color: var(--on-primary-container);
+  box-shadow: var(--m3-elev);
+}
+.m3-prog-row {
+  width: 100%;
+}
+.m3-prog-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--on-surface-variant);
+}
+.m3-prog-head b,
+.m3-prog-c b {
+  color: var(--primary);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+progress.m3-progress:not(.circle, .wavy) {
+  background: var(--m3-track);
+}
+.m3-prog-circles {
+  gap: 3rem;
+  margin-top: 1rem;
+}
+.m3-prog-c {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1rem;
+}
+.m3-loader {
+  inline-size: 6rem;
+  block-size: 6rem;
+  border-radius: 50%;
+  background: var(--primary-container);
+  display: grid;
+  place-items: center;
+}
+.m3-loader .m3-morph {
+  inline-size: 62%;
+  block-size: 62%;
+}
+.m3-loader .m3-morph path {
+  fill: var(--primary);
+}
+.m3-hero-shape {
+  position: relative;
+  inline-size: 17rem;
+  block-size: 17rem;
+}
+.m3-hero-shape .m3-morph {
+  inline-size: 100%;
+  block-size: 100%;
+}
+.m3-minis {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  gap: 1.25rem 2rem;
+}
