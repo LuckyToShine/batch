@@ -1,0 +1,94 @@
+{
+  "lines": [
+    {
+      "id": "01-ghost-get-out",
+      "character": "GHOST",
+      "voice": "am_onyx",
+      "text": "GET. OUT.",
+      "tts": "Get. Out!",
+      "file": "audio/01-ghost-get-out.wav",
+      "duration": 1.088
+    },
+    {
+      "id": "02-milo-yeah-youre-right",
+      "character": "MILO",
+      "voice": "am_michael",
+      "text": "Yeah. You're right. I haven't been out in three weeks.",
+      "tts": "Yeah. You're right. I haven't been out in three weeks.",
+      "file": "audio/02-milo-yeah-youre-right.wav",
+      "duration": 3.029
+    },
+    {
+      "id": "03-ghost-what",
+      "character": "GHOST",
+      "voice": "am_onyx",
+      "text": "...What?",
+      "tts": "What?",
+      "file": "audio/03-ghost-what.wav",
+      "duration": 0.654
+    },
+    {
+      "id": "04-milo-something-weird",
+      "character": "MILO",
+      "voice": "am_michael",
+      "text": "What if I say something weird?",
+      "tts": "What if I say something weird?",
+      "file": "audio/04-milo-something-weird.wav",
+      "duration": 1.749
+    },
+    {
+      "id": "05-ghost-two-words",
+      "character": "GHOST",
+      "voice": "am_onyx",
+      "text": "I've said two words in ninety years.",
+      "tts": "I've said two words in ninety years.",
+      "file": "audio/05-ghost-two-words.wav",
+      "duration": 2.816
+    },
+    {
+      "id": "06-ghost-your-keys",
+      "character": "GHOST",
+      "voice": "am_onyx",
+      "text": "Get out! Get out, your keys! Get out, it's trivia!",
+      "tts": "Get out! Get out, your keys! Get out, it's trivia!",
+      "file": "audio/06-ghost-your-keys.wav",
+      "duration": 3.029
+    },
+    {
+      "id": "07-ghost-get-out-quiet",
+      "character": "GHOST",
+      "voice": "am_onyx",
+      "text": "Get out.",
+      "tts": "Get out.",
+      "file": "audio/07-ghost-get-out-quiet.wav",
+      "duration": 1.024
+    },
+    {
+      "id": "08-ghost-get-in",
+      "character": "GHOST",
+      "voice": "am_onyx",
+      "text": "GET... in. Get in. You're letting the heat out.",
+      "tts": "Get... in. Get in. You're letting the heat out.",
+      "file": "audio/08-ghost-get-in.wav",
+      "duration": 2.859
+    },
+    {
+      "id": "09-friend-roommate",
+      "character": "FRIEND",
+      "voice": "af_sky",
+      "text": "Is that your roommate?",
+      "tts": "Is that your roommate?",
+      "file": "audio/09-friend-roommate.wav",
+      "duration": 1.429
+    },
+    {
+      "id": "10-milo-yeah",
+      "character": "MILO",
+      "voice": "am_michael",
+      "text": "Yeah.",
+      "tts": "Yeah.",
+      "file": "audio/10-milo-yeah.wav",
+      "duration": 0.683
+    }
+  ]
+}
