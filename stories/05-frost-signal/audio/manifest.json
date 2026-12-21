@@ -1,0 +1,139 @@
+{
+  "lines": [
+    {
+      "id": "01-nora-day-214",
+      "character": "NORA",
+      "voice": "af_sky",
+      "text": "Day 214. Minus forty. Nobody out here.",
+      "tts": "Day two hundred fourteen. Minus forty. Nobody out here.",
+      "file": "audio/01-nora-day-214.wav",
+      "duration": 3.499
+    },
+    {
+      "id": "02-otto-forty-one",
+      "character": "OTTO",
+      "voice": "am_michael",
+      "text": "Forty-ONE.",
+      "tts": "Forty-one.",
+      "file": "audio/02-otto-forty-one.wav",
+      "duration": 1.067
+    },
+    {
+      "id": "03-nora-who-is-this",
+      "character": "NORA",
+      "voice": "af_sky",
+      "text": "Who is this?!",
+      "tts": "Who is this?!",
+      "file": "audio/03-nora-who-is-this.wav",
+      "duration": 1.195
+    },
+    {
+      "id": "04-otto-wrong-since-march",
+      "character": "OTTO",
+      "voice": "am_michael",
+      "text": "Minus forty-one. You've been wrong since March.",
+      "tts": "Minus forty-one. You've been wrong since March.",
+      "file": "audio/04-otto-wrong-since-march.wav",
+      "duration": 3.029
+    },
+    {
+      "id": "05-nora-listening-since-march",
+      "character": "NORA",
+      "voice": "af_sky",
+      "text": "You've been listening since MARCH?",
+      "tts": "You've been listening since March?!",
+      "file": "audio/05-nora-listening-since-march.wav",
+      "duration": 1.771
+    },
+    {
+      "id": "06-otto-mic-stuck-on",
+      "character": "OTTO",
+      "voice": "am_michael",
+      "text": "My transmitter broke. Also, your mic is stuck on.",
+      "tts": "My transmitter broke. Also, your mic is stuck on.",
+      "file": "audio/06-otto-mic-stuck-on.wav",
+      "duration": 3.307
+    },
+    {
+      "id": "07-otto-gerald-cheats",
+      "character": "OTTO",
+      "voice": "am_michael",
+      "text": "Gerald cheats, by the way.",
+      "tts": "Gerald cheats, by the way.",
+      "file": "audio/07-otto-gerald-cheats.wav",
+      "duration": 1.835
+    },
+    {
+      "id": "08-nora-i-knew-it",
+      "character": "NORA",
+      "voice": "af_sky",
+      "text": "I KNEW it.",
+      "tts": "I knew it!",
+      "file": "audio/08-nora-i-knew-it.wav",
+      "duration": 1.088
+    },
+    {
+      "id": "09-nora-sent-a-signal",
+      "character": "NORA",
+      "voice": "af_sky",
+      "text": "You could've sent a signal.",
+      "tts": "You could've sent a signal.",
+      "file": "audio/09-nora-sent-a-signal.wav",
+      "duration": 1.536
+    },
+    {
+      "id": "10-otto-blink-my-light",
+      "character": "OTTO",
+      "voice": "am_michael",
+      "text": "I blink my light. Every night. You never blink back.",
+      "tts": "I blink my light. Every night. You never blink back.",
+      "file": "audio/10-otto-blink-my-light.wav",
+      "duration": 3.221
+    },
+    {
+      "id": "11-nora-smoke-alarm",
+      "character": "NORA",
+      "voice": "af_sky",
+      "text": "I thought you were the smoke alarm.",
+      "tts": "I thought you were the smoke alarm.",
+      "file": "audio/11-nora-smoke-alarm.wav",
+      "duration": 2.005
+    },
+    {
+      "id": "12-nora-thirty-feet",
+      "character": "NORA",
+      "voice": "af_sky",
+      "text": "Are you THIRTY FEET away?",
+      "tts": "Are you thirty feet away?!",
+      "file": "audio/12-nora-thirty-feet.wav",
+      "duration": 1.707
+    },
+    {
+      "id": "13-otto-thirty-one",
+      "character": "OTTO",
+      "voice": "am_michael",
+      "text": "Thirty-one.",
+      "tts": "Thirty-one.",
+      "file": "audio/13-otto-thirty-one.wav",
+      "duration": 1.067
+    },
+    {
+      "id": "14-nora-minus-forty-one",
+      "character": "NORA",
+      "voice": "af_sky",
+      "text": "Minus forty-one.",
+      "tts": "Minus forty-one.",
+      "file": "audio/14-nora-minus-forty-one.wav",
+      "duration": 1.344
+    },
+    {
+      "id": "15-otto-it-warmed-up",
+      "character": "OTTO",
+      "voice": "am_michael",
+      "text": "Forty. It warmed up.",
+      "tts": "Forty. It warmed up.",
+      "file": "audio/15-otto-it-warmed-up.wav",
+      "duration": 1.643
+    }
+  ]
+}

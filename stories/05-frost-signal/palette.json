@@ -1,0 +1,151 @@
+{
+  "story": "FROST SIGNAL",
+  "slug": "05-frost-signal",
+  "seed": "#6750A4",
+  "tokens": [
+    {
+      "name": "Polar ink",
+      "var": "--story-accent",
+      "light": "#46539f",
+      "dark": "#bcc3ff",
+      "on": "--on-story-accent",
+      "contrast": {
+        "light": "7.00:1 on #ffffff",
+        "dark": "8.08:1 on #1b2470"
+      },
+      "use": "Buttons, play buttons, hero shape, progress"
+    },
+    {
+      "name": "On polar ink",
+      "var": "--on-story-accent",
+      "light": "#ffffff",
+      "dark": "#1b2470",
+      "on": "--story-accent",
+      "contrast": {
+        "light": "7.00:1 on #46539f",
+        "dark": "8.08:1 on #bcc3ff"
+      },
+      "use": "Text and icons on accent"
+    },
+    {
+      "name": "Frost haze",
+      "var": "--story-container",
+      "light": "#dfe0ff",
+      "dark": "#2f3a85",
+      "on": "--on-story-container",
+      "contrast": {
+        "light": "12.19:1 on #141a5c",
+        "dark": "7.87:1 on #dfe0ff"
+      },
+      "use": "Tonal button, playing voice row"
+    },
+    {
+      "name": "On frost haze",
+      "var": "--on-story-container",
+      "light": "#141a5c",
+      "dark": "#dfe0ff",
+      "on": "--story-container",
+      "contrast": {
+        "light": "12.19:1 on #dfe0ff",
+        "dark": "7.87:1 on #2f3a85"
+      },
+      "use": "Text on container"
+    },
+    {
+      "name": "Window frost",
+      "var": "--story-1",
+      "light": "#cdd6f4",
+      "dark": "#3b4670",
+      "on": "--on-story-1",
+      "contrast": {
+        "light": "10.62:1 on #1d2340",
+        "dark": "7.61:1 on #e6e9ff"
+      },
+      "use": "Frosted glass, ice crust, hut walls"
+    },
+    {
+      "name": "Polar night",
+      "var": "--story-2",
+      "light": "#272a58",
+      "dark": "#14163a",
+      "on": "--on-story-2",
+      "contrast": {
+        "light": "11.90:1 on #eef0ff",
+        "dark": "13.47:1 on #dfe0ff"
+      },
+      "use": "Night sky, mic, outlines"
+    },
+    {
+      "name": "Signal orange",
+      "var": "--story-3",
+      "light": "#ec6c30",
+      "dark": "#ff9a68",
+      "on": "--on-story-3",
+      "contrast": {
+        "light": "5.87:1 on #2a0c00",
+        "dark": "7.20:1 on #4a1500"
+      },
+      "use": "Otto's blinking lamp, 31 ft tag, spatula"
+    },
+    {
+      "name": "Parka plum",
+      "var": "--story-4",
+      "light": "#76509a",
+      "dark": "#d9b4ff",
+      "on": "--on-story-4",
+      "contrast": {
+        "light": "6.20:1 on #ffffff",
+        "dark": "7.80:1 on #3c1d5e"
+      },
+      "use": "Nora's parka, Gerald's scarf"
+    },
+    {
+      "name": "Snowdrift",
+      "var": "--story-5",
+      "light": "#f6f4fc",
+      "dark": "#dcdaf0",
+      "on": "--on-story-5",
+      "contrast": {
+        "light": "12.36:1 on #272a58",
+        "dark": "9.84:1 on #272a58"
+      },
+      "use": "Snow, fur trim, tally marks"
+    },
+    {
+      "name": "Hut timber",
+      "var": "--story-6",
+      "light": "#7c5a4c",
+      "dark": "#c79e8a",
+      "on": "--on-story-6",
+      "contrast": {
+        "light": "6.13:1 on #ffffff",
+        "dark": "6.83:1 on #2e1a10"
+      },
+      "use": "Window frame, mop handle, chess board"
+    },
+    {
+      "name": "Nora",
+      "var": "--char-nora",
+      "light": "#76509a",
+      "dark": "#e2c0ff",
+      "on": "--on-char-nora",
+      "contrast": {
+        "light": "6.20:1 on #ffffff",
+        "dark": "8.64:1 on #3c1d5e"
+      },
+      "use": "NORA voice badge"
+    },
+    {
+      "name": "Otto",
+      "var": "--char-otto",
+      "light": "#a63f15",
+      "dark": "#ffb592",
+      "on": "--on-char-otto",
+      "contrast": {
+        "light": "6.28:1 on #ffffff",
+        "dark": "8.78:1 on #4a1500"
+      },
+      "use": "OTTO voice badge"
+    }
+  ]
+}
