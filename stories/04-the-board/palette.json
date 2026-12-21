@@ -1,0 +1,29 @@
+{
+  "story": "THE BOARD",
+  "slug": "04-the-board",
+  "seed": "#6750A4",
+  "tokens": [
+    {"name": "Red string", "var": "--story-accent", "light": "#9c2f55", "dark": "#ffb1c4", "on": "--on-story-accent", "on_light": "#ffffff", "on_dark": "#5e1130",
+     "contrast": {"light": "7.12:1 on #ffffff", "dark": "7.72:1 on #5e1130"}, "use": "Buttons, play buttons, hero shape, string pins"},
+    {"name": "Suspect file", "var": "--story-container", "light": "#ffd9e1", "dark": "#7d1840", "on": "--on-story-container", "on_light": "#3f0019", "on_dark": "#ffd9e1",
+     "contrast": {"light": "13.27:1 on #3f0019", "dark": "7.83:1 on #ffd9e1"}, "use": "Tonal button, playing voice row, chips"},
+    {"name": "Cork", "var": "--story-1", "light": "#c39463", "dark": "#a67f58", "on": "--on-story-1", "on_light": "#2b1a08", "on_dark": "#1f1206",
+     "contrast": {"light": "6.17:1 on #2b1a08", "dark": "5.05:1 on #1f1206"}, "use": "Corkboard, rowing machine seat"},
+    {"name": "String red", "var": "--story-2", "light": "#b8203f", "dark": "#ff8fa3", "on": "--on-story-2", "on_light": "#ffffff", "on_dark": "#4a0012",
+     "contrast": {"light": "6.33:1 on #ffffff", "dark": "7.47:1 on #4a0012"}, "use": "Red string, push pins, circled photos, YES tally"},
+    {"name": "Index card", "var": "--story-3", "light": "#fff1cc", "dark": "#e8d9b0", "on": "--on-story-3", "on_light": "#3a2f12", "on_dark": "#2b230c",
+     "contrast": {"light": "11.73:1 on #3a2f12", "dark": "11.11:1 on #2b230c"}, "use": "Notes and polaroids on the board, cobweb"},
+    {"name": "Gym steel", "var": "--story-4", "light": "#5e5a7e", "dark": "#aca6cf", "on": "--on-story-4", "on_light": "#ffffff", "on_dark": "#1e1a36",
+     "contrast": {"light": "6.48:1 on #ffffff", "dark": "7.25:1 on #1e1a36"}, "use": "Rowing machine rail, Big Ron's fridge body"},
+    {"name": "Tiny towel", "var": "--story-5", "light": "#2f6f8f", "dark": "#8fcbea", "on": "--on-story-5", "on_light": "#ffffff", "on_dark": "#003549",
+     "contrast": {"light": "5.54:1 on #ffffff", "dark": "7.41:1 on #003549"}, "use": "Giant's tiny towel, tears"},
+    {"name": "Noodle", "var": "--story-6", "light": "#e9c05c", "dark": "#d6ad4b", "on": "--on-story-6", "on_light": "#3d2e00", "on_dark": "#352700",
+     "contrast": {"light": "7.65:1 on #3d2e00", "dark": "6.89:1 on #352700"}, "use": "Theo's noodle body"},
+    {"name": "Theo", "var": "--char-theo", "light": "#2e6a4f", "dark": "#94d6b2", "on": "--on-char-theo", "on_light": "#ffffff", "on_dark": "#00391f",
+     "contrast": {"light": "6.38:1 on #ffffff", "dark": "7.80:1 on #00391f"}, "use": "THEO voice badge, Theo's shorts"},
+    {"name": "Big Ron", "var": "--char-ron", "light": "#8a4b14", "dark": "#ffb781", "on": "--on-char-ron", "on_light": "#ffffff", "on_dark": "#4e2600",
+     "contrast": {"light": "6.78:1 on #ffffff", "dark": "7.71:1 on #4e2600"}, "use": "RON voice badge, Ron's headband and arms"},
+    {"name": "Giant", "var": "--char-giant", "light": "#4f5ba8", "dark": "#bac3ff", "on": "--on-char-giant", "on_light": "#ffffff", "on_dark": "#1d2a75",
+     "contrast": {"light": "6.19:1 on #ffffff", "dark": "7.52:1 on #1d2a75"}, "use": "GIANT voice badge, giant's tank top"}
+  ]
+}

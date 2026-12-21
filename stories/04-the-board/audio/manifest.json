@@ -1,0 +1,112 @@
+{
+  "lines": [
+    {
+      "id": "01-theo-why-is-that-me",
+      "character": "THEO",
+      "voice": "am_puck",
+      "text": "Why is that me?",
+      "tts": "Why is that me?",
+      "file": "audio/01-theo-why-is-that-me.wav",
+      "duration": 1.045
+    },
+    {
+      "id": "02-ron-you-werent-supposed-to-see-that",
+      "character": "RON",
+      "voice": "am_fenrir",
+      "text": "You weren't supposed to see that.",
+      "tts": "You weren't supposed to see that.",
+      "file": "audio/02-ron-you-werent-supposed-to-see-that.wav",
+      "duration": 1.408
+    },
+    {
+      "id": "03-theo-i-wiped-the-bench",
+      "character": "THEO",
+      "voice": "am_puck",
+      "text": "I wiped the bench. I swear I wiped the bench.",
+      "tts": "I wiped the bench. I swear I wiped the bench.",
+      "file": "audio/03-theo-i-wiped-the-bench.wav",
+      "duration": 2.368
+    },
+    {
+      "id": "04-ron-tuesday-rowing-machine-backwards",
+      "character": "RON",
+      "voice": "am_fenrir",
+      "text": "Tuesday, you used the rowing machine backwards.",
+      "tts": "Tuesday, you used the rowing machine backwards.",
+      "file": "audio/04-ron-tuesday-rowing-machine-backwards.wav",
+      "duration": 2.304
+    },
+    {
+      "id": "05-theo-theres-a-forwards",
+      "character": "THEO",
+      "voice": "am_puck",
+      "text": "There's a forwards?",
+      "tts": "There's a forwards?",
+      "file": "audio/05-theo-theres-a-forwards.wav",
+      "duration": 1.045
+    },
+    {
+      "id": "06-ron-you-fell-off-the-treadmill",
+      "character": "RON",
+      "voice": "am_fenrir",
+      "text": "You fell off the treadmill. It was off.",
+      "tts": "You fell off the treadmill. It was off.",
+      "file": "audio/06-ron-you-fell-off-the-treadmill.wav",
+      "duration": 1.835
+    },
+    {
+      "id": "07-theo-ill-cancel-ill-go",
+      "character": "THEO",
+      "voice": "am_puck",
+      "text": "I'll cancel. I'll go.",
+      "tts": "I'll cancel. I'll go.",
+      "file": "audio/07-theo-ill-cancel-ill-go.wav",
+      "duration": 1.387
+    },
+    {
+      "id": "08-ron-we-took-bets",
+      "character": "RON",
+      "voice": "am_fenrir",
+      "text": "We took bets on you coming back.",
+      "tts": "We took bets on you coming back.",
+      "file": "audio/08-ron-we-took-bets.wav",
+      "duration": 1.536
+    },
+    {
+      "id": "09-theo-who-won",
+      "character": "THEO",
+      "voice": "am_puck",
+      "text": "...Who won?",
+      "tts": "Who... won?",
+      "file": "audio/09-theo-who-won.wav",
+      "duration": 0.832
+    },
+    {
+      "id": "10-ron-nobody-everybody-picked-yes",
+      "character": "RON",
+      "voice": "am_fenrir",
+      "text": "Nobody. Everybody picked yes.",
+      "tts": "Nobody. Everybody picked yes.",
+      "file": "audio/10-ron-nobody-everybody-picked-yes.wav",
+      "duration": 1.728
+    },
+    {
+      "id": "11-giant-he-wiped-the-bench",
+      "character": "GIANT",
+      "voice": "am_onyx",
+      "text": "He wiped the bench!",
+      "tts": "He wiped the bench!",
+      "file": "audio/11-giant-he-wiped-the-bench.wav",
+      "duration": 1.472
+    },
+    {
+      "id": "12-theo-put-me-down-for-yes",
+      "character": "THEO",
+      "voice": "am_puck",
+      "text": "Put me down for yes.",
+      "tts": "Put me down for yes.",
+      "file": "audio/12-theo-put-me-down-for-yes.wav",
+      "duration": 1.237
+    }
+  ]
+}
