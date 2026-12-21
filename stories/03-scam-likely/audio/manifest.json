@@ -1,0 +1,148 @@
+{
+  "lines": [
+    {
+      "id": "01-walt-scam-hello",
+      "character": "WALT",
+      "voice": "bm_george",
+      "text": "Scam! Hello!",
+      "tts": "Scam! Hello!",
+      "file": "audio/01-walt-scam-hello.wav",
+      "duration": 1.515
+    },
+    {
+      "id": "02-kyle-computer-virus",
+      "character": "KYLE",
+      "voice": "am_adam",
+      "text": "Sir, your computer has a virus.",
+      "tts": "Sir, your computer has a virus.",
+      "file": "audio/02-kyle-computer-virus.wav",
+      "duration": 1.771
+    },
+    {
+      "id": "03-walt-is-it-eating",
+      "character": "WALT",
+      "voice": "bm_george",
+      "text": "Oh no. Is it eating?",
+      "tts": "Oh no. Is it eating?",
+      "file": "audio/03-walt-is-it-eating.wav",
+      "duration": 1.92
+    },
+    {
+      "id": "04-kyle-card-numbers",
+      "character": "KYLE",
+      "voice": "am_adam",
+      "text": "I need the numbers on your card.",
+      "tts": "I need the numbers on your card.",
+      "file": "audio/04-kyle-card-numbers.wav",
+      "duration": 1.664
+    },
+    {
+      "id": "05-walt-my-glasses",
+      "character": "WALT",
+      "voice": "bm_george",
+      "text": "Let me get my glasses.",
+      "tts": "Let me get my glasses.",
+      "file": "audio/05-walt-my-glasses.wav",
+      "duration": 1.792
+    },
+    {
+      "id": "06-walt-two-cups-barley",
+      "character": "WALT",
+      "voice": "bm_george",
+      "text": "Okay. Two. Cups of barley.",
+      "tts": "Okay. Two... cups of barley.",
+      "file": "audio/06-walt-two-cups-barley.wav",
+      "duration": 2.56
+    },
+    {
+      "id": "07-kyle-sir-the-card",
+      "character": "KYLE",
+      "voice": "am_adam",
+      "text": "Sir. The card.",
+      "tts": "Sir. The card.",
+      "file": "audio/07-kyle-sir-the-card.wav",
+      "duration": 0.96
+    },
+    {
+      "id": "08-walt-ruths-card",
+      "character": "WALT",
+      "voice": "bm_george",
+      "text": "This is the card. It's Ruth's.",
+      "tts": "This is the card. It's Ruth's.",
+      "file": "audio/08-walt-ruths-card.wav",
+      "duration": 2.432
+    },
+    {
+      "id": "09-walt-do-you-have-a-pot",
+      "character": "WALT",
+      "voice": "bm_george",
+      "text": "Do you have a pot, Scam?",
+      "tts": "Do you have a pot, Scam?",
+      "file": "audio/09-walt-do-you-have-a-pot.wav",
+      "duration": 1.771
+    },
+    {
+      "id": "10-kyle-what-size-pot",
+      "character": "KYLE",
+      "voice": "am_adam",
+      "text": "...What size pot?",
+      "tts": "Hm. What size pot?",
+      "file": "audio/10-kyle-what-size-pot.wav",
+      "duration": 1.749
+    },
+    {
+      "id": "11-walt-lemon-goes-last",
+      "character": "WALT",
+      "voice": "bm_george",
+      "text": "Lemon goes in last. People forget the lemon.",
+      "tts": "Lemon goes in last. People forget the lemon.",
+      "file": "audio/11-walt-lemon-goes-last.wav",
+      "duration": 3.499
+    },
+    {
+      "id": "12-kyle-sir-your-computer",
+      "character": "KYLE",
+      "voice": "am_adam",
+      "text": "Sir, your computer...",
+      "tts": "Sir, your computer",
+      "file": "audio/12-kyle-sir-your-computer.wav",
+      "duration": 1.088
+    },
+    {
+      "id": "13-walt-did-you-do-lemon",
+      "character": "WALT",
+      "voice": "bm_george",
+      "text": "Did you do the lemon?",
+      "tts": "Did you do the lemon?",
+      "file": "audio/13-walt-did-you-do-lemon.wav",
+      "duration": 1.728
+    },
+    {
+      "id": "14-kyle-i-did-the-lemon",
+      "character": "KYLE",
+      "voice": "am_adam",
+      "text": "I did the lemon.",
+      "tts": "I did the lemon.",
+      "file": "audio/14-kyle-i-did-the-lemon.wav",
+      "duration": 1.131
+    },
+    {
+      "id": "15-walt-eat-scam",
+      "character": "WALT",
+      "voice": "bm_george",
+      "text": "Eat, Scam.",
+      "tts": "Eat, Scam.",
+      "file": "audio/15-walt-eat-scam.wav",
+      "duration": 1.323
+    },
+    {
+      "id": "16-kyle-its-kyle",
+      "character": "KYLE",
+      "voice": "am_adam",
+      "text": "It's Kyle.",
+      "tts": "It's Kyle.",
+      "file": "audio/16-kyle-its-kyle.wav",
+      "duration": 0.875
+    }
+  ]
+}
