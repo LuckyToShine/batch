@@ -1,49 +1,76 @@
 {
   "story": "SCAM LIKELY",
   "slug": "03-scam-likely",
-  "seed": "#6750A4",
-  "tokens": [
-    { "name": "Caller berry", "var": "--story-accent", "light": "#8a3562", "dark": "#ffb0d3", "on": "--on-story-accent",
-      "contrast": { "light": "7.59:1 #ffffff on #8a3562", "dark": "10.11:1 #3e0021 on #ffb0d3" },
-      "use": "Buttons, play buttons, hero shape, caller-ID ring" },
-    { "name": "On caller berry", "var": "--on-story-accent", "light": "#ffffff", "dark": "#3e0021", "on": "--story-accent",
-      "contrast": { "light": "7.59:1 on #8a3562", "dark": "10.11:1 on #ffb0d3" },
-      "use": "Text and icons on the accent" },
-    { "name": "Phone glow", "var": "--story-container", "light": "#ffd8e8", "dark": "#6d2049", "on": "--on-story-container",
-      "contrast": { "light": "12.93:1 #3a0b26 on #ffd8e8", "dark": "8.31:1 #ffd8e8 on #6d2049" },
-      "use": "Tonal buttons, playing voice row, phone screen" },
-    { "name": "On phone glow", "var": "--on-story-container", "light": "#3a0b26", "dark": "#ffd8e8", "on": "--story-container",
-      "contrast": { "light": "12.93:1 on #ffd8e8", "dark": "8.31:1 on #6d2049" },
-      "use": "Text on the container" },
-    { "name": "Lemon", "var": "--story-1", "light": "#f2c94c", "dark": "#ffd966", "on": "--story-6",
-      "contrast": { "light": "8.46:1 #3b2a33 on #f2c94c", "dark": "11.83:1 #2a1d24 on #ffd966" },
-      "use": "Lemon wedge, steam highlights" },
-    { "name": "Barley broth", "var": "--story-2", "light": "#d9b26f", "dark": "#c99a55", "on": "--story-6",
-      "contrast": { "light": "6.74:1 #3b2a33 on #d9b26f", "dark": "6.34:1 #2a1d24 on #c99a55" },
-      "use": "Soup, noodles, barley, recipe stains, skin mix" },
-    { "name": "Recipe card", "var": "--story-3", "light": "#f6ecd4", "dark": "#e9dcc0", "on": "--story-6",
-      "contrast": { "light": "11.42:1 #3b2a33 on #f6ecd4", "dark": "11.90:1 #2a1d24 on #e9dcc0" },
-      "use": "Ruth's card, bowls, plates, cardigan lining" },
-    { "name": "Headset blue", "var": "--story-4", "light": "#4f7fb0", "dark": "#8bb4e3", "on": "#ffffff (light) / --story-6 (dark)",
-      "contrast": { "light": "4.20:1 #ffffff on #4f7fb0 (graphic, 3:1 min)", "dark": "7.49:1 #2a1d24 on #8bb4e3" },
-      "use": "Kyle's headset and shirt, the chair" },
-    { "name": "Scam red", "var": "--story-5", "light": "#c8434f", "dark": "#ff8a8f", "on": "#ffffff (light) / --story-6 (dark)",
-      "contrast": { "light": "4.80:1 #ffffff on #c8434f", "dark": "7.14:1 #2a1d24 on #ff8a8f" },
-      "use": "SCAM LIKELY warning, tomato, cup label" },
-    { "name": "Kitchen ink", "var": "--story-6", "light": "#3b2a33", "dark": "#2a1d24", "on": "--story-3",
-      "contrast": { "light": "11.42:1 on #f6ecd4", "dark": "11.90:1 on #e9dcc0" },
-      "use": "Outlines, handwriting, glasses, eyes" },
-    { "name": "Walt", "var": "--char-walt", "light": "#6b4521", "dark": "#f2c38e", "on": "--on-char-walt",
-      "contrast": { "light": "8.41:1 #ffffff on #6b4521", "dark": "9.17:1 #3b2200 on #f2c38e" },
-      "use": "WALT badge, cardigan" },
-    { "name": "On Walt", "var": "--on-char-walt", "light": "#ffffff", "dark": "#3b2200", "on": "--char-walt",
-      "contrast": { "light": "8.41:1 on #6b4521", "dark": "9.17:1 on #f2c38e" },
-      "use": "WALT badge text" },
-    { "name": "Kyle", "var": "--char-kyle", "light": "#2f5a8c", "dark": "#a9c8ff", "on": "--on-char-kyle",
-      "contrast": { "light": "7.09:1 #ffffff on #2f5a8c", "dark": "7.79:1 #00315b on #a9c8ff" },
-      "use": "KYLE badge, KYLE LIKELY caller ID" },
-    { "name": "On Kyle", "var": "--on-char-kyle", "light": "#ffffff", "dark": "#00315b", "on": "--char-kyle",
-      "contrast": { "light": "7.09:1 on #2f5a8c", "dark": "7.79:1 on #a9c8ff" },
-      "use": "KYLE badge text" }
+  "entities": [
+    {
+      "name": "WALT",
+      "role": "character",
+      "fill": "#FFD7A8",
+      "ink": "#6B3410",
+      "mouth": "#A8592A",
+      "contrast": "ink on fill 7.32:1",
+      "caption_contrast": "fill on #0B0910 14.65:1"
+    },
+    {
+      "name": "KYLE",
+      "role": "character",
+      "fill": "#96ECEB",
+      "ink": "#0E5459",
+      "mouth": "#2E8A8C",
+      "contrast": "ink on fill 6.37:1",
+      "caption_contrast": "fill on #0B0910 14.61:1"
+    },
+    {
+      "name": "Caller ID phone",
+      "role": "prop",
+      "fill": "#E2CCFF",
+      "ink": "#45247A",
+      "contrast": "ink on fill 8.01:1",
+      "caption_contrast": "fill on #0B0910 13.49:1"
+    },
+    {
+      "name": "Ruth's recipe card",
+      "role": "prop",
+      "fill": "#FFF0B8",
+      "ink": "#6E5614",
+      "contrast": "ink on fill 6.13:1",
+      "caption_contrast": "fill on #0B0910 17.35:1"
+    },
+    {
+      "name": "Noodles, soup pot, lemon",
+      "role": "prop",
+      "fill": "#FFF58C",
+      "ink": "#6E5E0A",
+      "contrast": "ink on fill 5.72:1",
+      "caption_contrast": "fill on #0B0910 17.62:1"
+    },
+    {
+      "name": "Ruth's chair",
+      "role": "prop",
+      "fill": "#F4BFC8",
+      "ink": "#6E2433",
+      "contrast": "ink on fill 6.69:1",
+      "caption_contrast": "fill on #0B0910 12.38:1"
+    },
+    {
+      "name": "Walt's kitchen",
+      "role": "background",
+      "fill": "#54443F",
+      "ink": "#3B3034",
+      "contrast": "wall on floor 1.37:1",
+      "caption_contrast": "fill on #0B0910 2.15:1",
+      "texture": "#6A5850",
+      "light": "#8E7C63"
+    },
+    {
+      "name": "Kyle's cubicle",
+      "role": "background",
+      "fill": "#3A4B52",
+      "ink": "#28363C",
+      "contrast": "wall on floor 1.37:1",
+      "caption_contrast": "fill on #0B0910 2.18:1",
+      "texture": "#4E636B",
+      "light": "#5F7F86"
+    }
   ]
 }
