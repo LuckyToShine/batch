@@ -294,3 +294,14 @@ a.story-tile p { margin: 0 0 0.75rem; font-size: 0.875rem; color: var(--on-surfa
 
 /* Tonal stepping only: no drop shadows on cards (BeerCSS gives <article> an elevation shadow). */
 article.char-card, article.prop-card, article.stage, article.swatch-card, article.bravo-credit { box-shadow: none; }
+
+/* Hub thumbnails share the stage's wavy top edge */
+a.story-tile .thumb img {
+  --stage-scallop: 12px;
+  -webkit-mask:
+    radial-gradient(circle at 50% 100%, #000 calc(var(--stage-scallop) * 0.5), transparent calc(var(--stage-scallop) * 0.5 + 0.5px)) 0 0 / var(--stage-scallop) calc(var(--stage-scallop) * 0.5) repeat-x,
+    linear-gradient(#000 0 0) 0 calc(var(--stage-scallop) * 0.5 - 1px) / 100% 100% no-repeat;
+  mask:
+    radial-gradient(circle at 50% 100%, #000 calc(var(--stage-scallop) * 0.5), transparent calc(var(--stage-scallop) * 0.5 + 0.5px)) 0 0 / var(--stage-scallop) calc(var(--stage-scallop) * 0.5) repeat-x,
+    linear-gradient(#000 0 0) 0 calc(var(--stage-scallop) * 0.5 - 1px) / 100% 100% no-repeat;
+}

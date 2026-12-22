@@ -1,146 +1,150 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>batch · Five stories, assets &amp; palettes</title>
+  <title>batch · five two-tone stories</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/beercss@5.0.3/dist/cdn/beer.min.css" />
+  <link rel="stylesheet" href="./assets/m3/theme/m3-theme.css" />
   <link rel="stylesheet" href="./styles/m3-tokens.css" />
-  <link rel="stylesheet" href="./styles/preview.css" />
-  <style>
-    /* Per-story accents, copied from ./stories/<slug>/palette.json (light, then dark). */
-    [data-theme="light"] .s01 { --story-accent: #4c4f9c; --on-story-accent: #ffffff; --story-container: #e0e0ff; --on-story-container: #14185a; --c1: #ecebff; --c2: #2a2552; --c3: #8d4a72; --c4: #8ea4e0; --c5: #d79a62; --c6: #c9a43a; }
-    [data-theme="dark"]  .s01 { --story-accent: #bfc2ff; --on-story-accent: #1f2266; --story-container: #363a80; --on-story-container: #e0e0ff; --c1: #d4d3f7; --c2: #221d45; --c3: #d98cb8; --c4: #7389c9; --c5: #e2ad7c; --c6: #e0c065; }
-    [data-theme="light"] .s02 { --story-accent: #a02c55; --on-story-accent: #ffffff; --story-container: #ffd9e3; --on-story-container: #3e0021; --c1: #c4344f; --c2: #b86e00; --c3: #5d5a72; --c4: #9a6fd0; --c5: #fff4e6; --c6: #2a2540; }
-    [data-theme="dark"]  .s02 { --story-accent: #ffb1c6; --on-story-accent: #5c0f2e; --story-container: #7a1f45; --on-story-container: #ffd9e3; --c1: #ff8a9b; --c2: #ffc970; --c3: #b9b4d0; --c4: #c4a6f5; --c5: #ede2d2; --c6: #0f0c1a; }
-    [data-theme="light"] .s03 { --story-accent: #8a3562; --on-story-accent: #ffffff; --story-container: #ffd8e8; --on-story-container: #3a0b26; --c1: #f2c94c; --c2: #d9b26f; --c3: #f6ecd4; --c4: #4f7fb0; --c5: #c8434f; --c6: #3b2a33; }
-    [data-theme="dark"]  .s03 { --story-accent: #ffb0d3; --on-story-accent: #3e0021; --story-container: #6d2049; --on-story-container: #ffd8e8; --c1: #ffd966; --c2: #c99a55; --c3: #e9dcc0; --c4: #8bb4e3; --c5: #ff8a8f; --c6: #2a1d24; }
-    [data-theme="light"] .s04 { --story-accent: #9c2f55; --on-story-accent: #ffffff; --story-container: #ffd9e1; --on-story-container: #3f0019; --c1: #c39463; --c2: #b8203f; --c3: #fff1cc; --c4: #5e5a7e; --c5: #2f6f8f; --c6: #e9c05c; }
-    [data-theme="dark"]  .s04 { --story-accent: #ffb1c4; --on-story-accent: #5e1130; --story-container: #7d1840; --on-story-container: #ffd9e1; --c1: #a67f58; --c2: #ff8fa3; --c3: #e8d9b0; --c4: #aca6cf; --c5: #8fcbea; --c6: #d6ad4b; }
-    [data-theme="light"] .s05 { --story-accent: #46539f; --on-story-accent: #ffffff; --story-container: #dfe0ff; --on-story-container: #141a5c; --c1: #cdd6f4; --c2: #272a58; --c3: #ec6c30; --c4: #76509a; --c5: #f6f4fc; --c6: #7c5a4c; }
-    [data-theme="dark"]  .s05 { --story-accent: #bcc3ff; --on-story-accent: #1b2470; --story-container: #2f3a85; --on-story-container: #dfe0ff; --c1: #3b4670; --c2: #14163a; --c3: #ff9a68; --c4: #d9b4ff; --c5: #dcdaf0; --c6: #7c5a4c; }
-
-    .story-card { grid-template-columns: 1fr 72px; align-items: start; }
-    .story-card > * { grid-column: 1 / -1; }
-    .story-card .num { grid-column: 1; font: 700 0.8125rem/1 var(--m3-font); letter-spacing: 0.08em; color: var(--story-accent); }
-    .story-card .shape-svg { grid-column: 2; grid-row: 1 / span 2; width: 72px; }
-    .story-card .strip span:nth-child(1) { background: var(--story-accent); }
-    .story-card .strip span:nth-child(2) { background: var(--story-container); }
-    .story-card .strip span:nth-child(3) { background: var(--c1); }
-    .story-card .strip span:nth-child(4) { background: var(--c2); }
-    .story-card .strip span:nth-child(5) { background: var(--c3); }
-    .story-card .strip span:nth-child(6) { background: var(--c4); }
-    .story-card .strip span:nth-child(7) { background: var(--c5); }
-    .story-card .strip span:nth-child(8) { background: var(--c6); }
-    .story-card .open { justify-self: start; }
-  </style>
+  <link rel="stylesheet" href="./styles/stage.css" />
 </head>
-<body>
-  <header class="top-bar">
-    <b>batch</b>
+<body class="m3-light">
+  <div class="app-bar">
+    <h1 class="title">batch</h1>
+    <span class="chip"><i>movie</i><span>Five comedy shorts · assets, palettes &amp; camera angles</span></span>
     <span class="spacer"></span>
-    <div class="theme-toggle" role="group" aria-label="Theme">
-      <button data-set-theme="light" aria-pressed="true">Claro</button>
-      <button data-set-theme="dark" aria-pressed="false">Oscuro</button>
-    </div>
-  </header>
+    <button class="m3-fab small" data-toggle-theme aria-label="Switch theme"><i>dark_mode</i></button>
+  </div>
 
-  <main class="page">
+  <main class="wrap">
     <section class="hero">
       <div>
-        <span class="eyebrow">Material 3 Expressive · seed #6750A4</span>
-        <h1>Five stories,<br />assets &amp; palettes</h1>
-        <p class="riddle">Each story's colour palette, visual assets and Kokoro voice lines. Click a swatch to copy it; click a shape to morph it.</p>
+        <p class="eyebrow">Material 3 Expressive · seed #6750A4</p>
+        <h1>Five stories,<br />two colours each</h1>
+        <p>Every character and prop is one flat fill and one same-hue ink. Open a story to switch expression tiers, cut between six camera angles and hear the Kokoro voice lines.</p>
       </div>
-      <svg class="shape-svg hero-shape" viewBox="0 0 100 100" data-shapes="sided-cookie12,soft-burst,flower,gem" aria-label="Morph the batch shape"><path /></svg>
+      <svg class="m3-morph" viewBox="0 0 100 100" data-shapes="sided-cookie12,soft-burst,flower,gem" aria-label="Morph the batch shape"><path /></svg>
     </section>
 
-    <section class="section" id="system">
-      <h2>System palette <small>Claro / Oscuro, from ./assets/m3</small></h2>
-      <div class="swatches">
-        <button class="swatch" data-hex="#6750a4" data-var="--primary" style="--sw: var(--primary); --sw-on: var(--on-primary)">
-          <span class="fill">Aa <small>6.44:1 / 7.71:1</small></span>
-          <span class="meta"><b>Primary (seed)</b><code>--primary</code><code>#6750a4 / #d0bcff</code><span class="contrast">on --on-primary #ffffff / #381e72</span></span>
-        </button>
-        <button class="swatch" data-hex="#eaddff" data-var="--primary-container" style="--sw: var(--primary-container); --sw-on: var(--on-primary-container)">
-          <span class="fill">Aa <small>13.32:1 / 7.23:1</small></span>
-          <span class="meta"><b>Primary container</b><code>--primary-container</code><code>#eaddff / #4f378b</code><span class="contrast">on --on-primary-container #21005d / #eaddff</span></span>
-        </button>
-        <button class="swatch" data-hex="#625b71" data-var="--secondary" style="--sw: var(--secondary); --sw-on: var(--on-secondary)">
-          <span class="fill">Aa <small>6.45:1 / 7.74:1</small></span>
-          <span class="meta"><b>Secondary</b><code>--secondary</code><code>#625b71 / #ccc2dc</code><span class="contrast">on --on-secondary #ffffff / #332d41</span></span>
-        </button>
-        <button class="swatch" data-hex="#7d5260" data-var="--tertiary" style="--sw: var(--tertiary); --sw-on: var(--on-tertiary)">
-          <span class="fill">Aa <small>6.47:1 / 7.75:1</small></span>
-          <span class="meta"><b>Tertiary</b><code>--tertiary</code><code>#7d5260 / #efb8c8</code><span class="contrast">on --on-tertiary #ffffff / #492532</span></span>
-        </button>
-        <button class="swatch" data-hex="#fef7ff" data-var="--surface" style="--sw: var(--surface); --sw-on: var(--on-surface)">
-          <span class="fill">Aa <small>16.23:1 / 14.35:1</small></span>
-          <span class="meta"><b>Surface</b><code>--surface</code><code>#fef7ff / #141218</code><span class="contrast">on --on-surface #1d1b20 / #e6e0e9</span></span>
-        </button>
-        <button class="swatch" data-hex="#b3261e" data-var="--error" style="--sw: var(--error); --sw-on: var(--on-error)">
-          <span class="fill">Aa <small>6.54:1 / 7.66:1</small></span>
-          <span class="meta"><b>Error</b><code>--error</code><code>#b3261e / #f2b8b5</code><span class="contrast">on --on-error #ffffff / #601410</span></span>
-        </button>
-      </div>
-    </section>
-
-    <section class="section" id="stories">
-      <h2>Stories <small>66 Kokoro voice lines</small></h2>
-      <div class="stories">
-        <a class="story-card s01" href="./stories/01-get-out/index.html">
-          <span class="num">STORY 01</span>
-          <svg class="shape-svg" viewBox="0 0 100 100" data-shapes="arch" aria-hidden="true"><path /></svg>
-          <h3>GET OUT</h3>
-          <p>The ghost thinks it wants an empty house. It has had one for 90 years.</p>
-          <div class="strip" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-          <div class="chips"><span class="chip filled">10 voice lines</span><span class="chip">GHOST · MILO · FRIEND</span></div>
-          <span class="btn open">Open palette &amp; assets</span>
+    <section class="sec" id="stories">
+      <div class="sec-head"><svg class="m3-morph" viewBox="0 0 100 100" data-shapes="soft-burst,sided-cookie9"><path /></svg>
+        <h2>Stories</h2><p>66 voice lines · 30 camera angles</p></div>
+      <div class="story-grid">
+        <a class="story-tile" href="./stories/01-get-out/index.html">
+          <div class="thumb"><img src="./stories/01-get-out/thumb.svg" alt="GET OUT: a shot from the story" /></div>
+          <div>
+            <span class="num">STORY 01</span>
+            <h3>GET OUT</h3>
+            <p>The ghost thinks it wants an empty house. It has had one for 90 years.</p>
+            <div class="pairs" aria-label="Character colour pairs">
+              <span style="--fill:#B8FFE6; --ink:#0F4F44" title="GHOST #B8FFE6 / #0F4F44"></span>
+              <span style="--fill:#F5B8FF; --ink:#521861" title="MILO #F5B8FF / #521861"></span>
+              <span style="--fill:#FFE88A; --ink:#6B4C08" title="FRIEND #FFE88A / #6B4C08"></span>
+            </div>
+          </div>
         </a>
-        <a class="story-card s02" href="./stories/02-unexpected-item/index.html">
-          <span class="num">STORY 02</span>
-          <svg class="shape-svg" viewBox="0 0 100 100" data-shapes="sided-cookie9" aria-hidden="true"><path /></svg>
-          <h3>UNEXPECTED ITEM</h3>
-          <p>Dev would rather be a man in a blackout than a man alone on his birthday.</p>
-          <div class="strip" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-          <div class="chips"><span class="chip filled">13 voice lines</span><span class="chip">KIOSK · DEV · BRENDA</span></div>
-          <span class="btn open">Open palette &amp; assets</span>
+        <a class="story-tile" href="./stories/02-unexpected-item/index.html">
+          <div class="thumb"><img src="./stories/02-unexpected-item/thumb.svg" alt="UNEXPECTED ITEM: a shot from the story" /></div>
+          <div>
+            <span class="num">STORY 02</span>
+            <h3>UNEXPECTED ITEM</h3>
+            <p>Dev would rather be a man in a blackout than a man alone on his birthday.</p>
+            <div class="pairs" aria-label="Character colour pairs">
+              <span style="--fill:#A8CCFF; --ink:#183466" title="DEV #A8CCFF / #183466"></span>
+              <span style="--fill:#B9E8C9; --ink:#1E4D32" title="BRENDA #B9E8C9 / #1E4D32"></span>
+              <span style="--fill:#FF8C94; --ink:#6E1422" title="KIOSK #FF8C94 / #6E1422"></span>
+              <span style="--fill:#FFD38A; --ink:#73420D" title="KIOSK (warm) #FFD38A / #73420D"></span>
+            </div>
+          </div>
         </a>
-        <a class="story-card s03" href="./stories/03-scam-likely/index.html">
-          <span class="num">STORY 03</span>
-          <svg class="shape-svg" viewBox="0 0 100 100" data-shapes="heart" aria-hidden="true"><path /></svg>
-          <h3>SCAM LIKELY</h3>
-          <p>Kyle needs a card number. Walt needs someone to cook with.</p>
-          <div class="strip" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-          <div class="chips"><span class="chip filled">16 voice lines</span><span class="chip">WALT · KYLE</span></div>
-          <span class="btn open">Open palette &amp; assets</span>
+        <a class="story-tile" href="./stories/03-scam-likely/index.html">
+          <div class="thumb"><img src="./stories/03-scam-likely/thumb.svg" alt="SCAM LIKELY: a shot from the story" /></div>
+          <div>
+            <span class="num">STORY 03</span>
+            <h3>SCAM LIKELY</h3>
+            <p>Kyle needs a card number. Walt needs someone to cook with.</p>
+            <div class="pairs" aria-label="Character colour pairs">
+              <span style="--fill:#FFD7A8; --ink:#6B3410" title="WALT #FFD7A8 / #6B3410"></span>
+              <span style="--fill:#96ECEB; --ink:#0E5459" title="KYLE #96ECEB / #0E5459"></span>
+            </div>
+          </div>
         </a>
-        <a class="story-card s04" href="./stories/04-the-board/index.html">
-          <span class="num">STORY 04</span>
-          <svg class="shape-svg" viewBox="0 0 100 100" data-shapes="pentagon" aria-hidden="true"><path /></svg>
-          <h3>THE BOARD</h3>
-          <p>Theo is sure everyone at the gym is watching him. He's right.</p>
-          <div class="strip" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-          <div class="chips"><span class="chip filled">12 voice lines</span><span class="chip">THEO · RON · GIANT</span></div>
-          <span class="btn open">Open palette &amp; assets</span>
+        <a class="story-tile" href="./stories/04-the-board/index.html">
+          <div class="thumb"><img src="./stories/04-the-board/thumb.svg" alt="THE BOARD: a shot from the story" /></div>
+          <div>
+            <span class="num">STORY 04</span>
+            <h3>THE BOARD</h3>
+            <p>Theo is sure everyone at the gym is watching him. He's right.</p>
+            <div class="pairs" aria-label="Character colour pairs">
+              <span style="--fill:#FF99DC; --ink:#6B124D" title="THEO #FF99DC / #6B124D"></span>
+              <span style="--fill:#B8A8FF; --ink:#2E1E73" title="BIG RON #B8A8FF / #2E1E73"></span>
+              <span style="--fill:#B5F2C6; --ink:#19542D" title="SOBBING GIANT #B5F2C6 / #19542D"></span>
+            </div>
+          </div>
         </a>
-        <a class="story-card s05" href="./stories/05-frost-signal/index.html">
-          <span class="num">STORY 05</span>
-          <svg class="shape-svg" viewBox="0 0 100 100" data-shapes="very-sunny" aria-hidden="true"><path /></svg>
-          <h3>FROST SIGNAL</h3>
-          <p>Nora counts the days she's been alone. Counting is what keeps her from noticing she isn't.</p>
-          <div class="strip" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-          <div class="chips"><span class="chip filled">15 voice lines</span><span class="chip">NORA · OTTO</span></div>
-          <span class="btn open">Open palette &amp; assets</span>
+        <a class="story-tile" href="./stories/05-frost-signal/index.html">
+          <div class="thumb"><img src="./stories/05-frost-signal/thumb.svg" alt="FROST SIGNAL: a shot from the story" /></div>
+          <div>
+            <span class="num">STORY 05</span>
+            <h3>FROST SIGNAL</h3>
+            <p>Nora counts the days she's been alone. Counting is what keeps her from noticing she isn't.</p>
+            <div class="pairs" aria-label="Character colour pairs">
+              <span style="--fill:#9EE6FF; --ink:#0E456B" title="NORA #9EE6FF / #0E456B"></span>
+              <span style="--fill:#FFC194; --ink:#73300E" title="OTTO #FFC194 / #73300E"></span>
+              <span style="--fill:#FFF0A6; --ink:#664F0C" title="GERALD #FFF0A6 / #664F0C"></span>
+            </div>
+          </div>
         </a>
       </div>
     </section>
 
-    <footer class="bravo-credit" id="credit">
-      <svg class="shape-svg burst" viewBox="0 0 100 100" data-shapes="soft-burst,sided-cookie12,burst,flower" aria-label="Clap burst"><path /></svg>
+    <section class="sec" id="system">
+      <div class="sec-head"><svg class="m3-morph" viewBox="0 0 100 100" data-shapes="gem,heart"><path /></svg>
+        <h2>UI system palette</h2><p>Claro / Oscuro roles from ./assets/m3</p></div>
+      <div class="swatch-board">
+        <article class="swatch-card" style="--fill:#6750A4; --ink:#D0BCFF">
+          <svg class="token" viewBox="0 0 100 100" aria-hidden="true"><path class="outer" data-shape="sided-cookie9" /><path class="inner" data-shape="soft-burst" transform="translate(32 32) scale(0.36)" /></svg>
+          <h3>Primary</h3>
+          <div class="hexes"><button class="chip" data-copy="#6750A4">#6750A4</button><button class="chip" data-copy="#D0BCFF">#D0BCFF</button></div>
+          <p class="ratio">Claro / Oscuro · on-primary 6.44:1 / 7.71:1</p>
+        </article>
+        <article class="swatch-card" style="--fill:#EADDFF; --ink:#4F378B">
+          <svg class="token" viewBox="0 0 100 100" aria-hidden="true"><path class="outer" data-shape="sided-cookie9" /><path class="inner" data-shape="soft-burst" transform="translate(32 32) scale(0.36)" /></svg>
+          <h3>Primary container</h3>
+          <div class="hexes"><button class="chip" data-copy="#EADDFF">#EADDFF</button><button class="chip" data-copy="#4F378B">#4F378B</button></div>
+          <p class="ratio">Claro / Oscuro · on-container 13.32:1 / 7.23:1</p>
+        </article>
+        <article class="swatch-card" style="--fill:#FEF7FF; --ink:#141218">
+          <svg class="token" viewBox="0 0 100 100" aria-hidden="true"><path class="outer" data-shape="sided-cookie9" /><path class="inner" data-shape="soft-burst" transform="translate(32 32) scale(0.36)" /></svg>
+          <h3>Surface</h3>
+          <div class="hexes"><button class="chip" data-copy="#FEF7FF">#FEF7FF</button><button class="chip" data-copy="#141218">#141218</button></div>
+          <p class="ratio">Claro / Oscuro · on-surface 16.23:1 / 14.35:1</p>
+        </article>
+        <article class="swatch-card" style="--fill:#F3EDF7; --ink:#211F26">
+          <svg class="token" viewBox="0 0 100 100" aria-hidden="true"><path class="outer" data-shape="sided-cookie9" /><path class="inner" data-shape="soft-burst" transform="translate(32 32) scale(0.36)" /></svg>
+          <h3>Surface container</h3>
+          <div class="hexes"><button class="chip" data-copy="#F3EDF7">#F3EDF7</button><button class="chip" data-copy="#211F26">#211F26</button></div>
+          <p class="ratio">Claro / Oscuro · tonal card step</p>
+        </article>
+        <article class="swatch-card" style="--fill:#0B0910; --ink:#E6E0E9">
+          <svg class="token" viewBox="0 0 100 100" aria-hidden="true"><path class="outer" data-shape="sided-cookie9" /><path class="inner" data-shape="soft-burst" transform="translate(32 32) scale(0.36)" /></svg>
+          <h3>Stage frame</h3>
+          <div class="hexes"><button class="chip" data-copy="#0B0910">#0B0910</button><button class="chip" data-copy="#E6E0E9">#E6E0E9</button></div>
+          <p class="ratio">Both themes · art viewport, 15.27:1</p>
+        </article>
+      </div>
+    </section>
+
+    <article class="bravo-credit" id="credit">
+      <svg class="m3-morph" viewBox="0 0 100 100" data-shapes="soft-burst,sided-cookie12,burst,flower" aria-label="Clap burst"><path /></svg>
       <div>
         <h2>Bravo!</h2>
         <p>Stories broken &amp; written with the <code>bravo</code> skill.</p>
-        <button class="btn" data-clap>Play Bravo Clap</button>
+        <div class="clap-row">
+          <button data-clap><i>celebration</i><span>Play Bravo Clap</span></button>
+          <progress class="m3-progress wavy" data-clap-progress value="0" max="100"></progress>
+        </div>
         <p class="bbc-note">Clap: BBC Sound Effects (<a href="https://sound-effects.bbcrewind.co.uk/">sound-effects.bbcrewind.co.uk</a>),
           RemArc licence, kept local and never redistributed here; this public copy plays a synthetic FFmpeg applause.
           See <a href="./assets/audio/BBC-CLAP-ATTRIBUTION.md">BBC-CLAP-ATTRIBUTION.md</a>.</p>
@@ -149,12 +153,22 @@
         <source src="./assets/audio/clap-final.wav" type="audio/wav" />
         <source src="./assets/audio/clap-preview.wav" type="audio/wav" />
       </audio>
-    </footer>
+    </article>
   </main>
+
+  <div class="m3-fab-corner">
+    <div class="m3-fab-menu">
+      <button class="m3-menu-item" data-toggle-theme><i>dark_mode</i><span>Oscuro</span></button>
+      <button class="m3-menu-item" data-go="#stories"><i>movie</i><span>Stories</span></button>
+      <button class="m3-menu-item" data-go="#credit"><i>celebration</i><span>Bravo credit</span></button>
+    </div>
+    <button class="m3-fab large" aria-label="Menu"><i>menu</i></button>
+  </div>
 
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/MorphSVGPlugin.min.js"></script>
   <script src="./assets/m3/lib/m3-shapes.js"></script>
-  <script src="./scripts/preview.js"></script>
+  <script src="./scripts/glopsicle-boil.js"></script>
+  <script src="./scripts/m3-components.js"></script>
 </body>
 </html>
