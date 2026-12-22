@@ -1,0 +1,90 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #0B0910; overflow: hidden; }
+    #shot3-frame {
+      position: absolute; left: 108px; top: 44px; width: 864px; height: 1080px;
+      overflow: hidden; border-radius: 10px 10px 22px 22px; background: #0B0910;
+      -webkit-mask:
+        radial-gradient(circle at 50% 100%, #000 18px, transparent 18.5px) 0 0 / 36px 18px repeat-x,
+        linear-gradient(#000 0 0) 0 17px / 100% 100% no-repeat;
+      mask:
+        radial-gradient(circle at 50% 100%, #000 18px, transparent 18.5px) 0 0 / 36px 18px repeat-x,
+        linear-gradient(#000 0 0) 0 17px / 100% 100% no-repeat;
+    }
+    #shot3-cam { position: absolute; inset: 0; transform-origin: 50% 55%; }
+    #shot3-art svg { display: block; width: 864px; height: 1080px; }
+    #shot3-art .boil { filter: url(#shot3-boil); }
+    #shot3-caps .cap {
+      position: absolute; left: 60px; right: 60px; top: 1150px; height: 170px;
+      display: flex; align-items: center; justify-content: center; text-align: center;
+    }
+    #shot3-caps .cap-in { width: 100%; }
+    #shot3-caps p { margin: 0; }
+    #shot3-caps .who { font: 700 28px/1.2 Outfit, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.85; margin-bottom: 8px; }
+    #shot3-caps .line { font: 700 46px/1.15 Outfit, sans-serif; text-wrap: balance; }
+    #shot3-caps .paren { font: italic 400 36px/1.2 Nunito, sans-serif; color: #B9B0C8; }
+  </style>
+  <div id="root" data-composition-id="shot3" data-width="1080" data-height="1350">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <filter id="shot3-boil" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence id="shot3-noise" type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="1" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </svg>
+    <div id="shot3-frame"><div id="shot3-cam"><div id="shot3-art" data-layout-ignore><svg viewBox="0 0 400 500" role="img" aria-label="Behind the bed edge: the inflated ghost fills the ceiling over Milo, who eats dry cereal"><rect width="400" height="500" fill="#29394A"/><rect width="400" height="18" fill="#3A4A5C"/><g class="boil"><path d="M40 18l0 340M110 18l0 340M290 18l0 340M360 18l0 340" fill="none" stroke="#3A4A5C" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M318 206l58 0 0 80-58 0z" fill="#E6DCB4"/><g class="boil" data-entity="set" data-fill="#7A709A" data-ink="#221D35" stroke-linecap="round" stroke-linejoin="round"><path d="M314 202c22-1 44-1 66 0l0 88c-22 1-44 1-66 0zM347 202l0 88M314 246l66 0" fill="none" stroke="#221D35" stroke-width="3"/><circle cx="334" cy="226" r="9" fill="#221D35"/></g><g class="boil" data-entity="ghost" data-fill="#B8FFE6" data-ink="#0F4F44" data-mouth="#1F7A68" stroke-linecap="round" stroke-linejoin="round" transform="translate(12.5 -22) scale(1.25)"><path d="M24 136c-16 8-22 24-18 38c3 10 15 9 19-1c4-9 6-18 6-28" fill="#B8FFE6" stroke="#0F4F44" stroke-width="2.6"/><path d="M278 136c16 8 22 24 18 38c-3 10-15 9-19-1c-4-9-6-18-6-28" fill="#B8FFE6" stroke="#0F4F44" stroke-width="2.6"/><path d="M34 24C90 12 210 12 266 24C296 46 302 104 284 148C278 166 286 180 276 192C268 202 254 198 246 190C236 202 220 208 208 196C198 210 178 214 166 200C154 214 132 214 122 200C110 212 92 210 84 196C72 206 54 204 48 190C36 198 20 190 22 174C10 148 2 68 34 24Z" fill="#B8FFE6" stroke="#0F4F44" stroke-width="3.5"/><path d="M56 28c6 9 10 20 10 32M244 28c-6 9-10 20-10 32M120 22c2 6 3 11 2 16M182 22c-2 6-3 11-2 16" fill="none" stroke="#0F4F44" stroke-width="1.4"/><path d="M30 70c-6 24-6 50 0 74M272 70c6 24 6 50 0 74M96 176c18 8 90 8 108 0" fill="none" stroke="#0F4F44" stroke-width="1.2"/><g transform="translate(15 -10) scale(.9)"><path d="M100 96c10-3 22 1 32 9M200 92c-10-2-23 3-32 12" fill="none" stroke="#0F4F44" stroke-width="3.6"/><path d="M145 94c-1 5 0 9 2 12M155 93c1 5 0 10-2 13" fill="none" stroke="#0F4F44" stroke-width="1.2"/><ellipse cx="120" cy="115" rx="14" ry="10" fill="#B8FFE6" stroke="#0F4F44" stroke-width="2"/><path d="M105.4 113.8C106 104 113 104 120 104C127 104 134 104 134.6 116.2Z" fill="#B8FFE6" stroke="#0F4F44" stroke-width="2"/><circle cx="120" cy="121.5" r="2.3" fill="#0F4F44"/><path d="M104.4 114.3C114.4 115.4 125.6 117.6 135.6 116.2" fill="none" stroke="#0F4F44" stroke-width="2.8"/><ellipse cx="180" cy="116" rx="13" ry="8" fill="#B8FFE6" stroke="#0F4F44" stroke-width="2"/><path d="M166.4 119.3C167 107.2 173.5 107 180 107C186.5 107 193 107.2 193.6 116.5Z" fill="#B8FFE6" stroke="#0F4F44" stroke-width="2"/><circle cx="181" cy="124" r="2.2" fill="#0F4F44"/><path d="M165.4 119.8C174.8 120.9 185.2 117.9 194.6 116.5" fill="none" stroke="#0F4F44" stroke-width="2.8"/><path d="M108 122c6 2 18 2 24-1M169 122c6 1.5 16 1.5 22-1" fill="none" stroke="#0F4F44" stroke-width="1.4"/><path d="M108 128c5 2.5 12 3 18 1M110 133.5c4 2 9 2.5 14 .5M113 138.5c3 1.5 6 1.5 9 0M170 128c5 2.5 12 2.5 18 0M173 133c4 2 9 2 13 0M176 138c3 1.5 6 1.5 8 0" fill="none" stroke="#0F4F44" stroke-width="1.2"/><path d="M124 171c5-4 9 3 14-1s9 3 14-1 9 3 14-1 8 3 11 0" fill="none" stroke="#0F4F44" stroke-width="2.7"/><path d="M120 166c-3 3-3 7 0 10M181 165c3 3 3 7 0 10M140 186c3 2 7 2 10 0M144 191c2 1 5 1 7 0" fill="none" stroke="#0F4F44" stroke-width="1.2"/><path d="M201 77c-4 6-6 10-3 13c3 2.5 7 .5 6.5-3.5c-.5-3-2-6-3.5-9.5z" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.4"/></g></g><g class="boil" data-entity="milo" data-fill="#F5B8FF" data-ink="#521861" data-mouth="#8C3BA0" stroke-linecap="round" stroke-linejoin="round" transform="translate(72.5 174) scale(.85)"><path d="M150 36c-31 0-47 24-47 56c0 14 1 28 1 40c-24 3-38 13-42 32c-6 28-4 52 1 76c2 7 8 9 15 9c46 3 98 3 144 0c7 0 13-2 15-9c5-24 7-48 1-76c-4-19-18-29-42-32c0-12 1-26 1-40c0-32-16-56-47-56z" fill="#F5B8FF" stroke="#521861" stroke-width="4.9"/><path d="M106 138c12 15 28 28 44 38c16-10 32-23 44-38" fill="none" stroke="#521861" stroke-width="2.6"/><path d="M138 150l6 6 6-6 6 6 6-6" fill="none" stroke="#521861" stroke-width="1.6"/><path d="M150 176c1 24 0 48-1 72M98 214c10 2 22 2 30 0M172 214c10 2 22 2 30 0M70 168c8 6 14 6 22 2M230 168c-8 6-14 6-22 2" fill="none" stroke="#521861" stroke-width="1.9"/><circle cx="160" cy="196" r="2.6" fill="#521861"/><circle cx="160" cy="222" r="2.6" fill="#521861"/><path d="M141 91c-7 3-10 11-7 17c3 6 12 7 16 5c6 3 14 1 16-6c2-7-4-14-11-16c-5-1-10-1-14 0z" fill="#F5B8FF" stroke="#521861" stroke-width="3.1"/><path d="M141 108c2 1 4 1 5 0M154 108c2 1 4 1 5 0" fill="none" stroke="#521861" stroke-width="1.5"/><ellipse cx="132" cy="80" rx="9" ry="8" fill="#F5B8FF" stroke="#521861" stroke-width="2.6"/><path d="M122.4 81C123 71.2 127.5 71 132 71C136.5 71 141 71.2 141.6 80.6Z" fill="#F5B8FF" stroke="#521861" stroke-width="2.6"/><circle cx="133" cy="84.2" r="2.2" fill="#521861"/><path d="M121.4 81.5C128.4 82.6 135.6 82 142.6 80.6" fill="none" stroke="#521861" stroke-width="4"/><ellipse cx="168" cy="80" rx="9" ry="8" fill="#F5B8FF" stroke="#521861" stroke-width="2.6"/><path d="M158.4 81.1C159 71.2 163.5 71 168 71C172.5 71 177 71.2 177.6 81.5Z" fill="#F5B8FF" stroke="#521861" stroke-width="2.6"/><circle cx="168" cy="84.7" r="2.2" fill="#521861"/><path d="M157.4 81.6C164.4 82.7 171.6 82.9 178.6 81.5" fill="none" stroke="#521861" stroke-width="4"/><path d="M121 64c7-1 15-1 22 1M157 65c7-1 15-1 22 0" fill="none" stroke="#521861" stroke-width="4.5"/><path d="M125 92c4 2 10 2 14 0M161 92c4 2 10 2 14 0" fill="none" stroke="#521861" stroke-width="1.5"/><path d="M137 124c9 1 19 1 27-.5" fill="none" stroke="#521861" stroke-width="3.5"/><path d="M135 121c-2 2-2 5 0 6" fill="none" stroke="#521861" stroke-width="1.5"/><path d="M164 116c4 4 6 9 5 14" fill="none" stroke="#521861" stroke-width="1.6"/><path d="M78 178C66 160 72 140 92 136C104 134 112 144 108 156" fill="#F5B8FF" stroke="#521861" stroke-width="3.8"/><path d="M100 150l30-34c3-3 7-1 6 3l-28 36z" fill="#F5B8FF" stroke="#521861" stroke-width="2.8"/><path d="M126 118c4-8 14-10 18-4c3 5-2 12-10 13c-6 1-10-3-8-9z" fill="#F5B8FF" stroke="#521861" stroke-width="2.8"/><path d="M90 146c-8 4-10 16-2 22c8 5 18 1 19-7c1-6-3-12-9-15" fill="#F5B8FF" stroke="#521861" stroke-width="3.5"/><path d="M222 176C238 186 244 206 232 220C224 230 210 228 204 220" fill="#F5B8FF" stroke="#521861" stroke-width="3.8"/></g><g class="boil" data-entity="cereal" data-fill="#FFD29D" data-ink="#7A4212" stroke-linecap="round" stroke-linejoin="round" transform="translate(196 250) scale(.5) rotate(-8 160 160)"><path d="M192 74C204 68 214 62 226 58C228 120 229 184 231 246C220 252 208 257 196 262Z" fill="#FFD29D" stroke="#7A4212" stroke-width="7.6"/><path d="M96 74C120 70 168 70 192 74L196 262C164 267 124 267 100 262Z" fill="#FFD29D" stroke="#7A4212" stroke-width="8"/><path d="M96 74C99 60 103 48 108 38C128 42 150 44 170 44C178 54 186 64 192 74C160 72 128 72 96 74Z" fill="#FFD29D" stroke="#7A4212" stroke-width="6.8"/><path d="M192 74C196 62 202 52 208 44C214 48 220 52 226 58C214 62 204 68 192 74Z" fill="#FFD29D" stroke="#7A4212" stroke-width="6"/><path d="M114 186C116 214 172 214 176 186Z" fill="#FFD29D" stroke="#7A4212" stroke-width="5.2"/><path d="M110 186c22 2 46 2 70 0M128 214c8 6 26 6 34 0" fill="none" stroke="#7A4212" stroke-width="4"/><circle cx="124" cy="178" r="5.5" fill="#FFD29D" stroke="#7A4212" stroke-width="3.6"/><circle cx="124.4" cy="177.7" r="1.9" fill="#7A4212"/><circle cx="138" cy="172" r="5.5" fill="#FFD29D" stroke="#7A4212" stroke-width="3.6"/><circle cx="138.4" cy="171.7" r="1.9" fill="#7A4212"/><circle cx="152" cy="176" r="5.5" fill="#FFD29D" stroke="#7A4212" stroke-width="3.6"/><circle cx="152.4" cy="175.7" r="1.9" fill="#7A4212"/><circle cx="166" cy="179" r="5.5" fill="#FFD29D" stroke="#7A4212" stroke-width="3.6"/><circle cx="166.4" cy="178.7" r="1.9" fill="#7A4212"/><circle cx="131" cy="164" r="5.5" fill="#FFD29D" stroke="#7A4212" stroke-width="3.6"/><circle cx="131.4" cy="163.7" r="1.9" fill="#7A4212"/><circle cx="146" cy="162" r="5.5" fill="#FFD29D" stroke="#7A4212" stroke-width="3.6"/><circle cx="146.4" cy="161.7" r="1.9" fill="#7A4212"/><circle cx="159" cy="166" r="5.5" fill="#FFD29D" stroke="#7A4212" stroke-width="3.6"/><circle cx="159.4" cy="165.7" r="1.9" fill="#7A4212"/><path d="M112 96c8-4 14 4 22 0s14 4 22 0 14 4 22 0M114 112c10-3 18 3 28 0s18 3 28 0M120 128c8 0 16 0 24 0" fill="none" stroke="#7A4212" stroke-width="4.4"/><path d="M140 236c8 1 18 1 26 0M138 244c10 1 22 1 30 0" fill="none" stroke="#7A4212" stroke-width="2.8"/><path d="M202 90l18-6M202 104l18-5M202 118l18-5M202 132l18-4M202 146l12-3M202 160l18-4M202 174l14-3" fill="none" stroke="#7A4212" stroke-width="2.6"/><path d="M104 140c-2 10-1 22 1 32M188 230c-6 4-10 10-10 18M100 250c8 2 16 2 24 1" fill="none" stroke="#7A4212" stroke-width="2.8"/></g><g class="boil" data-entity="cereal" data-fill="#FFD29D" data-ink="#7A4212" stroke-linecap="round" stroke-linejoin="round"><circle cx="191" cy="268" r="4.5" fill="#FFD29D" stroke="#7A4212" stroke-width="1.8"/><circle cx="191.4" cy="267.7" r="1.5" fill="#7A4212"/><circle cx="199" cy="262" r="4" fill="#FFD29D" stroke="#7A4212" stroke-width="1.8"/><circle cx="199.4" cy="261.7" r="1.4" fill="#7A4212"/><circle cx="248" cy="357" r="5" fill="#FFD29D" stroke="#7A4212" stroke-width="1.8"/><circle cx="248.4" cy="356.7" r="1.7" fill="#7A4212"/><circle cx="262" cy="366" r="5" fill="#FFD29D" stroke="#7A4212" stroke-width="1.8"/><circle cx="262.4" cy="365.7" r="1.7" fill="#7A4212"/><circle cx="120" cy="374" r="5" fill="#FFD29D" stroke="#7A4212" stroke-width="1.8"/><circle cx="120.4" cy="373.7" r="1.7" fill="#7A4212"/><circle cx="300" cy="380" r="5" fill="#FFD29D" stroke="#7A4212" stroke-width="1.8"/><circle cx="300.4" cy="379.7" r="1.7" fill="#7A4212"/></g><g class="boil" data-entity="set" data-fill="#7A709A" data-ink="#221D35" stroke-linecap="round" stroke-linejoin="round"><path d="M-10 352C80 338 220 336 410 346L410 510L-10 510Z" fill="#7A709A" stroke="#221D35" stroke-width="4.5"/><path d="M30 380C56 402 68 440 62 500M150 372C170 402 176 452 170 500M300 366C290 400 296 452 310 500" fill="none" stroke="#221D35" stroke-width="2"/><path d="M-10 366C90 354 230 352 410 362" fill="none" stroke="#221D35" stroke-width="1.6"/><path d="M90 420l6 10M230 410l-4 12M350 430l4 10" fill="none" stroke="#221D35" stroke-width="1.4"/></g><g class="boil" data-entity="cereal" data-fill="#FFD29D" data-ink="#7A4212" stroke-linecap="round" stroke-linejoin="round"><circle cx="248" cy="357" r="5" fill="#FFD29D" stroke="#7A4212" stroke-width="1.8"/><circle cx="248.4" cy="356.7" r="1.7" fill="#7A4212"/><circle cx="263" cy="368" r="5" fill="#FFD29D" stroke="#7A4212" stroke-width="1.8"/><circle cx="263.4" cy="367.7" r="1.7" fill="#7A4212"/><circle cx="120" cy="376" r="5" fill="#FFD29D" stroke="#7A4212" stroke-width="1.8"/><circle cx="120.4" cy="375.7" r="1.7" fill="#7A4212"/><circle cx="330" cy="384" r="5" fill="#FFD29D" stroke="#7A4212" stroke-width="1.8"/><circle cx="330.4" cy="383.7" r="1.7" fill="#7A4212"/></g></svg></div></div></div>
+    <div id="shot3-caps">
+      <div id="shot3-cap1" class="cap clip" data-start="0.500" data-duration="1.454" data-track-index="2"><div class="cap-in"><p class="who" style="color:#B8FFE6">GHOST</p><p class="line" style="color:#B8FFE6">...what?</p></div></div>
+      <div id="shot3-cap2" class="cap clip" data-start="1.954" data-duration="3.376" data-track-index="2"><div class="cap-in"><p class="who" style="color:#B8FFE6">GHOST</p><p class="line" style="color:#B8FFE6">i&#x27;ve said two words in ninety years.</p></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#shot3-cam", { scale: 1 }, { scale: 1.035, duration: 5.370, ease: "none" }, 0);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 0.000);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 0.125);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 0.250);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 0.375);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 0.500);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 0.625);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 0.750);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 0.875);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 1.000);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 1.125);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 1.250);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 1.375);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 1.500);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 1.625);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 1.750);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 1.875);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 2.000);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 2.125);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 2.250);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 2.375);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 2.500);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 2.625);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 2.750);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 2.875);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 3.000);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 3.125);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 3.250);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 3.375);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 3.500);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 3.625);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 3.750);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 3.875);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 4.000);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 4.125);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 4.250);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 4.375);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 4.500);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 4.625);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 4.750);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 4.875);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 5.000);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 5.125);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 5.250);
+    tl.fromTo("#shot3-cap1 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 0.500);
+    tl.fromTo("#shot3-cap2 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 1.954);
+    window.__timelines["shot3"] = tl;
+  </script>
+</template>

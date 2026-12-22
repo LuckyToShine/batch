@@ -1,0 +1,105 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #0B0910; overflow: hidden; }
+    #shot1-frame {
+      position: absolute; left: 108px; top: 44px; width: 864px; height: 1080px;
+      overflow: hidden; border-radius: 10px 10px 22px 22px; background: #0B0910;
+      -webkit-mask:
+        radial-gradient(circle at 50% 100%, #000 18px, transparent 18.5px) 0 0 / 36px 18px repeat-x,
+        linear-gradient(#000 0 0) 0 17px / 100% 100% no-repeat;
+      mask:
+        radial-gradient(circle at 50% 100%, #000 18px, transparent 18.5px) 0 0 / 36px 18px repeat-x,
+        linear-gradient(#000 0 0) 0 17px / 100% 100% no-repeat;
+    }
+    #shot1-cam { position: absolute; inset: 0; transform-origin: 50% 55%; }
+    #shot1-art svg { display: block; width: 864px; height: 1080px; }
+    #shot1-art .boil { filter: url(#shot1-boil); }
+    #shot1-caps .cap {
+      position: absolute; left: 60px; right: 60px; top: 1150px; height: 170px;
+      display: flex; align-items: center; justify-content: center; text-align: center;
+    }
+    #shot1-caps .cap-in { width: 100%; }
+    #shot1-caps p { margin: 0; }
+    #shot1-caps .who { font: 700 28px/1.2 Outfit, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.85; margin-bottom: 8px; }
+    #shot1-caps .line { font: 700 46px/1.15 Outfit, sans-serif; text-wrap: balance; }
+    #shot1-caps .paren { font: italic 400 36px/1.2 Nunito, sans-serif; color: #B9B0C8; }
+  </style>
+  <div id="root" data-composition-id="shot1" data-width="1080" data-height="1350">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <filter id="shot1-boil" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence id="shot1-noise" type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="1" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </svg>
+    <div id="shot1-frame"><div id="shot1-cam"><div id="shot1-art" data-layout-ignore><svg viewBox="0 0 400 500" role="img" aria-label="Bird's-eye view of two tiny huts thirty-one feet apart in flat snow; an orange light blinks at the far hut"><g class="boil" data-entity="snowfield" data-fill="#B4BED6" data-ink="#7A86A6" stroke-linecap="round" stroke-linejoin="round"><rect x="-20" y="-20" width="440" height="540" fill="#B4BED6"/><path d="M-10 0q7 -3 14 -2.5M-6 5q5.6 -1.8 11.2 -2M87.3 72.6q25.5 -5 51 -9.2M184.6 135.2q24 -7 48 -8.6M281.9 186.9q22.5 -3 45 -8.1M285.9 191.9q18 -1.8 36 -6.3M379.2 237q21 -5 42 -7.6M56.5 296q19.5 -7 39 -7M153.8 366.6q18 -3 36 -6.5M157.8 371.6q14.4 -1.8 28.8 -5M251.1 440.4q16.5 -5 33 -5.9M348.4 6.5q15 -7 30 -5.4M25.7 60.7q13.5 -3 27 -4.9M29.7 65.7q10.8 -1.8 21.6 -3.8M123 109.9q12 -5 24 -4.3M220.3 165.7q10.5 -7 21 -3.8M317.6 233.4q9 -3 18 -3.2M321.6 238.4q7.2 -1.8 14.4 -2.5M-5.1 307.6q7.5 -5 15 -2.7M92.2 376.7q26 -7 52 -9.4M189.5 434q24.5 -3 49 -8.8M193.5 439q19.6 -1.8 39.2 -6.9M286.8 483.5q23 -5 46 -8.3M384.1 36.4q21.5 -7 43 -7.7M61.4 100.8q20 -3 40 -7.2M65.4 105.8q16 -1.8 32 -5.6M158.7 174.2q18.5 -5 37 -6.7M353.3 306.6q15.5 -3 31 -5.6M357.3 311.6q12.4 -1.8 24.8 -4.3M30.6 357.3q14 -5 28 -5M127.9 408.1q12.5 -7 25 -4.5M225.2 469q11 -3 22 -4M229.2 474q8.8 -1.8 17.6 -3.1M322.5 40.8q9.5 -5 19 -3.4M-0.2 114.1q8 -7 16 -2.9M97.1 178.3q26.5 -3 53 -9.5M101.1 183.3q21.2 -1.8 42.4 -7.4M291.7 280.7q23.5 -7 47 -8.5M389 338.2q22 -3 44 -7.9M393 343.2q17.6 -1.8 35.2 -6.2M66.3 407.4q20.5 -5 41 -7.4M163.6 481.6q19 -7 38 -6.8M260.9 49.1q17.5 -3 35 -6.3M264.9 54.1q14 -1.8 28 -4.9" fill="none" stroke="#7A86A6" stroke-width="1.3"/><path d="M-10 120c90-30 210-20 420-40M-10 420c120-20 260-30 420-60" fill="none" stroke="#7A86A6" stroke-width="1.1"/><path d="M174 264c10 4 18 4 26 2M180 270c8 2 14 2 20 0M280 264c12 4 22 4 32 2M286 270c10 2 18 2 26 0" fill="none" stroke="#7A86A6" stroke-width="1.5"/><path d="M158 230c6-8 0-14 6-22s0-14 8-20M264 230c6-8 0-14 6-22s0-14 8-20" fill="none" stroke="#7A86A6" stroke-width="1.5"/><path d="M174 312h58M174 306v12M232 306v12" fill="none" stroke="#7A86A6" stroke-width="1.6"/><text x="203" y="334" text-anchor="middle" fill="#7A86A6" font-family="Nunito, sans-serif" font-weight="800" font-size="12" letter-spacing="1">31 ft</text></g><g class="boil" data-entity="hut" data-fill="#8B79A5" data-ink="#2D2342" stroke-linecap="round" stroke-linejoin="round"><path d="M130 235C143.1 234.2 156.9 235.8 170 235Q173 235 173 238C173.8 246.9 172.2 257.1 173 266Q173 269 170 269C156.9 269.8 143.1 268.2 130 269Q127 269 127 266C126.2 257.1 127.8 246.9 127 238Q127 235 130 235z" fill="#8B79A5" stroke="#2D2342" stroke-width="2.8"/><path d="M128 252H172" fill="none" stroke="#2D2342" stroke-width="2.2"/><path d="M131 240.8h6.6M140.5 240.8h6.6M150 240.8h6.6M159.5 240.8h6.6M134 263.2h6.6M143.5 263.2h6.6M153 263.2h6.6M162.5 263.2h6.6" fill="none" stroke="#2D2342" stroke-width="1.2"/><path d="M159.8 237.7C161.1 237.4 163.5 238 164.8 237.7Q166.3 237.7 166.3 239.2C166.6 240.5 166 242.9 166.3 244.2Q166.3 245.7 164.8 245.7C163.5 246 161.1 245.4 159.8 245.7Q158.3 245.7 158.3 244.2C158 242.9 158.6 240.5 158.3 239.2Q158.3 237.7 159.8 237.7z" fill="#8B79A5" stroke="#2D2342" stroke-width="1.8"/><path d="M136.2 250l4 -9 7 3" fill="none" stroke="#2D2342" stroke-width="1.6"/><circle cx="147.2" cy="244" r="1.6" fill="#8B79A5" stroke="#2D2342" stroke-width="1.2"/><path d="M236 235C249.1 234.2 262.9 235.8 276 235Q279 235 279 238C279.8 246.9 278.2 257.1 279 266Q279 269 276 269C262.9 269.8 249.1 268.2 236 269Q233 269 233 266C232.2 257.1 233.8 246.9 233 238Q233 235 236 235z" fill="#8B79A5" stroke="#2D2342" stroke-width="2.8"/><path d="M234 252H278" fill="none" stroke="#2D2342" stroke-width="2.2"/><path d="M237 240.8h6.6M246.5 240.8h6.6M256 240.8h6.6M265.5 240.8h6.6M240 263.2h6.6M249.5 263.2h6.6M259 263.2h6.6M268.5 263.2h6.6" fill="none" stroke="#2D2342" stroke-width="1.2"/><path d="M265.8 237.7C267.1 237.4 269.5 238 270.8 237.7Q272.3 237.7 272.3 239.2C272.6 240.5 272 242.9 272.3 244.2Q272.3 245.7 270.8 245.7C269.5 246 267.1 245.4 265.8 245.7Q264.3 245.7 264.3 244.2C264 242.9 264.6 240.5 264.3 239.2Q264.3 237.7 265.8 237.7z" fill="#8B79A5" stroke="#2D2342" stroke-width="1.8"/><path d="M242.2 250l0 -12" fill="none" stroke="#2D2342" stroke-width="1.6"/><circle cx="242.2" cy="237" r="1.6" fill="#8B79A5" stroke="#2D2342" stroke-width="1.2"/><path d="M174 246v10" fill="none" stroke="#2D2342" stroke-width="3"/></g><g class="boil" data-entity="snowfield" data-fill="#B4BED6" data-ink="#7A86A6" stroke-linecap="round" stroke-linejoin="round"><path d="M130.7 258.8c6-5 16-4 20 0s-2 6-10 6-12-2-10-6zM152.3 241.1c5-4 12-3 15 0s-2 5-8 5-9-2-7-5zM236.7 258.8c6-5 16-4 20 0s-2 6-10 6-12-2-10-6zM258.3 241.1c5-4 12-3 15 0s-2 5-8 5-9-2-7-5z" fill="#B4BED6" stroke="#7A86A6" stroke-width="1.4"/></g><g class="boil" data-entity="lamp-far" data-fill="#FFB36B" data-ink="#7A3408" stroke-linecap="round" stroke-linejoin="round"><path d="M236.8 250C236.9 251 236.1 252.4 235.3 253.1C234.5 253.7 233.1 253.9 232 253.9C230.9 253.9 229.2 253.9 228.5 253.3C227.7 252.6 227.5 251 227.6 250C227.7 249 228.1 247.8 228.8 247.1C229.6 246.3 231 245.4 232 245.4C233 245.5 234.2 246.5 235 247.3C235.8 248 236.7 249 236.8 250z" fill="#FFB36B" stroke="#7A3408" stroke-width="1.38"/><path d="M238.5 254.4L243.5 258.4M233.5 257.7L234.2 264.1M227.6 256.5L223.6 261.4M224.3 251.5L217.8 252.2M225.5 245.6L220.6 241.7M230.5 242.3L229.8 235.7M236.4 243.5L240.3 238.7M239.7 248.5L246.4 247.8" fill="none" stroke="#7A3408" stroke-width="1.15"/><path d="M238.5 254.4L241.6 257.1M233.5 257.7L233.8 261.8M227.6 256.5L224.9 259.6M224.3 251.5L220.2 251.8M225.5 245.6L222.4 242.9M230.5 242.3L230.2 238.2M236.4 243.5L239.1 240.4M239.7 248.5L243.8 248.2" fill="none" stroke="#FFB36B" stroke-width="1.012"/></g></svg></div></div></div>
+    <div id="shot1-caps">
+      <div id="shot1-cap1" class="cap clip" data-start="0.500" data-duration="3.799" data-track-index="2"><div class="cap-in"><p class="who" style="color:#9EE6FF">NORA</p><p class="line" style="color:#9EE6FF">Day 214. minus forty. nobody out here.</p></div></div>
+      <div id="shot1-cap2" class="cap clip" data-start="4.299" data-duration="2.860" data-track-index="2"><div class="cap-in"><p class="paren">(a tiny orange blink, thirty-one feet east)</p></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#shot1-cam", { scale: 1 }, { scale: 1.035, duration: 7.199, ease: "none" }, 0);
+    tl.set("#shot1-noise", { attr: { seed: 1 } }, 0.000);
+    tl.set("#shot1-noise", { attr: { seed: 7 } }, 0.125);
+    tl.set("#shot1-noise", { attr: { seed: 19 } }, 0.250);
+    tl.set("#shot1-noise", { attr: { seed: 1 } }, 0.375);
+    tl.set("#shot1-noise", { attr: { seed: 7 } }, 0.500);
+    tl.set("#shot1-noise", { attr: { seed: 19 } }, 0.625);
+    tl.set("#shot1-noise", { attr: { seed: 1 } }, 0.750);
+    tl.set("#shot1-noise", { attr: { seed: 7 } }, 0.875);
+    tl.set("#shot1-noise", { attr: { seed: 19 } }, 1.000);
+    tl.set("#shot1-noise", { attr: { seed: 1 } }, 1.125);
+    tl.set("#shot1-noise", { attr: { seed: 7 } }, 1.250);
+    tl.set("#shot1-noise", { attr: { seed: 19 } }, 1.375);
+    tl.set("#shot1-noise", { attr: { seed: 1 } }, 1.500);
+    tl.set("#shot1-noise", { attr: { seed: 7 } }, 1.625);
+    tl.set("#shot1-noise", { attr: { seed: 19 } }, 1.750);
+    tl.set("#shot1-noise", { attr: { seed: 1 } }, 1.875);
+    tl.set("#shot1-noise", { attr: { seed: 7 } }, 2.000);
+    tl.set("#shot1-noise", { attr: { seed: 19 } }, 2.125);
+    tl.set("#shot1-noise", { attr: { seed: 1 } }, 2.250);
+    tl.set("#shot1-noise", { attr: { seed: 7 } }, 2.375);
+    tl.set("#shot1-noise", { attr: { seed: 19 } }, 2.500);
+    tl.set("#shot1-noise", { attr: { seed: 1 } }, 2.625);
+    tl.set("#shot1-noise", { attr: { seed: 7 } }, 2.750);
+    tl.set("#shot1-noise", { attr: { seed: 19 } }, 2.875);
+    tl.set("#shot1-noise", { attr: { seed: 1 } }, 3.000);
+    tl.set("#shot1-noise", { attr: { seed: 7 } }, 3.125);
+    tl.set("#shot1-noise", { attr: { seed: 19 } }, 3.250);
+    tl.set("#shot1-noise", { attr: { seed: 1 } }, 3.375);
+    tl.set("#shot1-noise", { attr: { seed: 7 } }, 3.500);
+    tl.set("#shot1-noise", { attr: { seed: 19 } }, 3.625);
+    tl.set("#shot1-noise", { attr: { seed: 1 } }, 3.750);
+    tl.set("#shot1-noise", { attr: { seed: 7 } }, 3.875);
+    tl.set("#shot1-noise", { attr: { seed: 19 } }, 4.000);
+    tl.set("#shot1-noise", { attr: { seed: 1 } }, 4.125);
+    tl.set("#shot1-noise", { attr: { seed: 7 } }, 4.250);
+    tl.set("#shot1-noise", { attr: { seed: 19 } }, 4.375);
+    tl.set("#shot1-noise", { attr: { seed: 1 } }, 4.500);
+    tl.set("#shot1-noise", { attr: { seed: 7 } }, 4.625);
+    tl.set("#shot1-noise", { attr: { seed: 19 } }, 4.750);
+    tl.set("#shot1-noise", { attr: { seed: 1 } }, 4.875);
+    tl.set("#shot1-noise", { attr: { seed: 7 } }, 5.000);
+    tl.set("#shot1-noise", { attr: { seed: 19 } }, 5.125);
+    tl.set("#shot1-noise", { attr: { seed: 1 } }, 5.250);
+    tl.set("#shot1-noise", { attr: { seed: 7 } }, 5.375);
+    tl.set("#shot1-noise", { attr: { seed: 19 } }, 5.500);
+    tl.set("#shot1-noise", { attr: { seed: 1 } }, 5.625);
+    tl.set("#shot1-noise", { attr: { seed: 7 } }, 5.750);
+    tl.set("#shot1-noise", { attr: { seed: 19 } }, 5.875);
+    tl.set("#shot1-noise", { attr: { seed: 1 } }, 6.000);
+    tl.set("#shot1-noise", { attr: { seed: 7 } }, 6.125);
+    tl.set("#shot1-noise", { attr: { seed: 19 } }, 6.250);
+    tl.set("#shot1-noise", { attr: { seed: 1 } }, 6.375);
+    tl.set("#shot1-noise", { attr: { seed: 7 } }, 6.500);
+    tl.set("#shot1-noise", { attr: { seed: 19 } }, 6.625);
+    tl.set("#shot1-noise", { attr: { seed: 1 } }, 6.750);
+    tl.set("#shot1-noise", { attr: { seed: 7 } }, 6.875);
+    tl.set("#shot1-noise", { attr: { seed: 19 } }, 7.000);
+    tl.set("#shot1-noise", { attr: { seed: 1 } }, 7.125);
+    tl.fromTo("#shot1-cap1 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 0.500);
+    tl.fromTo("#shot1-cap2 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 4.299);
+    window.__timelines["shot1"] = tl;
+  </script>
+</template>

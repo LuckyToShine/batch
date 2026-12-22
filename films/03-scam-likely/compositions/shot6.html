@@ -1,0 +1,94 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #0B0910; overflow: hidden; }
+    #shot6-frame {
+      position: absolute; left: 108px; top: 44px; width: 864px; height: 1080px;
+      overflow: hidden; border-radius: 10px 10px 22px 22px; background: #0B0910;
+      -webkit-mask:
+        radial-gradient(circle at 50% 100%, #000 18px, transparent 18.5px) 0 0 / 36px 18px repeat-x,
+        linear-gradient(#000 0 0) 0 17px / 100% 100% no-repeat;
+      mask:
+        radial-gradient(circle at 50% 100%, #000 18px, transparent 18.5px) 0 0 / 36px 18px repeat-x,
+        linear-gradient(#000 0 0) 0 17px / 100% 100% no-repeat;
+    }
+    #shot6-cam { position: absolute; inset: 0; transform-origin: 50% 55%; }
+    #shot6-art svg { display: block; width: 864px; height: 1080px; }
+    #shot6-art .boil { filter: url(#shot6-boil); }
+    #shot6-caps .cap {
+      position: absolute; left: 60px; right: 60px; top: 1150px; height: 170px;
+      display: flex; align-items: center; justify-content: center; text-align: center;
+    }
+    #shot6-caps .cap-in { width: 100%; }
+    #shot6-caps p { margin: 0; }
+    #shot6-caps .who { font: 700 28px/1.2 Outfit, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.85; margin-bottom: 8px; }
+    #shot6-caps .line { font: 700 46px/1.15 Outfit, sans-serif; text-wrap: balance; }
+    #shot6-caps .paren { font: italic 400 36px/1.2 Nunito, sans-serif; color: #B9B0C8; }
+  </style>
+  <div id="root" data-composition-id="shot6" data-width="1080" data-height="1350">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <filter id="shot6-boil" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence id="shot6-noise" type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="1" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </svg>
+    <div id="shot6-frame"><div id="shot6-cam"><div id="shot6-art" data-layout-ignore><svg viewBox="0 0 400 500" role="img" aria-label="Overhead insert: the phone propped at Ruth's empty place setting beside a steaming bowl of barley soup with a lemon wedge; the contact now reads KYLE LIKELY; Ruth's chair tucked in at the top; Walt's mitten drawing back from the screen"><rect x="0" y="0" width="400" height="500" fill="#3B3034"/><g class="boil" data-entity="ruth-chair" data-fill="#F4BFC8" data-ink="#6E2433" transform="translate(200 64) scale(1.05)" stroke-linecap="round" stroke-linejoin="round"><path d="M-52 -26 c34 -8 70 -8 104 0 c6 20 4 46 -6 60 c-30 6 -62 6 -92 0 c-10 -14 -12 -40 -6 -60z" fill="#F4BFC8" stroke="#6E2433" stroke-width="3.4"/><path d="M-40 -18 c26 -6 54 -6 80 0 c4 16 3 34 -4 46 c-24 4 -48 4 -72 0 c-7 -12 -8 -30 -4 -46z" fill="none" stroke="#6E2433" stroke-width="1.6"/><path d="M-40 -18 l-10 -8 M-36 -14 l-6 -10 M40 -18 l10 -8 M36 -14 l6 -10" fill="none" stroke="#6E2433" stroke-width="1.4"/><path d="M-30 -24 l0 -16" fill="none" stroke="#6E2433" stroke-width="6"/><path d="M-30 -24 l0 -16" fill="none" stroke="#F4BFC8" stroke-width="2.4"/><path d="M-10 -24 l0 -16" fill="none" stroke="#6E2433" stroke-width="6"/><path d="M-10 -24 l0 -16" fill="none" stroke="#F4BFC8" stroke-width="2.4"/><path d="M10 -24 l0 -16" fill="none" stroke="#6E2433" stroke-width="6"/><path d="M10 -24 l0 -16" fill="none" stroke="#F4BFC8" stroke-width="2.4"/><path d="M30 -24 l0 -16" fill="none" stroke="#6E2433" stroke-width="6"/><path d="M30 -24 l0 -16" fill="none" stroke="#F4BFC8" stroke-width="2.4"/><path d="M-56 -40 c36 -16 76 -16 112 0" fill="none" stroke="#6E2433" stroke-width="13"/><path d="M-56 -40 c36 -16 76 -16 112 0" fill="none" stroke="#F4BFC8" stroke-width="7.6"/><circle cx="-56" cy="-40" r="6" fill="#6E2433"/><circle cx="56" cy="-40" r="6" fill="#6E2433"/><circle cx="-56" cy="-40" r="3" fill="#F4BFC8"/><circle cx="56" cy="-40" r="3" fill="#F4BFC8"/></g><path d="M-4 66 c136 -4 272 -4 408 0 l0 386 c-136 4 -272 4 -408 0z" fill="#54443F"/><g class="boil"><path d="M-4 66 c136 -4 272 -4 408 0 M-4 452 c136 4 272 4 408 0" fill="none" stroke="#6A5850" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g class="boil"><path d="M20 120 c60 -6 90 4 150 -2 M240 400 c60 -4 90 4 140 -2 M10 300 c40 -3 60 2 90 0 M300 110 c30 -2 50 2 80 0" fill="none" stroke="#6A5850" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M84 102 c76 -3 156 -3 232 0 c4 50 4 186 0 236 c-76 3 -156 3 -232 0 c-4 -50 -4 -186 0 -236z" fill="none" stroke="#6A5850" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M108 130 c4 -2 8 0 8 4 l0 60 c0 6 -10 6 -10 0 l0 -60 c0 -2 0 -3 2 -4z M104 196 c0 -8 14 -8 14 0 c0 10 -2 22 -7 22 c-5 0 -7 -12 -7 -22z" fill="#8E7C63" stroke="#6A5850" stroke-width="1.6"/><path d="M280 128 c14 -1 26 -1 36 0 l2 78 c-14 2 -26 2 -40 0z" fill="#6A5850" stroke="#3B3034" stroke-width="2"/><path d="M298 130 l1 74" fill="none" stroke="#3B3034" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><g class="boil" data-entity="soup-bowl" data-fill="#FFF58C" data-ink="#6E5E0A" transform="translate(200 186)" stroke-linecap="round" stroke-linejoin="round"><path d="M-50 0 c0 -28 22 -48 50 -48 c28 0 50 20 50 48 c0 28 -22 48 -50 48 c-28 0 -50 -20 -50 -48z" fill="#FFF58C" stroke="#6E5E0A" stroke-width="3.4"/><path d="M-40 0 c0 -22 18 -38 40 -38 c22 0 40 16 40 38 c0 22 -18 38 -40 38 c-22 0 -40 -16 -40 -38z" fill="#6E5E0A" stroke="#6E5E0A" stroke-width="1.2"/><path d="M-24 -14 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M-8 -24 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M10 -18 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M22 -4 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M-28 6 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M-12 16 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M6 22 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M20 14 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M-4 -4 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M-18 -2 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M12 2 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M-30 -6 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M28 8 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M0 30 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M-16 28 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><g transform="translate(4 4) scale(0.9 0.9)"><path d="M-24 0 C-20 -20 20 -20 24 0 C12 4 -12 4 -24 0Z" fill="#FFF58C" stroke="#6E5E0A" stroke-width="2.6"/><path d="M-18 -2 C-15 -14 15 -14 18 -2" fill="none" stroke="#6E5E0A" stroke-width="1.4"/><path d="M0 -2 L0 -12 M0 -2 L-10 -9 M0 -2 L10 -9" fill="none" stroke="#6E5E0A" stroke-width="1.2"/><path d="M-5 -6 c1 -2 3 -2 3 0 M4 -7 c1 -2 3 -2 3 0" fill="none" stroke="#6E5E0A" stroke-width="1"/></g><path d="M-20 -54 c-8 -8 8 -14 0 -22 s8 -14 0 -22 M14 -56 c-8 -8 8 -14 0 -22 s8 -14 0 -22" fill="none" stroke="#FFF58C" stroke-width="2.6"/></g><g class="boil" data-entity="phone" data-fill="#E2CCFF" data-ink="#45247A" transform="translate(200 322) rotate(-6) scale(0.72)" stroke-linecap="round" stroke-linejoin="round"><path d="M-42 -78 c0 -9 6 -13 14 -13 c18 -1 38 -1 56 0 c8 0 14 4 14 13 c1 52 1 104 0 156 c0 9 -6 13 -14 13 c-18 1 -38 1 -56 0 c-8 0 -14 -4 -14 -13 c-1 -52 -1 -104 0 -156z" fill="#E2CCFF" stroke="#45247A" stroke-width="3.6"/><path d="M-10 -84 l20 0 M-8 -80 l16 0" fill="none" stroke="#45247A" stroke-width="1.6"/><path d="M-33 -70 c22 -1 44 -1 66 0 c3 0 5 2 5 5 c1 15 1 31 0 46 c0 3 -2 5 -5 5 c-22 1 -44 1 -66 0 c-3 0 -5 -2 -5 -5 c-1 -15 -1 -31 0 -46 c0 -3 2 -5 5 -5z" fill="#E2CCFF" stroke="#45247A" stroke-width="2.4"/><text x="0" y="-58" fill="#45247A" font-family="Nunito, sans-serif" font-size="6.5" font-weight="700" text-anchor="middle">EDIT CONTACT</text><text x="0" y="-41" fill="#45247A" font-family="Nunito, sans-serif" font-size="15" font-weight="900" text-anchor="middle">KYLE</text><text x="0" y="-27" fill="#45247A" font-family="Nunito, sans-serif" font-size="11" font-weight="900" text-anchor="middle">LIKELY</text><path d="M18 -66 l7 -7 l3 3 l-7 7 l-4 1z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.3"/><path d="M-26 -21 l3 3 l6 -6" fill="none" stroke="#45247A" stroke-width="1.6"/><path d="M-35 -8 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="-26" cy="-2" r="1.6" fill="#45247A"/><path d="M-9 -8 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="0" cy="-2" r="1.6" fill="#45247A"/><path d="M17 -8 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="26" cy="-2" r="1.6" fill="#45247A"/><path d="M-35 11 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="-26" cy="17" r="1.6" fill="#45247A"/><path d="M-9 11 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="0" cy="17" r="1.6" fill="#45247A"/><path d="M17 11 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="26" cy="17" r="1.6" fill="#45247A"/><path d="M-35 30 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="-26" cy="36" r="1.6" fill="#45247A"/><path d="M-9 30 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="0" cy="36" r="1.6" fill="#45247A"/><path d="M17 30 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="26" cy="36" r="1.6" fill="#45247A"/><path d="M-35 49 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="-26" cy="55" r="1.6" fill="#45247A"/><path d="M-9 49 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="0" cy="55" r="1.6" fill="#45247A"/><path d="M17 49 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="26" cy="55" r="1.6" fill="#45247A"/><path d="M-30 74 c6 -6 14 -6 20 0 M10 74 c6 6 14 6 20 0" fill="none" stroke="#45247A" stroke-width="2.4"/></g><g class="boil" data-entity="walt" data-fill="#FFD7A8" data-ink="#6B3410" stroke-linecap="round" stroke-linejoin="round"><path d="M296 470 c-4 -22 10 -40 30 -40 c18 0 30 14 28 30 c-2 14 -10 24 -20 36 l-40 0z" fill="#FFD7A8" stroke="#6B3410" stroke-width="3.4"/><path d="M296 452 c-12 -6 -20 2 -16 12 c2 6 10 8 16 4" fill="#FFD7A8" stroke="#6B3410" stroke-width="2.6"/><path d="M320 450 c6 -2 12 0 16 4 M314 462 c6 -1 12 0 16 3" fill="none" stroke="#6B3410" stroke-width="1.4"/></g><g class="boil" data-entity="soup-bowl" data-fill="#FFF58C" data-ink="#6E5E0A" transform="translate(110 492) scale(0.8)" stroke-linecap="round" stroke-linejoin="round"><path d="M-50 0 c0 -28 22 -48 50 -48 c28 0 50 20 50 48 c0 28 -22 48 -50 48 c-28 0 -50 -20 -50 -48z" fill="#FFF58C" stroke="#6E5E0A" stroke-width="3.4"/><path d="M-40 0 c0 -22 18 -38 40 -38 c22 0 40 16 40 38 c0 22 -18 38 -40 38 c-22 0 -40 -16 -40 -38z" fill="#6E5E0A" stroke="#6E5E0A" stroke-width="1.2"/><path d="M-24 -14 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M-8 -24 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M10 -18 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M22 -4 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M-28 6 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M-12 16 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M6 22 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M20 14 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M-4 -4 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M-18 -2 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M12 2 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M-30 -6 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M28 8 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M0 30 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><path d="M-16 28 c1.5 -1.5 4.5 -1.5 5 0 c-0.5 1.5 -3.5 1.5 -5 0z" fill="#FFF58C" stroke="#FFF58C" stroke-width="0.6"/><g transform="translate(4 4) scale(0.9 0.9)"><path d="M-24 0 C-20 -20 20 -20 24 0 C12 4 -12 4 -24 0Z" fill="#FFF58C" stroke="#6E5E0A" stroke-width="2.6"/><path d="M-18 -2 C-15 -14 15 -14 18 -2" fill="none" stroke="#6E5E0A" stroke-width="1.4"/><path d="M0 -2 L0 -12 M0 -2 L-10 -9 M0 -2 L10 -9" fill="none" stroke="#6E5E0A" stroke-width="1.2"/><path d="M-5 -6 c1 -2 3 -2 3 0 M4 -7 c1 -2 3 -2 3 0" fill="none" stroke="#6E5E0A" stroke-width="1"/></g></g></svg></div></div></div>
+    <div id="shot6-caps">
+      <div id="shot6-cap1" class="cap clip" data-start="0.500" data-duration="2.223" data-track-index="2"><div class="cap-in"><p class="who" style="color:#FFD7A8">WALT</p><p class="line" style="color:#FFD7A8">eat, scam.</p></div></div>
+      <div id="shot6-cap2" class="cap clip" data-start="2.723" data-duration="1.187" data-track-index="2"><div class="cap-in"><p class="who" style="color:#96ECEB">KYLE</p><p class="line" style="color:#96ECEB">it&#x27;s kyle.</p></div></div>
+      <div id="shot6-cap3" class="cap clip" data-start="3.910" data-duration="1.660" data-track-index="2"><div class="cap-in"><p class="paren">(contact saved)</p></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#shot6-cam", { scale: 1 }, { scale: 1.035, duration: 5.610, ease: "none" }, 0);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 0.000);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 0.125);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 0.250);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 0.375);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 0.500);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 0.625);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 0.750);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 0.875);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 1.000);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 1.125);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 1.250);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 1.375);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 1.500);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 1.625);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 1.750);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 1.875);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 2.000);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 2.125);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 2.250);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 2.375);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 2.500);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 2.625);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 2.750);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 2.875);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 3.000);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 3.125);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 3.250);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 3.375);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 3.500);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 3.625);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 3.750);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 3.875);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 4.000);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 4.125);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 4.250);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 4.375);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 4.500);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 4.625);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 4.750);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 4.875);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 5.000);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 5.125);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 5.250);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 5.375);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 5.500);
+    tl.fromTo("#shot6-cap1 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 0.500);
+    tl.fromTo("#shot6-cap2 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 2.723);
+    tl.fromTo("#shot6-cap3 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 3.910);
+    window.__timelines["shot6"] = tl;
+  </script>
+</template>

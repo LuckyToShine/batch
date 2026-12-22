@@ -7,3 +7,4 @@ node_modules/
 # BBC Sound Effects (RemArc licence): never redistribute raw or derived BBC audio publicly.
 assets/audio/raw/bbc*
 assets/audio/clap-final.wav
+renders/

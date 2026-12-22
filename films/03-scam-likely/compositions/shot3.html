@@ -1,0 +1,137 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #0B0910; overflow: hidden; }
+    #shot3-frame {
+      position: absolute; left: 108px; top: 44px; width: 864px; height: 1080px;
+      overflow: hidden; border-radius: 10px 10px 22px 22px; background: #0B0910;
+      -webkit-mask:
+        radial-gradient(circle at 50% 100%, #000 18px, transparent 18.5px) 0 0 / 36px 18px repeat-x,
+        linear-gradient(#000 0 0) 0 17px / 100% 100% no-repeat;
+      mask:
+        radial-gradient(circle at 50% 100%, #000 18px, transparent 18.5px) 0 0 / 36px 18px repeat-x,
+        linear-gradient(#000 0 0) 0 17px / 100% 100% no-repeat;
+    }
+    #shot3-cam { position: absolute; inset: 0; transform-origin: 50% 55%; }
+    #shot3-art svg { display: block; width: 864px; height: 1080px; }
+    #shot3-art .boil { filter: url(#shot3-boil); }
+    #shot3-caps .cap {
+      position: absolute; left: 60px; right: 60px; top: 1150px; height: 170px;
+      display: flex; align-items: center; justify-content: center; text-align: center;
+    }
+    #shot3-caps .cap-in { width: 100%; }
+    #shot3-caps p { margin: 0; }
+    #shot3-caps .who { font: 700 28px/1.2 Outfit, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.85; margin-bottom: 8px; }
+    #shot3-caps .line { font: 700 46px/1.15 Outfit, sans-serif; text-wrap: balance; }
+    #shot3-caps .paren { font: italic 400 36px/1.2 Nunito, sans-serif; color: #B9B0C8; }
+  </style>
+  <div id="root" data-composition-id="shot3" data-width="1080" data-height="1350">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <filter id="shot3-boil" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence id="shot3-noise" type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="1" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </svg>
+    <div id="shot3-frame"><div id="shot3-cam"><div id="shot3-art" data-layout-ignore><svg viewBox="0 0 400 500" role="img" aria-label="Extreme over-the-shoulder past Ruth's stained barley recipe card filling the right edge, looking at Walt squinting warmly through his glasses; the phone on speaker lies on the counter"><rect x="0" y="0" width="400" height="500" fill="#3B3034"/><rect x="0" y="410" width="400" height="90" fill="#54443F"/><path d="M14 30 c40 -2 82 -2 120 0 c2 34 2 70 0 104 c-38 2 -80 2 -120 0 c-2 -34 -2 -70 0 -104z" fill="#8E7C63"/><path d="M74 32 l0 100 M16 82 l116 0" fill="none" stroke="#3B3034" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><g class="boil"><path d="M0 410 C130 406 270 406 400 410" fill="none" stroke="#6A5850" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g><g class="boil"><path d="M180 26 l0 14 M226 60 l0 14 M350 40 l0 14 M30 220 l0 14" fill="none" stroke="#6A5850" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g><g class="boil" data-entity="walt" data-fill="#FFD7A8" data-ink="#6B3410" data-mouth="#A8592A" transform="translate(-62 34) scale(1.5)" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(-2 0) scale(1.08 1)"><path d="M100 94 c-12 -4 -20 6 -18 18 c2 12 10 18 20 16" fill="#FFD7A8" stroke="#6B3410" stroke-width="3.2"/><path d="M95 103 c-5 2 -6 9 -2 13" fill="none" stroke="#6B3410" stroke-width="1.5"/></g><path d="M150 34 C120 33 101 55 99 88 C97 116 95 136 80 160 C62 188 56 222 66 246 C76 268 112 276 150 276 C190 276 226 268 235 246 C245 220 238 188 220 160 C205 137 203 116 201 88 C199 54 180 35 150 34Z" fill="#FFD7A8" stroke="#6B3410" stroke-width="4.2"/><path d="M160 44 c2 -2 5 -1 5 1 c0 2 -3 3 -5 1z M136 47 c1 -2 4 -2 4 0 c0 2 -3 2 -4 0z M171 52 c1 -1 3 -1 3 1" fill="none" stroke="#6B3410" stroke-width="1.2"/><path d="M112 254 c22 8 54 8 76 0" fill="none" stroke="#6B3410" stroke-width="1.6"/><g transform="translate(10 0)"><path d="M124 52 c10 -3 40 -3 52 0 M131 59 c8 -2 30 -2 38 0" fill="none" stroke="#6B3410" stroke-width="1.3"/><path d="M104 120 c4 9 12 14 22 13 M196 120 c-3 8 -10 12 -18 12" fill="none" stroke="#6B3410" stroke-width="1.7"/><path d="M116 142 c-8 8 -10 18 -7 28 M186 142 c8 8 10 18 7 28" fill="none" stroke="#6B3410" stroke-width="1.7"/></g><g transform="translate(139 93)"><path d="M-10 3 c4 -6 16 -6 20 0" fill="none" stroke="#6B3410" stroke-width="3.2"/><path d="M-9 3 c3 3 15 3 18 0" fill="#FFD7A8" stroke="#6B3410" stroke-width="1.8"/><circle cx="1.5" cy="3.6" r="1.9" fill="#6B3410"/><path d="M-9 8 c5 -2 13 -2 18 0" fill="none" stroke="#6B3410" stroke-width="1.6"/><path d="M-13 0 l-7 -4 M-14 5 l-8 1 M-12 10 l-6 5" fill="none" stroke="#6B3410" stroke-width="1.3"/><path d="M-8 13 c5 2 11 2 16 0 M-5 17 c3 1 7 1 10 0" fill="none" stroke="#6B3410" stroke-width="1.2"/></g><g transform="translate(182 94) scale(-0.8 0.8)"><path d="M-10 3 c4 -6 16 -6 20 0" fill="none" stroke="#6B3410" stroke-width="3.2"/><path d="M-9 3 c3 3 15 3 18 0" fill="#FFD7A8" stroke="#6B3410" stroke-width="1.8"/><circle cx="1.5" cy="3.6" r="1.9" fill="#6B3410"/><path d="M-9 8 c5 -2 13 -2 18 0" fill="none" stroke="#6B3410" stroke-width="1.6"/><path d="M-13 0 l-7 -4 M-14 5 l-8 1 M-12 10 l-6 5" fill="none" stroke="#6B3410" stroke-width="1.3"/><path d="M-8 13 c5 2 11 2 16 0 M-5 17 c3 1 7 1 10 0" fill="none" stroke="#6B3410" stroke-width="1.2"/></g><g transform="translate(138 70)"><path d="M-15 0 c6 -7 20 -9 29 -2" fill="none" stroke="#6B3410" stroke-width="4.4"/><path d="M-10 -6 l-2 -4 M-2 -8 l-1 -4 M6 -7 l1 -4" fill="none" stroke="#6B3410" stroke-width="1.3"/></g><g transform="translate(183 71) scale(-0.8 0.8)"><path d="M-15 0 c6 -7 20 -9 29 -2" fill="none" stroke="#6B3410" stroke-width="4.4"/><path d="M-10 -6 l-2 -4 M-2 -8 l-1 -4 M6 -7 l1 -4" fill="none" stroke="#6B3410" stroke-width="1.3"/></g><g transform="translate(162 172) scale(0.92 1)"><path d="M-17 -3 c8 9 26 9 34 0" fill="none" stroke="#6B3410" stroke-width="3"/><path d="M-20 -6 c-2 2 -2 5 1 7 M20 -6 c2 2 2 5 -1 7" fill="none" stroke="#6B3410" stroke-width="1.4"/><path d="M-6 12 c4 2 8 2 12 0" fill="none" stroke="#6B3410" stroke-width="1.3"/></g><g transform="translate(163 92)"><g transform="skewX(-9)"><path d="M-4 0 c-2 12 -8 20 -16 28 c-8 9 -8 21 0 26 c6 4 12 2 16 -1 c3 4 10 4 13 0 c4 3 10 5 16 1 c8 -5 8 -17 0 -26 c-8 -8 -14 -16 -16 -28" fill="#FFD7A8" stroke="#6B3410" stroke-width="3.4"/><path d="M-12 48 c3 -4 8 -3 9 1 M12 48 c2 -4 7 -4 9 0" fill="none" stroke="#6B3410" stroke-width="1.9"/><path d="M-16 34 c-3 4 -3 10 0 14 M22 34 c3 4 3 10 0 14" fill="none" stroke="#6B3410" stroke-width="1.5"/><path d="M4 22 c3 -2 6 -1 7 2" fill="none" stroke="#6B3410" stroke-width="1.2"/></g></g><g transform="translate(139 93)"><g transform="scale(1 1)"><path d="M-18 0 c0 -10 7 -15 18 -15 c11 0 18 5 18 15 c0 10 -7 15 -18 15 c-11 0 -18 -5 -18 -15z" fill="none" stroke="#6B3410" stroke-width="2.4"/></g></g><g transform="translate(182 94)"><g transform="scale(0.8 1)"><path d="M-18 0 c0 -10 7 -15 18 -15 c11 0 18 5 18 15 c0 10 -7 15 -18 15 c-11 0 -18 -5 -18 -15z" fill="none" stroke="#6B3410" stroke-width="2.4"/></g></g><path d="M157 91 c2 -4 9 -4 11 0" fill="none" stroke="#6B3410" stroke-width="2.2"/><path d="M121 90 l-12 4" fill="none" stroke="#6B3410" stroke-width="2.2"/></g><g class="boil" data-entity="phone" data-fill="#E2CCFF" data-ink="#45247A" transform="translate(64 452) rotate(-80) scale(0.4)" stroke-linecap="round" stroke-linejoin="round"><path d="M-42 -78 c0 -9 6 -13 14 -13 c18 -1 38 -1 56 0 c8 0 14 4 14 13 c1 52 1 104 0 156 c0 9 -6 13 -14 13 c-18 1 -38 1 -56 0 c-8 0 -14 -4 -14 -13 c-1 -52 -1 -104 0 -156z" fill="#E2CCFF" stroke="#45247A" stroke-width="3.6"/><path d="M-10 -84 l20 0 M-8 -80 l16 0" fill="none" stroke="#45247A" stroke-width="1.6"/><path d="M-33 -70 c22 -1 44 -1 66 0 c3 0 5 2 5 5 c1 15 1 31 0 46 c0 3 -2 5 -5 5 c-22 1 -44 1 -66 0 c-3 0 -5 -2 -5 -5 c-1 -15 -1 -31 0 -46 c0 -3 2 -5 5 -5z" fill="#E2CCFF" stroke="#45247A" stroke-width="2.4"/><text x="0" y="-58" fill="#45247A" font-family="Nunito, sans-serif" font-size="7" font-weight="700" text-anchor="middle">INCOMING</text><text x="0" y="-41" fill="#45247A" font-family="Nunito, sans-serif" font-size="15" font-weight="900" text-anchor="middle">SCAM</text><text x="0" y="-27" fill="#45247A" font-family="Nunito, sans-serif" font-size="11" font-weight="900" text-anchor="middle">LIKELY</text><path d="M-35 -8 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="-26" cy="-2" r="1.6" fill="#45247A"/><path d="M-9 -8 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="0" cy="-2" r="1.6" fill="#45247A"/><path d="M17 -8 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="26" cy="-2" r="1.6" fill="#45247A"/><path d="M-35 11 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="-26" cy="17" r="1.6" fill="#45247A"/><path d="M-9 11 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="0" cy="17" r="1.6" fill="#45247A"/><path d="M17 11 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="26" cy="17" r="1.6" fill="#45247A"/><path d="M-35 30 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="-26" cy="36" r="1.6" fill="#45247A"/><path d="M-9 30 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="0" cy="36" r="1.6" fill="#45247A"/><path d="M17 30 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="26" cy="36" r="1.6" fill="#45247A"/><path d="M-35 49 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="-26" cy="55" r="1.6" fill="#45247A"/><path d="M-9 49 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="0" cy="55" r="1.6" fill="#45247A"/><path d="M17 49 c6 -1 12 -1 18 0 c1 4 1 8 0 12 c-6 1 -12 1 -18 0 c-1 -4 -1 -8 0 -12z" fill="#E2CCFF" stroke="#45247A" stroke-width="1.6"/><circle cx="26" cy="55" r="1.6" fill="#45247A"/><path d="M-30 74 c6 -6 14 -6 20 0 M10 74 c6 6 14 6 20 0" fill="none" stroke="#45247A" stroke-width="2.4"/><path d="M-50 -70 l-9 -5 M-52 -56 l-11 0 M-50 -42 l-9 5 M50 -70 l9 -5 M52 -56 l11 0 M50 -42 l9 5" fill="none" stroke="#45247A" stroke-width="2.2"/></g><g class="boil" data-entity="ruth-card" data-fill="#FFF0B8" data-ink="#6E5614" transform="translate(404 372) rotate(11) scale(1.5)" stroke-linecap="round" stroke-linejoin="round"><path d="M-100 -64 c40 -2 160 -1 198 0 c3 40 3 88 1 128 c-40 2 -160 2 -199 0 c-2 -40 -2 -88 0 -128z" fill="#FFF0B8" stroke="#6E5614" stroke-width="3.2"/><path d="M80 -64 c4 6 10 12 18 16 c-8 -1 -14 -6 -18 -16z" fill="#FFF0B8" stroke="#6E5614" stroke-width="1.8"/><path d="M-90 -38 c60 -1 120 -1 178 0" fill="none" stroke="#6E5614" stroke-width="1.6"/><path d="M-90 -20 l178 0 M-90 -4 l178 0 M-90 12 l178 0 M-90 28 l178 0 M-90 44 l178 0" fill="none" stroke="#6E5614" stroke-width="0.9" stroke-dasharray="2 5"/><text x="-86" y="-44" fill="#6E5614" font-family="Nunito, sans-serif" font-size="15" font-weight="700" text-anchor="start" font-style="italic">Ruth's Barley Soup</text><text x="-84" y="-24" fill="#6E5614" font-family="Nunito, sans-serif" font-size="12" font-weight="600" text-anchor="start" font-style="italic">2 cups barley</text><text x="-84" y="-8" fill="#6E5614" font-family="Nunito, sans-serif" font-size="11" font-weight="600" text-anchor="start" font-style="italic">1 onion, 3 carrots</text><text x="-84" y="8" fill="#6E5614" font-family="Nunito, sans-serif" font-size="11" font-weight="600" text-anchor="start" font-style="italic">1 big pot, simmer 1 hr</text><text x="-84" y="24" fill="#6E5614" font-family="Nunito, sans-serif" font-size="11" font-weight="600" text-anchor="start" font-style="italic">salt. dill. patience</text><text x="-84" y="42" fill="#6E5614" font-family="Nunito, sans-serif" font-size="13" font-weight="800" text-anchor="start" font-style="italic">LEMON LAST!!</text><path d="M-86 46 c30 2 60 0 82 -2 M-84 50 c26 2 50 1 72 -1" fill="none" stroke="#6E5614" stroke-width="1.5"/><path d="M44 10 c0 -14 10 -24 24 -24 c14 0 24 10 24 24 c0 14 -10 24 -24 24 c-12 0 -22 -8 -24 -18" fill="none" stroke="#6E5614" stroke-width="1.3"/><path d="M48 4 c2 -10 10 -16 20 -16 M86 16 c-2 8 -8 13 -16 14" fill="none" stroke="#6E5614" stroke-width="2.4"/><path d="M-50 52 c4 -8 18 -10 24 -4 c6 4 4 12 -4 14 c-8 2 -22 0 -20 -10z" fill="none" stroke="#6E5614" stroke-width="1.2"/><path d="M-46 56 l6 -6 M-41 59 l9 -9 M-35 60 l9 -9 M-29 59 l6 -6" fill="none" stroke="#6E5614" stroke-width="1"/><circle cx="30" cy="-52" r="1.6" fill="#6E5614"/><circle cx="36" cy="-48" r="1.1" fill="#6E5614"/><circle cx="25" cy="-46" r="0.9" fill="#6E5614"/><circle cx="-70" cy="30" r="1.2" fill="#6E5614"/><path d="M-99 50 c8 2 12 8 12 14 M-99 42 c12 4 18 12 18 22 M-99 56 c4 2 6 5 6 8" fill="none" stroke="#6E5614" stroke-width="1.1"/></g><g class="boil" data-entity="walt" data-fill="#FFD7A8" data-ink="#6B3410" stroke-linecap="round" stroke-linejoin="round"><path d="M262 438 c-14 -10 -32 -2 -32 14 c0 14 16 22 30 14 c10 -6 12 -20 2 -28z" fill="#FFD7A8" stroke="#6B3410" stroke-width="3.6"/><path d="M258 432 c4 -10 16 -10 18 0 c0 6 -8 8 -14 6" fill="#FFD7A8" stroke="#6B3410" stroke-width="2.8"/><path d="M238 462 c6 4 14 4 20 0" fill="none" stroke="#6B3410" stroke-width="1.4"/></g></svg></div></div></div>
+    <div id="shot3-caps">
+      <div id="shot3-cap1" class="cap clip" data-start="0.500" data-duration="2.860" data-track-index="2"><div class="cap-in"><p class="who" style="color:#FFD7A8">WALT</p><p class="line" style="color:#FFD7A8">okay. two. cups of barley.</p></div></div>
+      <div id="shot3-cap2" class="cap clip" data-start="3.360" data-duration="3.000" data-track-index="2"><div class="cap-in"><p class="who" style="color:#FFD7A8">WALT</p><p class="line" style="color:#FFD7A8">do you have a pot, scam?</p></div></div>
+      <div id="shot3-cap3" class="cap clip" data-start="6.360" data-duration="2.061" data-track-index="2"><div class="cap-in"><p class="who" style="color:#96ECEB">KYLE</p><p class="line" style="color:#96ECEB">...what size pot?</p></div></div>
+      <div id="shot3-cap4" class="cap clip" data-start="8.421" data-duration="2.260" data-track-index="2"><div class="cap-in"><p class="paren">(through the speaker, very small)</p></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#shot3-cam", { scale: 1 }, { scale: 1.035, duration: 10.721, ease: "none" }, 0);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 0.000);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 0.125);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 0.250);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 0.375);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 0.500);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 0.625);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 0.750);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 0.875);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 1.000);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 1.125);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 1.250);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 1.375);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 1.500);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 1.625);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 1.750);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 1.875);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 2.000);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 2.125);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 2.250);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 2.375);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 2.500);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 2.625);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 2.750);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 2.875);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 3.000);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 3.125);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 3.250);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 3.375);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 3.500);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 3.625);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 3.750);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 3.875);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 4.000);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 4.125);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 4.250);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 4.375);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 4.500);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 4.625);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 4.750);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 4.875);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 5.000);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 5.125);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 5.250);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 5.375);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 5.500);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 5.625);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 5.750);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 5.875);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 6.000);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 6.125);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 6.250);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 6.375);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 6.500);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 6.625);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 6.750);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 6.875);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 7.000);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 7.125);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 7.250);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 7.375);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 7.500);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 7.625);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 7.750);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 7.875);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 8.000);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 8.125);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 8.250);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 8.375);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 8.500);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 8.625);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 8.750);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 8.875);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 9.000);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 9.125);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 9.250);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 9.375);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 9.500);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 9.625);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 9.750);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 9.875);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 10.000);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 10.125);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 10.250);
+    tl.set("#shot3-noise", { attr: { seed: 19 } }, 10.375);
+    tl.set("#shot3-noise", { attr: { seed: 1 } }, 10.500);
+    tl.set("#shot3-noise", { attr: { seed: 7 } }, 10.625);
+    tl.fromTo("#shot3-cap1 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 0.500);
+    tl.fromTo("#shot3-cap2 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 3.360);
+    tl.fromTo("#shot3-cap3 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 6.360);
+    tl.fromTo("#shot3-cap4 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 8.421);
+    window.__timelines["shot3"] = tl;
+  </script>
+</template>

@@ -1,0 +1,83 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #0B0910; overflow: hidden; }
+    #shot5-frame {
+      position: absolute; left: 108px; top: 44px; width: 864px; height: 1080px;
+      overflow: hidden; border-radius: 10px 10px 22px 22px; background: #0B0910;
+      -webkit-mask:
+        radial-gradient(circle at 50% 100%, #000 18px, transparent 18.5px) 0 0 / 36px 18px repeat-x,
+        linear-gradient(#000 0 0) 0 17px / 100% 100% no-repeat;
+      mask:
+        radial-gradient(circle at 50% 100%, #000 18px, transparent 18.5px) 0 0 / 36px 18px repeat-x,
+        linear-gradient(#000 0 0) 0 17px / 100% 100% no-repeat;
+    }
+    #shot5-cam { position: absolute; inset: 0; transform-origin: 50% 55%; }
+    #shot5-art svg { display: block; width: 864px; height: 1080px; }
+    #shot5-art .boil { filter: url(#shot5-boil); }
+    #shot5-caps .cap {
+      position: absolute; left: 60px; right: 60px; top: 1150px; height: 170px;
+      display: flex; align-items: center; justify-content: center; text-align: center;
+    }
+    #shot5-caps .cap-in { width: 100%; }
+    #shot5-caps p { margin: 0; }
+    #shot5-caps .who { font: 700 28px/1.2 Outfit, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.85; margin-bottom: 8px; }
+    #shot5-caps .line { font: 700 46px/1.15 Outfit, sans-serif; text-wrap: balance; }
+    #shot5-caps .paren { font: italic 400 36px/1.2 Nunito, sans-serif; color: #B9B0C8; }
+  </style>
+  <div id="root" data-composition-id="shot5" data-width="1080" data-height="1350">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <filter id="shot5-boil" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence id="shot5-noise" type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="1" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </svg>
+    <div id="shot5-frame"><div id="shot5-cam"><div id="shot5-art" data-layout-ignore><svg viewBox="0 0 400 500" role="img" aria-label="Top-down on a vast dark living room: a tiny ghost alone on the couch at 1 a.m."><rect width="400" height="500" fill="#3D3858"/><g class="boil"><path d="M22 70L378 70M22 140L378 140M22 210L378 210M22 280L378 280M22 350L378 350M22 420L378 420M120 70l0 70M260 140l0 70M80 210l0 70M330 280l0 70M170 350l0 70M300 420l0 58" fill="none" stroke="#2B3150" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M0 0L400 0L400 500L0 500ZM22 22L22 478L60 478 60 500 132 500 132 478L378 478L378 22Z" fill="#2B3150" fill-rule="evenodd"/><path d="M150 6l100 0 0 10-100 0z" fill="#E6DCB4"/><g class="boil"><path d="M60 478A72 72 0 0 1 132 406" fill="none" stroke="#2B3150" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M112 262C170 254 254 256 300 262C306 296 304 332 298 360C240 368 170 366 112 358C108 330 108 296 112 262Z" fill="#2B3150"/><g class="boil" data-entity="set" data-fill="#7A709A" data-ink="#221D35" stroke-linecap="round" stroke-linejoin="round"><path d="M60 408L62 478L70 478L68 410Z" fill="#7A709A" stroke="#221D35" stroke-width="2.5"/><path d="M138 268C176 262 232 262 266 268L266 286C232 282 176 282 138 286Z" fill="#7A709A" stroke="#221D35" stroke-width="2.8"/><path d="M126 270C130 292 130 320 126 340L144 340C146 320 146 292 142 270Z" fill="#7A709A" stroke="#221D35" stroke-width="2.8"/><path d="M262 270C258 292 258 320 262 340L280 340C282 320 282 292 278 270Z" fill="#7A709A" stroke="#221D35" stroke-width="2.8"/><path d="M144 288L188 288C190 304 190 320 188 334L144 334Z" fill="#7A709A" stroke="#221D35" stroke-width="2.5"/><path d="M188 288L224 288C226 304 226 320 224 334L188 334Z" fill="#7A709A" stroke="#221D35" stroke-width="2.5"/><path d="M224 288L262 288C264 304 264 320 262 334L224 334Z" fill="#7A709A" stroke="#221D35" stroke-width="2.5"/><path d="M82 270c10-1 22-1 32 0l0 32c-10 1-22 1-32 0z" fill="#7A709A" stroke="#221D35" stroke-width="2.5"/><path d="M88 280l20 0 0 12-20 0z" fill="#221D35"/><path d="M300 240c10 0 18 8 18 18s-8 18-18 18-18-8-18-18 8-18 18-18z" fill="none" stroke="#221D35" stroke-width="2.5"/></g><path d="M300 244c8 0 14 6 14 14s-6 14-14 14-14-6-14-14 6-14 14-14z" fill="#E6DCB4" stroke="#221D35" stroke-width="2.5"/><path d="M92 283l0 6M95.5 284.5l0 .1M95.5 287.5l0 .1M98 283l4 0 0 6-4 0zM104 283l4 0 0 6-4 0z" fill="none" stroke="#E6DCB4" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><g class="boil" data-entity="ghost" data-fill="#B8FFE6" data-ink="#0F4F44" data-mouth="#1F7A68" stroke-linecap="round" stroke-linejoin="round"><path d="M206 292c-8 0-14 6-14 14c0 4-3 8-4 12c-1 4 2 6 5 4c2 4 6 5 9 2c3 3 7 3 10 0c3 3 7 2 9-2c3 2 6 0 5-4c-1-4-4-8-4-12c0-8-7-14-16-14z" fill="#B8FFE6" stroke="#0F4F44" stroke-width="2.6"/><path d="M199 305c2 .5 4 .5 6 0M209 305c2 .5 4 .5 6 0" fill="none" stroke="#0F4F44" stroke-width="1.6"/><circle cx="202" cy="306.8" r="0.9" fill="#0F4F44"/><circle cx="212" cy="306.8" r="0.9" fill="#0F4F44"/><path d="M203 312c2.4.3 5 .3 7 0" fill="none" stroke="#0F4F44" stroke-width="1.4"/></g></svg></div></div></div>
+    <div id="shot5-caps">
+      <div id="shot5-cap1" class="cap clip" data-start="0.500" data-duration="1.400" data-track-index="2"><div class="cap-in"><p class="paren">(tiny, to nobody)</p></div></div>
+      <div id="shot5-cap2" class="cap clip" data-start="1.900" data-duration="2.504" data-track-index="2"><div class="cap-in"><p class="who" style="color:#B8FFE6">GHOST</p><p class="line" style="color:#B8FFE6">get out.</p></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#shot5-cam", { scale: 1 }, { scale: 1.035, duration: 4.444, ease: "none" }, 0);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 0.000);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 0.125);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 0.250);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 0.375);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 0.500);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 0.625);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 0.750);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 0.875);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 1.000);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 1.125);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 1.250);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 1.375);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 1.500);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 1.625);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 1.750);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 1.875);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 2.000);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 2.125);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 2.250);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 2.375);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 2.500);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 2.625);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 2.750);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 2.875);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 3.000);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 3.125);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 3.250);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 3.375);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 3.500);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 3.625);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 3.750);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 3.875);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 4.000);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 4.125);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 4.250);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 4.375);
+    tl.fromTo("#shot5-cap1 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 0.500);
+    tl.fromTo("#shot5-cap2 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 1.900);
+    window.__timelines["shot5"] = tl;
+  </script>
+</template>

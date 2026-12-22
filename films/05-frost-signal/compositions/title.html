@@ -1,0 +1,22 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #0B0910; overflow: hidden; }
+    #title-wrap { position: absolute; left: 108px; right: 108px; top: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; gap: 28px; }
+    #title-num { font: 700 28px/1 Outfit, sans-serif; letter-spacing: 0.2em; color: #CAC4D0; }
+    #title-name { transform-origin: 0 50%; font: 900 128px/0.95 Outfit, sans-serif; color: #9EE6FF; letter-spacing: -0.02em; }
+    #title-riddle { font: 400 40px/1.3 Nunito, sans-serif; color: #E6E0E9; max-width: 800px; }
+  </style>
+  <div id="root" data-composition-id="title" data-width="1080" data-height="1350">
+    <div id="title-wrap">
+      <p id="title-num" style="margin:0">05 / 05 · BATCH</p>
+      <h1 id="title-name" style="margin:0">FROST SIGNAL</h1>
+      <p id="title-riddle" style="margin:0">Nora counts the days she&#x27;s been alone. Counting is what keeps her from noticing she isn&#x27;t.</p>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#title-name", { scale: 1 }, { scale: 1.03, duration: 6.10, ease: "none" }, 0);
+    tl.fromTo("#title-riddle", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 0.3);
+    window.__timelines["title"] = tl;
+  </script>
+</template>

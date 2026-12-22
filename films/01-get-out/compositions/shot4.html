@@ -1,0 +1,98 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #0B0910; overflow: hidden; }
+    #shot4-frame {
+      position: absolute; left: 108px; top: 44px; width: 864px; height: 1080px;
+      overflow: hidden; border-radius: 10px 10px 22px 22px; background: #0B0910;
+      -webkit-mask:
+        radial-gradient(circle at 50% 100%, #000 18px, transparent 18.5px) 0 0 / 36px 18px repeat-x,
+        linear-gradient(#000 0 0) 0 17px / 100% 100% no-repeat;
+      mask:
+        radial-gradient(circle at 50% 100%, #000 18px, transparent 18.5px) 0 0 / 36px 18px repeat-x,
+        linear-gradient(#000 0 0) 0 17px / 100% 100% no-repeat;
+    }
+    #shot4-cam { position: absolute; inset: 0; transform-origin: 50% 55%; }
+    #shot4-art svg { display: block; width: 864px; height: 1080px; }
+    #shot4-art .boil { filter: url(#shot4-boil); }
+    #shot4-caps .cap {
+      position: absolute; left: 60px; right: 60px; top: 1150px; height: 170px;
+      display: flex; align-items: center; justify-content: center; text-align: center;
+    }
+    #shot4-caps .cap-in { width: 100%; }
+    #shot4-caps p { margin: 0; }
+    #shot4-caps .who { font: 700 28px/1.2 Outfit, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.85; margin-bottom: 8px; }
+    #shot4-caps .line { font: 700 46px/1.15 Outfit, sans-serif; text-wrap: balance; }
+    #shot4-caps .paren { font: italic 400 36px/1.2 Nunito, sans-serif; color: #B9B0C8; }
+  </style>
+  <div id="root" data-composition-id="shot4" data-width="1080" data-height="1350">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <filter id="shot4-boil" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence id="shot4-noise" type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="1" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </svg>
+    <div id="shot4-frame"><div id="shot4-cam"><div id="shot4-art" data-layout-ignore><svg viewBox="0 0 400 500" role="img" aria-label="Over Milo's giant deadpan profile and spoon toward the ghost, jaw drooping, dangling his keys and scarf"><rect width="400" height="500" fill="#3A3350"/><rect y="410" width="400" height="90" fill="#28263C"/><g class="boil"><path d="M0 410L400 410M170 446l140 0M200 476l190 0" fill="none" stroke="#28263C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g><g class="boil"><path d="M220 120l90 0" fill="none" stroke="#28263C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g><g class="boil" data-entity="set" data-fill="#7A709A" data-ink="#221D35" stroke-linecap="round" stroke-linejoin="round"><path d="M350 60L400 58L400 410L352 410Z" fill="#7A709A" stroke="#221D35" stroke-width="3.4"/><path d="M364 90l0 300" fill="none" stroke="#221D35" stroke-width="1.6"/><path d="M240 120l0 14M268 120l0 14M296 120l0 14" fill="none" stroke="#221D35" stroke-width="3"/></g><g class="boil" data-entity="ghost" data-fill="#B8FFE6" data-ink="#0F4F44" data-mouth="#1F7A68" stroke-linecap="round" stroke-linejoin="round" transform="translate(160 79) scale(.78)"><path d="M70 146c-17 7-28 22-27 37c1 11 13 13 20 5c6-7 9-17 11-26" fill="#B8FFE6" stroke="#0F4F44" stroke-width="4.1"/><path d="M232 150C252 136 262 116 262 98C262 88 252 86 248 96C244 110 236 124 226 134" fill="#B8FFE6" stroke="#0F4F44" stroke-width="4.1"/><path d="M150 40c-52 0-84 40-86 96c-2 40-4 70-14 96c-4 10 4 17 14 16c12-1 18-14 28-14c10 0 14 16 28 16c14 0 18-16 30-16c12 0 16 16 30 16c14 0 16-16 28-16c10 0 16 14 28 14c10-1 18-6 14-16c-10-26-12-56-14-96c-2-56-34-96-86-96z" fill="#B8FFE6" stroke="#0F4F44" stroke-width="5.4"/><path d="M96 198c-4 13-6 24-4 34M205 194c4 14 5 26 3 37M150 214c1 7 0 13-1 19" fill="none" stroke="#0F4F44" stroke-width="2.1"/><path d="M98 80C110 64 128 66 138 80" fill="none" stroke="#0F4F44" stroke-width="5.1"/><path d="M164 100C176 95 188 96 198 102" fill="none" stroke="#0F4F44" stroke-width="5.1"/><path d="M145 90c-2 3-2 6 0 9M152 92c1 3 1 5 0 7" fill="none" stroke="#0F4F44" stroke-width="1.7"/><ellipse cx="120" cy="110" rx="14" ry="13" fill="#B8FFE6" stroke="#0F4F44" stroke-width="2.8"/><path d="M105.4 104.8C106 95.7 113 96 120 96C127 96 134 95.7 134.6 104.8Z" fill="#B8FFE6" stroke="#0F4F44" stroke-width="2.8"/><circle cx="115" cy="112.6" r="2.6" fill="#0F4F44"/><path d="M104.4 105.3C114.4 106.4 125.6 106.2 135.6 104.8" fill="none" stroke="#0F4F44" stroke-width="4.6"/><ellipse cx="180" cy="114" rx="13" ry="9" fill="#B8FFE6" stroke="#0F4F44" stroke-width="2.8"/><path d="M166.4 117.6C167 104.1 173.5 104 180 104C186.5 104 193 104.1 193.6 114.8Z" fill="#B8FFE6" stroke="#0F4F44" stroke-width="2.8"/><circle cx="175" cy="120.8" r="2.4" fill="#0F4F44"/><path d="M165.4 118.1C174.8 119.2 185.2 116.2 194.6 114.8" fill="none" stroke="#0F4F44" stroke-width="4.4"/><path d="M108 128c6 3 14 3 20 0M111 133c4 2 10 2 14 0M169 127c6 2 14 2 20 0M171 132c5 2 10 2 14 0" fill="none" stroke="#0F4F44" stroke-width="1.7"/><g transform="translate(0 -14)"><path d="M126 158C140 153 160 153 172 160C178 188 170 224 152 234C134 228 122 194 126 158Z" fill="#1F7A68" stroke="#0F4F44" stroke-width="4.1"/><path d="M140 176c6-3 14-3 20 0c2 12 0 24-6 30c-4 2-7 2-10 0c-5-6-6-18-4-30z" fill="#0F4F44"/><path d="M129.9 156L130.5 158.9C131.5 164.1 133.6 164.6 136.4 164.1C139.3 163.5 140 162.5 139 157.3L138.4 154.3" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.8"/><path d="M139.9 154.2L140 157.2C140.3 163.8 141.3 165 144.2 164.8C147 164.7 148.8 163.4 148.5 156.8L148.4 153.8" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.8"/><path d="M149.8 153.8L149.5 156.8C148.9 162.8 150.4 164 153.2 164.3C156.1 164.6 157.4 163.6 158 157.6L158.3 154.7" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.8"/><path d="M159.7 154.9L159 157.8C157.6 163.4 158.7 164.7 161.5 165.4C164.4 166.1 166.2 165.5 167.5 159.9L168.2 157" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.8"/><path d="M140 226C142 214 160 212 164 224C167 236 161 250 152 252C145 250 139 240 140 226Z" fill="#1F7A68" stroke="#0F4F44" stroke-width="2.3"/><path d="M152 230c0 6 0 12-1 16" fill="none" stroke="#0F4F44" stroke-width="1.7"/><path d="M114 168c-5 16-3 32 6 44M186 168c5 16 3 32-6 44M132 244C142 254 162 254 170 242M140 256c8 3 16 3 24 0" fill="none" stroke="#0F4F44" stroke-width="2.1"/><path d="M128 190c-2 16 1 30-2 46" fill="none" stroke="#0F4F44" stroke-width="4.4"/><path d="M128 190c-2 16 1 30-2 46" fill="none" stroke="#B8FFE6" stroke-width="1.8"/></g></g><g class="boil" data-entity="scarf-keys" data-fill="#B8D4FF" data-ink="#1D3B6E" stroke-linecap="round" stroke-linejoin="round" transform="translate(229 58) scale(.6)"><g transform="rotate(-34 214 150)"><path d="M206 190L206 254C206 260 214 262 216 256L216 250L222 250L222 242L216 242L216 234L222 234L222 226L216 226L216 190Z" fill="#B8D4FF" stroke="#1D3B6E" stroke-width="4.3"/><path d="M196 176c0-10 8-16 16-16s16 6 16 16-8 16-16 16-16-6-16-16z" fill="#B8D4FF" stroke="#1D3B6E" stroke-width="4.7"/><circle cx="212" cy="170" r="4" fill="none" stroke="#1D3B6E" stroke-width="2.7"/><path d="M200 180c4 4 10 6 16 5" fill="none" stroke="#1D3B6E" stroke-width="2.2"/></g><g transform="rotate(0 214 150)"><path d="M206 190L206 254C206 260 214 262 216 256L216 250L222 250L222 242L216 242L216 234L222 234L222 226L216 226L216 190Z" fill="#B8D4FF" stroke="#1D3B6E" stroke-width="4.3"/><path d="M196 176c0-10 8-16 16-16s16 6 16 16-8 16-16 16-16-6-16-16z" fill="#B8D4FF" stroke="#1D3B6E" stroke-width="4.7"/><circle cx="212" cy="170" r="4" fill="none" stroke="#1D3B6E" stroke-width="2.7"/><path d="M200 180c4 4 10 6 16 5" fill="none" stroke="#1D3B6E" stroke-width="2.2"/></g><path d="M240 160l24 10c4 2 5 6 3 10l-10 24c-2 4-6 5-10 3l-24-10z" fill="#B8D4FF" stroke="#1D3B6E" stroke-width="4.7"/><circle cx="244" cy="170" r="3.5" fill="none" stroke="#1D3B6E" stroke-width="2.3"/><path d="M240 186l14 6M236 194l12 5" fill="none" stroke="#1D3B6E" stroke-width="2.3"/><circle cx="214" cy="150" r="20" fill="none" stroke="#1D3B6E" stroke-width="5.7"/></g><g class="boil" data-entity="scarf-keys" data-fill="#B8D4FF" data-ink="#1D3B6E" stroke-linecap="round" stroke-linejoin="round" transform="translate(180 170) scale(.62)"><path d="M40 40C60 30 84 34 90 52C96 74 80 100 78 136C76 170 84 200 92 230L64 236C54 204 50 172 52 136C54 100 66 70 50 58Z" fill="#B8D4FF" stroke="#1D3B6E" stroke-width="5.8"/><path d="M40 40C30 60 26 90 30 120L52 116C50 92 52 70 50 58Z" fill="#B8D4FF" stroke="#1D3B6E" stroke-width="5.2"/><path d="M60 64l20 4M58 92l22 2M56 120l22 0M56 148l22 0M60 176l22-2M66 204l20-4M34 70l16 2M30 96l18 0" fill="none" stroke="#1D3B6E" stroke-width="2.6"/><path d="M66 236l-2 14M74 235l0 14M82 234l1 13M90 232l2 12M32 120l-2 12M40 119l0 12M48 118l1 12" fill="none" stroke="#1D3B6E" stroke-width="2.6"/></g><g class="boil" data-entity="milo" data-fill="#F5B8FF" data-ink="#521861" data-mouth="#8C3BA0" stroke-linecap="round" stroke-linejoin="round"><path d="M-20 520C-30 420-40 300-30 180C-20 80 20 20 80 20C122 22 146 70 150 130C152 150 150 166 152 178C164 184 178 196 182 212C184 226 174 236 158 236C156 248 154 258 150 268C148 282 146 296 142 312C160 330 176 380 182 520Z" fill="#F5B8FF" stroke="#521861" stroke-width="4.5"/><ellipse cx="124" cy="168" rx="11" ry="12" fill="#F5B8FF" stroke="#521861" stroke-width="2.2"/><path d="M112.4 169.2C113 154.8 118.5 155 124 155C129.5 155 135 154.8 135.6 169.2Z" fill="#F5B8FF" stroke="#521861" stroke-width="2.2"/><circle cx="129" cy="173.4" r="3" fill="#521861"/><path d="M111.4 169.7C119.6 170.8 128.4 170.6 136.6 169.2" fill="none" stroke="#521861" stroke-width="4.4"/><path d="M104 140C116 137 132 137 146 141" fill="none" stroke="#521861" stroke-width="4.5"/><path d="M114 188c5 3 13 3 19 0M116 194c4 2 10 2 14 0M166 222c3-2 7-1 8 2M150 154c4 2 6 6 6 10" fill="none" stroke="#521861" stroke-width="1.6"/><path d="M150 257c-8 1-16 1-24 0" fill="none" stroke="#521861" stroke-width="3.2"/><path d="M98 320C116 306 136 304 156 312M30 60c-12 20-18 46-18 70M60 360c2 40 0 90-4 140" fill="none" stroke="#521861" stroke-width="2"/><path d="M188 324l18-44c2-4 7-3 7 1l-16 46z" fill="#F5B8FF" stroke="#521861" stroke-width="2.6"/><path d="M196 282c-2-10 6-18 16-18c8 0 12 8 8 14c-4 8-16 12-24 4z" fill="#F5B8FF" stroke="#521861" stroke-width="2.6"/><path d="M150 360C150 336 166 322 184 322C202 322 212 336 208 352C204 366 186 372 168 370C156 368 150 366 150 360Z" fill="#F5B8FF" stroke="#521861" stroke-width="3.6"/><path d="M172 336c6-2 14-2 20 2M168 348c8-2 16-2 24 2" fill="none" stroke="#521861" stroke-width="1.4"/></g><g class="boil" data-entity="cereal" data-fill="#FFD29D" data-ink="#7A4212" stroke-linecap="round" stroke-linejoin="round"><circle cx="204" cy="272" r="4.5" fill="#FFD29D" stroke="#7A4212" stroke-width="1.8"/><circle cx="204.4" cy="271.7" r="1.5" fill="#7A4212"/><circle cx="214" cy="268" r="4" fill="#FFD29D" stroke="#7A4212" stroke-width="1.8"/><circle cx="214.4" cy="267.7" r="1.4" fill="#7A4212"/></g></svg></div></div></div>
+    <div id="shot4-caps">
+      <div id="shot4-cap1" class="cap clip" data-start="0.500" data-duration="2.000" data-track-index="2"><div class="cap-in"><p class="paren">(dangling the keys like bait)</p></div></div>
+      <div id="shot4-cap2" class="cap clip" data-start="2.500" data-duration="3.760" data-track-index="2"><div class="cap-in"><p class="who" style="color:#B8FFE6">GHOST</p><p class="line" style="color:#B8FFE6">GET OUT! get out, your keys! get out, it&#x27;s trivia!</p></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#shot4-cam", { scale: 1 }, { scale: 1.035, duration: 6.300, ease: "none" }, 0);
+    tl.set("#shot4-noise", { attr: { seed: 1 } }, 0.000);
+    tl.set("#shot4-noise", { attr: { seed: 7 } }, 0.125);
+    tl.set("#shot4-noise", { attr: { seed: 19 } }, 0.250);
+    tl.set("#shot4-noise", { attr: { seed: 1 } }, 0.375);
+    tl.set("#shot4-noise", { attr: { seed: 7 } }, 0.500);
+    tl.set("#shot4-noise", { attr: { seed: 19 } }, 0.625);
+    tl.set("#shot4-noise", { attr: { seed: 1 } }, 0.750);
+    tl.set("#shot4-noise", { attr: { seed: 7 } }, 0.875);
+    tl.set("#shot4-noise", { attr: { seed: 19 } }, 1.000);
+    tl.set("#shot4-noise", { attr: { seed: 1 } }, 1.125);
+    tl.set("#shot4-noise", { attr: { seed: 7 } }, 1.250);
+    tl.set("#shot4-noise", { attr: { seed: 19 } }, 1.375);
+    tl.set("#shot4-noise", { attr: { seed: 1 } }, 1.500);
+    tl.set("#shot4-noise", { attr: { seed: 7 } }, 1.625);
+    tl.set("#shot4-noise", { attr: { seed: 19 } }, 1.750);
+    tl.set("#shot4-noise", { attr: { seed: 1 } }, 1.875);
+    tl.set("#shot4-noise", { attr: { seed: 7 } }, 2.000);
+    tl.set("#shot4-noise", { attr: { seed: 19 } }, 2.125);
+    tl.set("#shot4-noise", { attr: { seed: 1 } }, 2.250);
+    tl.set("#shot4-noise", { attr: { seed: 7 } }, 2.375);
+    tl.set("#shot4-noise", { attr: { seed: 19 } }, 2.500);
+    tl.set("#shot4-noise", { attr: { seed: 1 } }, 2.625);
+    tl.set("#shot4-noise", { attr: { seed: 7 } }, 2.750);
+    tl.set("#shot4-noise", { attr: { seed: 19 } }, 2.875);
+    tl.set("#shot4-noise", { attr: { seed: 1 } }, 3.000);
+    tl.set("#shot4-noise", { attr: { seed: 7 } }, 3.125);
+    tl.set("#shot4-noise", { attr: { seed: 19 } }, 3.250);
+    tl.set("#shot4-noise", { attr: { seed: 1 } }, 3.375);
+    tl.set("#shot4-noise", { attr: { seed: 7 } }, 3.500);
+    tl.set("#shot4-noise", { attr: { seed: 19 } }, 3.625);
+    tl.set("#shot4-noise", { attr: { seed: 1 } }, 3.750);
+    tl.set("#shot4-noise", { attr: { seed: 7 } }, 3.875);
+    tl.set("#shot4-noise", { attr: { seed: 19 } }, 4.000);
+    tl.set("#shot4-noise", { attr: { seed: 1 } }, 4.125);
+    tl.set("#shot4-noise", { attr: { seed: 7 } }, 4.250);
+    tl.set("#shot4-noise", { attr: { seed: 19 } }, 4.375);
+    tl.set("#shot4-noise", { attr: { seed: 1 } }, 4.500);
+    tl.set("#shot4-noise", { attr: { seed: 7 } }, 4.625);
+    tl.set("#shot4-noise", { attr: { seed: 19 } }, 4.750);
+    tl.set("#shot4-noise", { attr: { seed: 1 } }, 4.875);
+    tl.set("#shot4-noise", { attr: { seed: 7 } }, 5.000);
+    tl.set("#shot4-noise", { attr: { seed: 19 } }, 5.125);
+    tl.set("#shot4-noise", { attr: { seed: 1 } }, 5.250);
+    tl.set("#shot4-noise", { attr: { seed: 7 } }, 5.375);
+    tl.set("#shot4-noise", { attr: { seed: 19 } }, 5.500);
+    tl.set("#shot4-noise", { attr: { seed: 1 } }, 5.625);
+    tl.set("#shot4-noise", { attr: { seed: 7 } }, 5.750);
+    tl.set("#shot4-noise", { attr: { seed: 19 } }, 5.875);
+    tl.set("#shot4-noise", { attr: { seed: 1 } }, 6.000);
+    tl.set("#shot4-noise", { attr: { seed: 7 } }, 6.125);
+    tl.set("#shot4-noise", { attr: { seed: 19 } }, 6.250);
+    tl.fromTo("#shot4-cap1 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 0.500);
+    tl.fromTo("#shot4-cap2 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 2.500);
+    window.__timelines["shot4"] = tl;
+  </script>
+</template>

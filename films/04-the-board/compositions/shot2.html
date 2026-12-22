@@ -1,0 +1,110 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #0B0910; overflow: hidden; }
+    #shot2-frame {
+      position: absolute; left: 108px; top: 44px; width: 864px; height: 1080px;
+      overflow: hidden; border-radius: 10px 10px 22px 22px; background: #0B0910;
+      -webkit-mask:
+        radial-gradient(circle at 50% 100%, #000 18px, transparent 18.5px) 0 0 / 36px 18px repeat-x,
+        linear-gradient(#000 0 0) 0 17px / 100% 100% no-repeat;
+      mask:
+        radial-gradient(circle at 50% 100%, #000 18px, transparent 18.5px) 0 0 / 36px 18px repeat-x,
+        linear-gradient(#000 0 0) 0 17px / 100% 100% no-repeat;
+    }
+    #shot2-cam { position: absolute; inset: 0; transform-origin: 50% 55%; }
+    #shot2-art svg { display: block; width: 864px; height: 1080px; }
+    #shot2-art .boil { filter: url(#shot2-boil); }
+    #shot2-caps .cap {
+      position: absolute; left: 60px; right: 60px; top: 1150px; height: 170px;
+      display: flex; align-items: center; justify-content: center; text-align: center;
+    }
+    #shot2-caps .cap-in { width: 100%; }
+    #shot2-caps p { margin: 0; }
+    #shot2-caps .who { font: 700 28px/1.2 Outfit, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.85; margin-bottom: 8px; }
+    #shot2-caps .line { font: 700 46px/1.15 Outfit, sans-serif; text-wrap: balance; }
+    #shot2-caps .paren { font: italic 400 36px/1.2 Nunito, sans-serif; color: #B9B0C8; }
+  </style>
+  <div id="root" data-composition-id="shot2" data-width="1080" data-height="1350">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <filter id="shot2-boil" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence id="shot2-noise" type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="1" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </svg>
+    <div id="shot2-frame"><div id="shot2-cam"><div id="shot2-art" data-layout-ignore><svg viewBox="0 0 400 500" role="img" aria-label="Side wide: Theo sits backwards on the rowing machine, gripping the handle behind his back, sweating, under a NO JUDGEMENT ZONE banner, while Big Ron peeks around a pillar far too thin to hide him, snapping a blurry polaroid"><rect width="400" height="500" fill="#3D4458"/><rect y="360" width="400" height="140" fill="#535A6E"/><path class="boil" d="M0 340H400M150 0V340M290 120V340" fill="none" stroke="#535A6E" stroke-width="1.3" stroke-linecap="round"/><path class="boil" d="M0 404H400M0 452H400M60 404l-20 48M210 404l-14 48M330 452l-10 48" fill="none" stroke="#3D4458" stroke-width="1.2" stroke-linecap="round"/><g class="boil" data-entity="banner" data-fill="#C8D6EB" data-ink="#28374F" stroke-linecap="round" stroke-linejoin="round"><path d="M34 0v20M168 0v18" fill="none" stroke="#28374F" stroke-width="1.6"/><path d="M14 20C70 16 130 16 188 18L186 60C130 64 70 64 16 62Z" fill="#C8D6EB" stroke="#28374F" stroke-width="3"/><path d="M22 28c50-3 110-3 158-2M22 54c50 2 110 2 156 0" fill="none" stroke="#28374F" stroke-width="1.2"/><text x="101" y="46" font-size="13.5" font-family="Nunito, sans-serif" font-weight="800" text-anchor="middle" fill="#28374F" transform="rotate(-1 101 46)">NO JUDGEMENT ZONE</text></g><g class="boil" data-entity="big-ron" data-fill="#B8A8FF" data-ink="#2E1E73" data-mouth="#5B48B5" stroke-linecap="round" stroke-linejoin="round"><path d="M272 374C268 300 266 210 270 150C272 128 284 118 304 116C330 114 360 114 378 118C392 122 398 136 398 156C400 230 398 300 396 374Z" fill="#B8A8FF" stroke="#2E1E73" stroke-width="4.4"/><path d="M282 150c6-4 18-6 30-6" fill="none" stroke="#2E1E73" stroke-width="4"/><ellipse cx="296" cy="166" rx="8" ry="5.5" fill="#B8A8FF" stroke="#2E1E73" stroke-width="2.0"/><path d="M288 165c4-5 12-5 16 0c-5 1-11 1-16 0z" fill="#B8A8FF" stroke="#2E1E73" stroke-width="1.3"/><path d="M288 165c5 1 11 1 16 0" fill="none" stroke="#2E1E73" stroke-width="2.8"/><circle cx="291.5" cy="167" r="1.9" fill="#2E1E73"/><path d="M288 176c4 2 9 2 13 0M290 180c3 1 6 1 9 0" fill="none" stroke="#2E1E73" stroke-width="1.4"/><path d="M282 200c10 2 22 2 32 0" fill="none" stroke="#2E1E73" stroke-width="1.4"/><path d="M276 232c-14 2-26-4-28-14c-2-10 8-16 20-14" fill="#B8A8FF" stroke="#2E1E73" stroke-width="3.4"/><path d="M398 236c8 8 10 22 4 34" fill="#B8A8FF" stroke="#2E1E73" stroke-width="3.4"/></g><g class="boil" data-entity="polaroid-camera" data-fill="#F0E6FF" data-ink="#4A3370" stroke-linecap="round" stroke-linejoin="round"><path d="M232 194c10-3 28-3 38 0l2 26c-13 3-27 3-40 0z" fill="#F0E6FF" stroke="#4A3370" stroke-width="2.8"/><path d="M236 190l9 0l0 5l-9 0z" fill="#F0E6FF" stroke="#4A3370" stroke-width="1.8"/><path d="M244 207c0-5 4-8 8-8s8 3 8 8-4 8-8 8-8-3-8-8z" fill="#4A3370" stroke="#4A3370" stroke-width="2"/><path d="M248 206c0-2 2-4 4-4" fill="none" stroke="#F0E6FF" stroke-width="1.2"/><path d="M232 184l-9-8M227 194l-12-1M241 180l-2-11M226 204l-10 4" fill="none" stroke="#4A3370" stroke-width="1.8"/><path d="M238 220c9 0 18 0 26 1l-1 22c-9 1-17 1-25 0z" fill="#F0E6FF" stroke="#4A3370" stroke-width="2.2"/><path d="M241 223c7 0 13 0 19 1l0 12c-6 0-13 0-19 0z" fill="#4A3370" stroke="#4A3370" stroke-width="1.2"/><path d="M248 234c-1-3-1-6 0-8M251 234c-1-3-1-6 0-8M254 234c-1-3-1-6 0-8" fill="none" stroke="#F0E6FF" stroke-width="1"/></g><g class="boil" data-entity="big-ron-thumb" data-fill="#B8A8FF" data-ink="#2E1E73" data-mouth="#5B48B5" stroke-linecap="round" stroke-linejoin="round"><path d="M262 222c-2-8 2-16 10-18c8-2 12 4 10 10c-2 6-6 10-10 12" fill="#B8A8FF" stroke="#2E1E73" stroke-width="3"/><path d="M266 210c2 1 4 1 6 0" fill="none" stroke="#2E1E73" stroke-width="1.3"/></g><g class="boil" data-entity="pillar" data-fill="#C8D6EB" data-ink="#28374F" stroke-linecap="round" stroke-linejoin="round"><path d="M316 0L346 0C344 120 344 240 346 374L316 374C318 240 318 120 316 0Z" fill="#C8D6EB" stroke="#28374F" stroke-width="3.4"/><path d="M326 8c-1 110-1 230 0 360M336 8c1 110 1 230 0 360" fill="none" stroke="#28374F" stroke-width="1.2"/><path d="M306 374c8-6 42-6 50 0l2 10c-18 3-36 3-54 0z" fill="#C8D6EB" stroke="#28374F" stroke-width="3"/></g><g class="boil" data-entity="rowing-machine" data-fill="#C8D6EB" data-ink="#28374F" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 175) scale(0.95)"><path d="M22 226c4-8 14-10 22-8l6 12c-8 4-20 4-28-4z" fill="#C8D6EB" stroke="#28374F" stroke-width="3"/><path d="M30 214C100 210 170 210 236 212L236 226C170 224 100 224 30 228Z" fill="#C8D6EB" stroke="#28374F" stroke-width="3.6"/><path d="M44 220c40-2 120-2 180 0" fill="none" stroke="#28374F" stroke-width="1.3"/><path d="M96 200C108 194 128 194 140 200C142 206 140 212 136 214C122 216 108 216 98 214C94 210 94 204 96 200Z" fill="#C8D6EB" stroke="#28374F" stroke-width="3.2"/><path d="M104 206c10 2 22 2 30 0" fill="none" stroke="#28374F" stroke-width="1.4"/><path d="M170 212c4-12 10-22 18-28l12 6c-6 8-10 16-12 24z" fill="#C8D6EB" stroke="#28374F" stroke-width="3"/><path d="M178 204l12 4M182 196l12 5" fill="none" stroke="#28374F" stroke-width="1.3"/><path d="M218 150C236 138 262 140 276 156C288 172 288 196 278 212C266 228 240 232 224 222C208 212 204 166 218 150Z" fill="#C8D6EB" stroke="#28374F" stroke-width="3.8"/><path d="M246 152c-2 20-2 46 0 70M230 160c10 14 26 40 34 58M262 160c-10 14-24 40-30 58M222 188c18-2 38-2 58 0" fill="none" stroke="#28374F" stroke-width="1.4"/><path d="M226 226c6 4 20 4 50-2l4 8c-20 6-40 8-56 4z" fill="#C8D6EB" stroke="#28374F" stroke-width="3"/><path d="M236 146c-6-20-8-40-4-56l8 1c-2 16 0 34 4 54z" fill="#C8D6EB" stroke="#28374F" stroke-width="2.8"/><path d="M220 76c8-4 22-4 30 0l-2 18c-8 2-18 2-26 0z" fill="#C8D6EB" stroke="#28374F" stroke-width="3"/><path d="M226 82h18M226 88h12" fill="none" stroke="#28374F" stroke-width="1.3"/><path d="M236 170Q196.5 138.5 157 99" fill="none" stroke="#28374F" stroke-width="1.8"/><path d="M153 87c3-1 6-1 8 1l0 22c-2 2-5 2-8 1z" fill="#C8D6EB" stroke="#28374F" stroke-width="2.6"/></g><g class="boil" data-entity="theo" data-fill="#FF99DC" data-ink="#6B124D" data-mouth="#A8347F" stroke-linecap="round" stroke-linejoin="round" transform="translate(227 142) scale(-0.78 0.78)"><path d="M168 286c10 0 20 4 19 9c-1 4-12 5-22 2" fill="#FF99DC" stroke="#6B124D" stroke-width="3.2"/><path d="M132 292C127 236 124 176 127 120C129 74 136 26 160 22C180 20 188 46 189 74C190 92 186 104 186 118C186 178 183 238 179 292C164 297 147 297 132 292Z" fill="#FF99DC" stroke="#6B124D" stroke-width="4.2"/><path d="M140 70c-3 10-3 20 0 30" fill="none" stroke="#6B124D" stroke-width="1.4"/><path d="M150 220c10 3 20 3 28 0" fill="none" stroke="#6B124D" stroke-width="1.4"/><path d="M187 62c8 2 17 8 18 16c1 8-6 12-13 10c-4-1-6-3-6-6" fill="#FF99DC" stroke="#6B124D" stroke-width="3"/><path d="M193 84c2-1 4-1 5 1" fill="none" stroke="#6B124D" stroke-width="1.4"/><path d="M131 158c-10 5-21 7-31 5c-6-1-6-8 0-9c9-1 18-3 26-7" fill="#FF99DC" stroke="#6B124D" stroke-width="3.2"/><path d="M174 156c10 5 17 16 16 29c-1 8-10 10-13 3c-3-6-4-13-7-18c-3-7-1-12 4-14z" fill="#FF99DC" stroke="#6B124D" stroke-width="3.2"/><path d="M157 44c7 1 13 5 19 11" fill="none" stroke="#6B124D" stroke-width="3.4"/><ellipse cx="168" cy="61" rx="7" ry="6" fill="#FF99DC" stroke="#6B124D" stroke-width="2.0"/><path d="M161 59c4-6 11-5 14 2c-5 0-10 0-14-2z" fill="#FF99DC" stroke="#6B124D" stroke-width="1.3"/><path d="M161 59c5 1 10 2 14 2" fill="none" stroke="#6B124D" stroke-width="2.6"/><circle cx="172" cy="62.5" r="1.9" fill="#6B124D"/><path d="M162 70c4 2 8 2 11 0M164 74c3 1 6 1 8 0M166 78c2 1 3 1 5 0" fill="none" stroke="#6B124D" stroke-width="1.4"/><path d="M170 104c3-2 6 2 9 0s5 2 8 0" fill="none" stroke="#6B124D" stroke-width="2.4"/><path d="M168 100l2 3" fill="none" stroke="#6B124D" stroke-width="1.4"/><path d="M146 32c4 6 6 10 3 13c-3 3 -7 0 -6 -4c0 -3 2 -6 3 -9z" fill="#FF99DC" stroke="#6B124D" stroke-width="1.6"/><path d="M112 130c-3 4-3 8 0 12M107 125c-4 6-4 14 0 20" fill="none" stroke="#6B124D" stroke-width="1.6"/><path d="M92 202c-4 2-6 6-6 10M86 194c-6 3-9 9-9 16" fill="none" stroke="#6B124D" stroke-width="1.6"/></g></svg></div></div></div>
+    <div id="shot2-caps">
+      <div id="shot2-cap1" class="cap clip" data-start="0.500" data-duration="3.104" data-track-index="2"><div class="cap-in"><p class="who" style="color:#B8A8FF">BIG RON</p><p class="line" style="color:#B8A8FF">tuesday, you used the rowing machine backwards.</p></div></div>
+      <div id="shot2-cap2" class="cap clip" data-start="3.604" data-duration="1.400" data-track-index="2"><div class="cap-in"><p class="who" style="color:#FF99DC">THEO</p><p class="line" style="color:#FF99DC">there&#x27;s a forwards?</p></div></div>
+      <div id="shot2-cap3" class="cap clip" data-start="5.004" data-duration="2.560" data-track-index="2"><div class="cap-in"><p class="paren">(click. whirr. a polaroid slides out.)</p></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#shot2-cam", { scale: 1 }, { scale: 1.035, duration: 7.604, ease: "none" }, 0);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 0.000);
+    tl.set("#shot2-noise", { attr: { seed: 7 } }, 0.125);
+    tl.set("#shot2-noise", { attr: { seed: 19 } }, 0.250);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 0.375);
+    tl.set("#shot2-noise", { attr: { seed: 7 } }, 0.500);
+    tl.set("#shot2-noise", { attr: { seed: 19 } }, 0.625);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 0.750);
+    tl.set("#shot2-noise", { attr: { seed: 7 } }, 0.875);
+    tl.set("#shot2-noise", { attr: { seed: 19 } }, 1.000);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 1.125);
+    tl.set("#shot2-noise", { attr: { seed: 7 } }, 1.250);
+    tl.set("#shot2-noise", { attr: { seed: 19 } }, 1.375);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 1.500);
+    tl.set("#shot2-noise", { attr: { seed: 7 } }, 1.625);
+    tl.set("#shot2-noise", { attr: { seed: 19 } }, 1.750);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 1.875);
+    tl.set("#shot2-noise", { attr: { seed: 7 } }, 2.000);
+    tl.set("#shot2-noise", { attr: { seed: 19 } }, 2.125);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 2.250);
+    tl.set("#shot2-noise", { attr: { seed: 7 } }, 2.375);
+    tl.set("#shot2-noise", { attr: { seed: 19 } }, 2.500);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 2.625);
+    tl.set("#shot2-noise", { attr: { seed: 7 } }, 2.750);
+    tl.set("#shot2-noise", { attr: { seed: 19 } }, 2.875);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 3.000);
+    tl.set("#shot2-noise", { attr: { seed: 7 } }, 3.125);
+    tl.set("#shot2-noise", { attr: { seed: 19 } }, 3.250);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 3.375);
+    tl.set("#shot2-noise", { attr: { seed: 7 } }, 3.500);
+    tl.set("#shot2-noise", { attr: { seed: 19 } }, 3.625);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 3.750);
+    tl.set("#shot2-noise", { attr: { seed: 7 } }, 3.875);
+    tl.set("#shot2-noise", { attr: { seed: 19 } }, 4.000);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 4.125);
+    tl.set("#shot2-noise", { attr: { seed: 7 } }, 4.250);
+    tl.set("#shot2-noise", { attr: { seed: 19 } }, 4.375);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 4.500);
+    tl.set("#shot2-noise", { attr: { seed: 7 } }, 4.625);
+    tl.set("#shot2-noise", { attr: { seed: 19 } }, 4.750);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 4.875);
+    tl.set("#shot2-noise", { attr: { seed: 7 } }, 5.000);
+    tl.set("#shot2-noise", { attr: { seed: 19 } }, 5.125);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 5.250);
+    tl.set("#shot2-noise", { attr: { seed: 7 } }, 5.375);
+    tl.set("#shot2-noise", { attr: { seed: 19 } }, 5.500);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 5.625);
+    tl.set("#shot2-noise", { attr: { seed: 7 } }, 5.750);
+    tl.set("#shot2-noise", { attr: { seed: 19 } }, 5.875);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 6.000);
+    tl.set("#shot2-noise", { attr: { seed: 7 } }, 6.125);
+    tl.set("#shot2-noise", { attr: { seed: 19 } }, 6.250);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 6.375);
+    tl.set("#shot2-noise", { attr: { seed: 7 } }, 6.500);
+    tl.set("#shot2-noise", { attr: { seed: 19 } }, 6.625);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 6.750);
+    tl.set("#shot2-noise", { attr: { seed: 7 } }, 6.875);
+    tl.set("#shot2-noise", { attr: { seed: 19 } }, 7.000);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 7.125);
+    tl.set("#shot2-noise", { attr: { seed: 7 } }, 7.250);
+    tl.set("#shot2-noise", { attr: { seed: 19 } }, 7.375);
+    tl.set("#shot2-noise", { attr: { seed: 1 } }, 7.500);
+    tl.fromTo("#shot2-cap1 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 0.500);
+    tl.fromTo("#shot2-cap2 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 3.604);
+    tl.fromTo("#shot2-cap3 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 5.004);
+    window.__timelines["shot2"] = tl;
+  </script>
+</template>

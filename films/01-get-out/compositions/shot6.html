@@ -1,0 +1,112 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #0B0910; overflow: hidden; }
+    #shot6-frame {
+      position: absolute; left: 108px; top: 44px; width: 864px; height: 1080px;
+      overflow: hidden; border-radius: 10px 10px 22px 22px; background: #0B0910;
+      -webkit-mask:
+        radial-gradient(circle at 50% 100%, #000 18px, transparent 18.5px) 0 0 / 36px 18px repeat-x,
+        linear-gradient(#000 0 0) 0 17px / 100% 100% no-repeat;
+      mask:
+        radial-gradient(circle at 50% 100%, #000 18px, transparent 18.5px) 0 0 / 36px 18px repeat-x,
+        linear-gradient(#000 0 0) 0 17px / 100% 100% no-repeat;
+    }
+    #shot6-cam { position: absolute; inset: 0; transform-origin: 50% 55%; }
+    #shot6-art svg { display: block; width: 864px; height: 1080px; }
+    #shot6-art .boil { filter: url(#shot6-boil); }
+    #shot6-caps .cap {
+      position: absolute; left: 60px; right: 60px; top: 1150px; height: 170px;
+      display: flex; align-items: center; justify-content: center; text-align: center;
+    }
+    #shot6-caps .cap-in { width: 100%; }
+    #shot6-caps p { margin: 0; }
+    #shot6-caps .who { font: 700 28px/1.2 Outfit, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.85; margin-bottom: 8px; }
+    #shot6-caps .line { font: 700 46px/1.15 Outfit, sans-serif; text-wrap: balance; }
+    #shot6-caps .paren { font: italic 400 36px/1.2 Nunito, sans-serif; color: #B9B0C8; }
+  </style>
+  <div id="root" data-composition-id="shot6" data-width="1080" data-height="1350">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <filter id="shot6-boil" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence id="shot6-noise" type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="1" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </svg>
+    <div id="shot6-frame"><div id="shot6-cam"><div id="shot6-art" data-layout-ignore><svg viewBox="0 0 400 500" role="img" aria-label="Close insert: Milo holds out one paper plate of pizza while the ghost's jaw folds neatly shut; the friend peeks in"><rect width="400" height="500" fill="#2B3150"/><g class="boil"><path d="M0 330L340 330" fill="none" stroke="#3D3858" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g class="boil" data-entity="set" data-fill="#7A709A" data-ink="#221D35" stroke-linecap="round" stroke-linejoin="round"><path d="M346 -10L400 -10L400 510L350 510Z" fill="#7A709A" stroke="#221D35" stroke-width="3.4"/><path d="M360 0l0 500" fill="none" stroke="#221D35" stroke-width="1.4"/></g><g class="boil" data-entity="ghost" data-fill="#B8FFE6" data-ink="#0F4F44" data-mouth="#1F7A68" stroke-linecap="round" stroke-linejoin="round"><path d="M20 -10C8 80 10 170 26 240C40 290 120 312 200 312C280 312 360 290 374 240C390 170 392 80 380 -10Z" fill="#B8FFE6" stroke="#0F4F44" stroke-width="4.5"/><ellipse cx="126" cy="52" rx="26" ry="22" fill="#B8FFE6" stroke="#0F4F44" stroke-width="2.2"/><path d="M99.4 56C100 27.8 113 29 126 29C139 29 152 27.8 152.6 55Z" fill="#B8FFE6" stroke="#0F4F44" stroke-width="2.2"/><circle cx="134" cy="60.1" r="3.4" fill="#0F4F44"/><path d="M98.4 56.5C115.6 57.6 136.4 56.4 153.6 55" fill="none" stroke="#0F4F44" stroke-width="4.4"/><ellipse cx="272" cy="52" rx="26" ry="22" fill="#B8FFE6" stroke="#0F4F44" stroke-width="2.2"/><path d="M245.4 55.9C246 27.8 259 29 272 29C285 29 298 27.8 298.6 56.9Z" fill="#B8FFE6" stroke="#0F4F44" stroke-width="2.2"/><circle cx="266" cy="61" r="3.4" fill="#0F4F44"/><path d="M244.4 56.4C261.6 57.5 282.4 58.3 299.6 56.9" fill="none" stroke="#0F4F44" stroke-width="4.4"/><path d="M96 14c18-3 42-3 60 1M244 16c18-3 40-3 58 0" fill="none" stroke="#0F4F44" stroke-width="4.5"/><path d="M104 84c10 5 32 5 44 0M250 84c10 5 32 5 44 0" fill="none" stroke="#0F4F44" stroke-width="1.6"/><path d="M100 190C150 182 250 182 300 190C260 202 140 202 100 190Z" fill="#1F7A68" stroke="#0F4F44" stroke-width="3.2"/><path d="M112.3 186L112.5 189C112.8 192.7 116.4 193 121.2 192.6C126 192.2 127.8 191.4 127.5 187.7L127.3 184.7" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.4"/><path d="M128.3 184.7L128.5 187.6C128.8 191.9 130.8 192.5 135.6 192.2C140.4 191.8 143.8 190.9 143.5 186.7L143.3 183.7" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.4"/><path d="M144.4 183.6L144.5 186.6C144.7 190.7 147.7 191.3 152.5 191C157.3 190.8 159.7 189.9 159.5 185.9L159.4 182.9" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.4"/><path d="M160.4 182.8L160.5 185.8C160.7 190.8 163.2 191.6 168 191.4C172.8 191.2 175.7 190.3 175.5 185.3L175.4 182.3" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.4"/><path d="M176.5 182.3L176.5 185.3C176.6 189.7 180 190.5 184.8 190.4C189.6 190.3 191.6 189.5 191.5 185L191.5 182" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.4"/><path d="M192.5 182L192.5 185C192.5 190.3 194.6 191.2 199.4 191.2C204.2 191.2 207.5 190.3 207.5 185L207.5 182" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.4"/><path d="M208.5 182L208.5 185C208.4 189.8 211.6 190.7 216.4 190.7C221.2 190.8 223.4 190 223.5 185.3L223.5 182.3" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.4"/><path d="M224.6 182.3L224.5 185.3C224.3 190.2 226.1 191.1 230.9 191.2C235.7 191.4 239.3 190.7 239.5 185.8L239.6 182.8" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.4"/><path d="M240.6 182.9L240.5 185.9C240.3 189.9 243.2 190.7 248 190.9C252.8 191.2 255.3 190.6 255.5 186.6L255.6 183.6" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.4"/><path d="M256.7 183.7L256.5 186.7C256.2 190.8 259.3 191.8 264.1 192.1C268.9 192.4 271.2 191.8 271.5 187.6L271.7 184.7" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.4"/><path d="M272.7 184.7L272.5 187.7C272.2 191.1 274.4 191.9 279.2 192.3C284 192.7 287.2 192.3 287.5 189L287.7 186" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.4"/><path d="M120.2 198L120.5 195C120.8 191.9 124.8 191.7 130.2 192.2C135.5 192.7 137.6 193.4 137.3 196.5L137 199.5" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.3"/><path d="M138.1 199.6L138.3 196.6C138.5 193 140.8 192.5 146.1 192.9C151.4 193.2 155.3 194.1 155.1 197.7L154.9 200.7" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.3"/><path d="M155.9 200.8L156.1 197.8C156.2 194.3 159.6 193.8 164.9 194C170.3 194.3 173 195 172.8 198.5L172.7 201.5" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.3"/><path d="M173.8 201.6L173.8 198.6C173.9 194.2 176.8 193.5 182.1 193.7C187.5 193.8 190.7 194.6 190.6 198.9L190.5 201.9" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.3"/><path d="M191.6 202L191.6 199C191.6 195 195.4 194.4 200.7 194.4C206.1 194.4 208.4 195 208.4 199L208.4 202" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.3"/><path d="M209.5 201.9L209.4 198.9C209.3 194.9 211.7 194.1 217 194C222.4 193.8 226.1 194.5 226.2 198.6L226.2 201.6" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.3"/><path d="M227.3 201.5L227.2 198.5C227 194.9 230.6 194.1 235.9 193.9C241.2 193.7 243.8 194.2 243.9 197.8L244.1 200.8" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.3"/><path d="M245.1 200.7L244.9 197.7C244.7 194.1 246.8 193.3 252.1 193C257.4 192.6 261.5 193 261.7 196.6L261.9 199.6" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.3"/><path d="M263 199.5L262.7 196.5C262.5 193.6 265.7 192.8 271 192.3C276.4 191.9 279.2 192.1 279.5 195L279.8 198" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.3"/><path d="M100 190C150 180 250 180 300 190" fill="none" stroke="#0F4F44" stroke-width="3.6"/><path d="M94 184c-4 3-5 8-3 12M306 184c4 3 5 8 3 12" fill="none" stroke="#0F4F44" stroke-width="1.6"/><path d="M118 222C170 232 230 232 282 222M136 248C180 256 220 256 264 248M160 272c26 4 54 4 80 0" fill="none" stroke="#0F4F44" stroke-width="1.8"/><path d="M118 222l-6 6M282 222l6 6M136 248l-6 5M264 248l6 5" fill="none" stroke="#0F4F44" stroke-width="1.4"/><path d="M330 268C352 238 354 206 338 186M346 282C372 246 374 204 352 176M70 268C48 238 46 206 62 186M54 282C28 246 26 204 48 176" fill="none" stroke="#0F4F44" stroke-width="2.2"/><path d="M338 186l-10-2 6 10zM62 186l10-2-6 10z" fill="#B8FFE6" stroke="#0F4F44" stroke-width="1.6"/></g><g class="boil" data-entity="friend" data-fill="#FFE88A" data-ink="#6B4C08" data-mouth="#A57B14" stroke-linecap="round" stroke-linejoin="round"><path d="M430 238C392 232 350 258 344 308C338 358 340 420 344 520L430 520Z" fill="#FFE88A" stroke="#6B4C08" stroke-width="4.2"/><ellipse cx="378" cy="300" rx="10" ry="11" fill="#FFE88A" stroke="#6B4C08" stroke-width="2.2"/><path d="M367.4 296.9C368 287.9 373 288 378 288C383 288 388 287.9 388.6 296.9Z" fill="#FFE88A" stroke="#6B4C08" stroke-width="2.2"/><circle cx="374" cy="300.7" r="2.6" fill="#6B4C08"/><path d="M366.4 297.4C374 298.5 382 298.3 389.6 296.9" fill="none" stroke="#6B4C08" stroke-width="3.4"/><path d="M362 276c8-6 20-6 28-2" fill="none" stroke="#6B4C08" stroke-width="3.6"/><path d="M368 314c5 2 11 2 16 0" fill="none" stroke="#6B4C08" stroke-width="1.3"/><path d="M372 348c0-5 4-8 8-8s8 3 8 8-4 8-8 8-8-3-8-8z" fill="#A57B14" stroke="#6B4C08" stroke-width="2.2"/><path d="M360 330c-6 8-8 20-6 30" fill="none" stroke="#6B4C08" stroke-width="1.4"/></g><g class="boil" data-entity="pizza" data-fill="#FFCCB8" data-ink="#7A2C18" stroke-linecap="round" stroke-linejoin="round"><path d="M300 442L400 426L404 470L304 488Z" fill="#FFCCB8" stroke="#7A2C18" stroke-width="3.4"/><path d="M310 452l86-14M316 464l50-8" fill="none" stroke="#7A2C18" stroke-width="1.4"/><path d="M300 442L304 488L294 478L292 446Z" fill="#FFCCB8" stroke="#7A2C18" stroke-width="3"/></g><g class="boil" data-entity="friend" data-fill="#FFE88A" data-ink="#6B4C08" data-mouth="#A57B14" stroke-linecap="round" stroke-linejoin="round"><path d="M368 432c-14 0-22 12-18 24c4 10 18 10 24 2" fill="#FFE88A" stroke="#6B4C08" stroke-width="3.2"/></g><g class="boil" data-entity="milo" data-fill="#F5B8FF" data-ink="#521861" data-mouth="#8C3BA0" stroke-linecap="round" stroke-linejoin="round"><path d="M-30 520C-20 470 20 430 70 410C100 400 130 398 150 404C162 420 160 446 146 456C110 466 60 490 40 520Z" fill="#F5B8FF" stroke="#521861" stroke-width="4.5"/><path d="M40 460c10-8 24-12 36-14M20 492c14-10 32-16 48-18M118 410c6 10 8 24 4 36" fill="none" stroke="#521861" stroke-width="1.8"/><path d="M140 410C138 396 150 388 166 390C180 392 186 404 180 414C174 424 158 426 148 420Z" fill="#F5B8FF" stroke="#521861" stroke-width="3.4"/></g><g class="boil" data-entity="pizza" data-fill="#FFCCB8" data-ink="#7A2C18" stroke-linecap="round" stroke-linejoin="round"><path d="M118 384C118 360 168 346 216 348C266 350 312 362 312 386C312 410 262 422 212 420C164 418 118 408 118 384Z" fill="#FFCCB8" stroke="#7A2C18" stroke-width="3.6"/><path d="M138 384C140 368 178 362 214 364C252 366 290 372 290 388C290 402 252 408 214 406C176 404 138 398 138 384Z" fill="none" stroke="#7A2C18" stroke-width="1.6"/><path d="M122 372l9 3M136 360l7 5M156 352l5 6M178 349l3 7M200 348l1 7M222 348l-1 7M244 350l-2 7M266 354l-3 6M288 360l-5 5M304 370l-7 4M306 396l-7-2M292 408l-5-4M270 416l-3-6M246 419l-2-7M220 420l-1-7M196 420l1-7M172 418l2-6M150 412l3-6M128 402l5-4" fill="none" stroke="#7A2C18" stroke-width="1.3"/><path d="M168 390L256 360C268 368 272 386 264 398Z" fill="#FFCCB8" stroke="#7A2C18" stroke-width="3"/><path d="M256 360C270 356 284 372 278 390C274 398 268 400 264 398C272 386 268 368 256 360Z" fill="#FFCCB8" stroke="#7A2C18" stroke-width="3"/><circle cx="210" cy="382" r="6.5" fill="#FFCCB8" stroke="#7A2C18" stroke-width="1.6"/><circle cx="236" cy="376" r="6" fill="#FFCCB8" stroke="#7A2C18" stroke-width="1.6"/><circle cx="244" cy="390" r="4.5" fill="#FFCCB8" stroke="#7A2C18" stroke-width="1.4"/><path d="M202 379l3 3M228 374l3 3M186 390c1 5-1 8 1 11" fill="none" stroke="#7A2C18" stroke-width="1.3"/><path d="M208 352c2-8 0-16 4-24M226 352c-2-10 2-18 0-26M244 354c2-8 0-14 4-22" fill="none" stroke="#7A2C18" stroke-width="1.4"/></g><g class="boil" data-entity="milo" data-fill="#F5B8FF" data-ink="#521861" data-mouth="#8C3BA0" stroke-linecap="round" stroke-linejoin="round"><path d="M150 392C156 380 170 378 176 386C178 392 172 398 164 398" fill="#F5B8FF" stroke="#521861" stroke-width="3"/></g></svg></div></div></div>
+    <div id="shot6-caps">
+      <div id="shot6-cap1" class="cap clip" data-start="0.500" data-duration="3.800" data-track-index="2"><div class="cap-in"><p class="who" style="color:#B8FFE6">GHOST</p><p class="line" style="color:#B8FFE6">GET... in. get in. you&#x27;re letting the heat out.</p></div></div>
+      <div id="shot6-cap2" class="cap clip" data-start="4.300" data-duration="2.229" data-track-index="2"><div class="cap-in"><p class="who" style="color:#FFE88A">FRIEND</p><p class="line" style="color:#FFE88A">is that your roommate?</p></div></div>
+      <div id="shot6-cap3" class="cap clip" data-start="6.529" data-duration="1.243" data-track-index="2"><div class="cap-in"><p class="who" style="color:#F5B8FF">MILO</p><p class="line" style="color:#F5B8FF">yeah.</p></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#shot6-cam", { scale: 1 }, { scale: 1.035, duration: 7.812, ease: "none" }, 0);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 0.000);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 0.125);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 0.250);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 0.375);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 0.500);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 0.625);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 0.750);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 0.875);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 1.000);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 1.125);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 1.250);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 1.375);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 1.500);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 1.625);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 1.750);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 1.875);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 2.000);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 2.125);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 2.250);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 2.375);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 2.500);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 2.625);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 2.750);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 2.875);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 3.000);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 3.125);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 3.250);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 3.375);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 3.500);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 3.625);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 3.750);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 3.875);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 4.000);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 4.125);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 4.250);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 4.375);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 4.500);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 4.625);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 4.750);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 4.875);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 5.000);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 5.125);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 5.250);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 5.375);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 5.500);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 5.625);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 5.750);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 5.875);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 6.000);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 6.125);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 6.250);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 6.375);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 6.500);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 6.625);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 6.750);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 6.875);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 7.000);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 7.125);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 7.250);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 7.375);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 7.500);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 7.625);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 7.750);
+    tl.fromTo("#shot6-cap1 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 0.500);
+    tl.fromTo("#shot6-cap2 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 4.300);
+    tl.fromTo("#shot6-cap3 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 6.529);
+    window.__timelines["shot6"] = tl;
+  </script>
+</template>

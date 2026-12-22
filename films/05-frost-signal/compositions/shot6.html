@@ -1,0 +1,132 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #0B0910; overflow: hidden; }
+    #shot6-frame {
+      position: absolute; left: 108px; top: 44px; width: 864px; height: 1080px;
+      overflow: hidden; border-radius: 10px 10px 22px 22px; background: #0B0910;
+      -webkit-mask:
+        radial-gradient(circle at 50% 100%, #000 18px, transparent 18.5px) 0 0 / 36px 18px repeat-x,
+        linear-gradient(#000 0 0) 0 17px / 100% 100% no-repeat;
+      mask:
+        radial-gradient(circle at 50% 100%, #000 18px, transparent 18.5px) 0 0 / 36px 18px repeat-x,
+        linear-gradient(#000 0 0) 0 17px / 100% 100% no-repeat;
+    }
+    #shot6-cam { position: absolute; inset: 0; transform-origin: 50% 55%; }
+    #shot6-art svg { display: block; width: 864px; height: 1080px; }
+    #shot6-art .boil { filter: url(#shot6-boil); }
+    #shot6-caps .cap {
+      position: absolute; left: 60px; right: 60px; top: 1150px; height: 170px;
+      display: flex; align-items: center; justify-content: center; text-align: center;
+    }
+    #shot6-caps .cap-in { width: 100%; }
+    #shot6-caps p { margin: 0; }
+    #shot6-caps .who { font: 700 28px/1.2 Outfit, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.85; margin-bottom: 8px; }
+    #shot6-caps .line { font: 700 46px/1.15 Outfit, sans-serif; text-wrap: balance; }
+    #shot6-caps .paren { font: italic 400 36px/1.2 Nunito, sans-serif; color: #B9B0C8; }
+  </style>
+  <div id="root" data-composition-id="shot6" data-width="1080" data-height="1350">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <filter id="shot6-boil" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence id="shot6-noise" type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="1" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </svg>
+    <div id="shot6-frame"><div id="shot6-cam"><div id="shot6-art" data-layout-ignore><svg viewBox="0 0 400 500" role="img" aria-label="Through Nora's wiped window: Otto in his own window thirty-one feet away, holding up the glowing orange lamp and waving a spatula"><g class="boil" data-entity="polar-night" data-fill="#2A3150" data-ink="#45507A" stroke-linecap="round" stroke-linejoin="round"><rect x="-20" y="-20" width="440" height="560" fill="#2A3150"/><path d="M57 60L63 60M58.5 57.4L61.5 62.6M61.5 57.4L58.5 62.6M148 40L152 40M149 38.3L151 41.7M151 38.3L149 41.7M327 70L333 70M328.5 67.4L331.5 72.6M331.5 67.4L328.5 72.6M238 30L242 30M239 28.3L241 31.7M241 28.3L239 31.7M377.6 140L382.4 140M378.8 137.9L381.2 142.1M381.2 137.9L378.8 142.1M28 160L32 160M29 158.3L31 161.7M31 158.3L29 161.7" fill="none" stroke="#45507A" stroke-width="1.4"/><path d="M292 60c8-10 2-18 10-26s2-16 10-22" fill="none" stroke="#45507A" stroke-width="1.8"/></g><g class="boil" data-entity="snowfield" data-fill="#B4BED6" data-ink="#7A86A6" stroke-linecap="round" stroke-linejoin="round"><rect x="-20" y="372" width="440" height="200" fill="#B4BED6"/><path d="M-10 384c80-6 160 4 240-2s130-4 180 2M20 404c60-4 120 2 200 0" fill="none" stroke="#7A86A6" stroke-width="1.4"/></g><g transform="translate(-70 -62) scale(1.35)"><g class="boil" data-entity="hut-wall" data-fill="#3A3150" data-ink="#574B73" stroke-linecap="round" stroke-linejoin="round"><rect x="118" y="186" width="164" height="126" fill="#3A3150"/><path d="M150 186v124M196 186v124M244 186v124" fill="none" stroke="#574B73" stroke-width="1.4"/></g><g class="boil" data-entity="otto" data-fill="#FFC194" data-ink="#73300E" data-mouth="#B0562A" stroke-linecap="round" stroke-linejoin="round" transform="translate(120 176) scale(0.54)"><path d="M104 266c-4 13 2 19 17 19s21-5 19-17" fill="#FFC194" stroke="#73300E" stroke-width="3.4"/><path d="M161 268c-2 12 4 17 19 17s19-6 15-18" fill="#FFC194" stroke="#73300E" stroke-width="3.4"/><path d="M96 66c20-10 88-12 108-2c8 4 10 12 10 22c2 40 2 110-2 170c-1 10-6 16-16 17c-30 3-70 3-94 0c-10-1-14-8-15-17c-4-60-4-130-2-170c0-10 4-16 11-20z" fill="#FFC194" stroke="#73300E" stroke-width="4.4"/><path d="M96 142c-24 0-38-34-40-70 0-6 10-8 14-2 2 28 10 46 26 52z" fill="#FFC194" stroke="#73300E" stroke-width="3.4"/><g class="boil" data-entity="lamp" data-fill="#FFB36B" data-ink="#7A3408" stroke-linecap="round" stroke-linejoin="round" transform="translate(58 62) scale(1.6)"><path d="M-9 8c0-14 18-14 18 0" fill="none" stroke="#7A3408" stroke-width="2.4"/><path d="M-12 10c2-5 22-5 24 0l-1 4h-22z" fill="#FFB36B" stroke="#7A3408" stroke-width="2.2"/><path d="M-11 14c-4 10-4 20 0 28h22c4-8 4-18 0-28z" fill="#FFB36B" stroke="#7A3408" stroke-width="2.6"/><path d="M-4 15c-2 8-2 18 0 26M4 15c2 8 2 18 0 26" fill="none" stroke="#7A3408" stroke-width="1.3"/><path d="M-3 30c1-4 5-4 6 0s-2 5-3 2" fill="none" stroke="#7A3408" stroke-width="1.4"/><path d="M-13 42c0 5 26 5 26 0v-1h-26z" fill="#FFB36B" stroke="#7A3408" stroke-width="2.2"/><path d="M-17.7 17.7L-23.3 13.4M-8.1 7.9L-10 1M4.8 6.7L7.5 0.3M15.8 14.5L22.1 11M20 28L26.7 29.1M15.8 41.5L20.8 47M4.8 49.3L5.4 56M-8.1 48.1L-12.2 54.4M-17.7 38.3L-23.9 40.4" fill="none" stroke="#7A3408" stroke-width="1.6"/></g><path d="M52 62c-9-6-7-21 4-23 11-2 19 7 14 17-2 6-10 9-18 6z" fill="#FFC194" stroke="#73300E" stroke-width="3.2"/><path d="M48 52c-3 2-3 5 0 7" fill="none" stroke="#73300E" stroke-width="1.4"/><path d="M90 88c-6-46 126-46 120 0" fill="none" stroke="#73300E" stroke-width="4.2"/><path d="M96 86c-4-38 112-38 108 0" fill="none" stroke="#73300E" stroke-width="1.4"/><path d="M88 80c-10 0-13 9-13 18s3 18 13 18c4 0 6-3 6-6v-24c0-4-2-6-6-6z" fill="#FFC194" stroke="#73300E" stroke-width="3"/><path d="M212 80c10 0 13 9 13 18s-3 18-13 18c-4 0-6-3-6-6v-24c0-4 2-6 6-6z" fill="#FFC194" stroke="#73300E" stroke-width="3"/><path d="M80 92c-2 6-2 12 0 16M220 92c2 6 2 12 0 16" fill="none" stroke="#73300E" stroke-width="1.3"/><path d="M78 114c-3 26 14 46 38 50" fill="none" stroke="#73300E" stroke-width="3"/><ellipse cx="119" cy="164" rx="6" ry="4.5" fill="#73300E"/><path d="M141 112c-3 12-10 22-8 30c2 6 10 8 17 8s15-2 17-8c2-8-5-18-8-30" fill="#FFC194" stroke="#73300E" stroke-width="2.8"/><path d="M141 145c2 2 5 2 6 0M153 145c2 2 5 2 6 0" fill="none" stroke="#73300E" stroke-width="1.4"/><path d="M102 184c16 18 80 18 96 0" fill="none" stroke="#73300E" stroke-width="2.4"/><circle cx="117" cy="179.6" r="0.9" fill="#73300E"/><circle cx="122" cy="179.9" r="0.9" fill="#73300E"/><circle cx="127" cy="180.2" r="0.9" fill="#73300E"/><circle cx="132" cy="176.2" r="0.9" fill="#73300E"/><circle cx="137" cy="176.6" r="0.9" fill="#73300E"/><circle cx="142" cy="177.3" r="0.9" fill="#73300E"/><circle cx="147" cy="174.1" r="0.9" fill="#73300E"/><circle cx="152" cy="175.4" r="0.9" fill="#73300E"/><circle cx="157" cy="177.2" r="0.9" fill="#73300E"/><circle cx="162" cy="175.1" r="0.9" fill="#73300E"/><circle cx="167" cy="177.4" r="0.9" fill="#73300E"/><circle cx="172" cy="179.9" r="0.9" fill="#73300E"/><circle cx="177" cy="178.3" r="0.9" fill="#73300E"/><circle cx="182" cy="180.8" r="0.9" fill="#73300E"/><path d="M100 236c-2 10-2 20 0 28M200 236c2 10 2 20 0 28" fill="none" stroke="#73300E" stroke-width="1.4"/><ellipse cx="127" cy="110" rx="10" ry="8" fill="#FFC194" stroke="#73300E" stroke-width="2.2"/><path d="M117 110.3A10 8 0 0 1 137 110.3z" fill="#FFC194"/><path d="M115 110.7L139 110" fill="none" stroke="#73300E" stroke-width="3.2"/><circle cx="127" cy="114" r="1.9" fill="#73300E"/><ellipse cx="173" cy="110" rx="10" ry="8" fill="#FFC194" stroke="#73300E" stroke-width="2.2"/><path d="M163 110A10 8 0 0 1 183 110z" fill="#FFC194"/><path d="M161 110.4L185 109.7" fill="none" stroke="#73300E" stroke-width="3.2"/><circle cx="173" cy="113.8" r="1.9" fill="#73300E"/><path d="M113 95h28M159 95h28" fill="none" stroke="#73300E" stroke-width="4.2"/><path d="M130 166c13 1 28 1 40 0" fill="none" stroke="#73300E" stroke-width="3"/><path d="M119 122c5 2 12 2 16 0M165 122c5 2 12 2 16 0" fill="none" stroke="#73300E" stroke-width="1.2"/><path d="M210 148c14-4 24-18 30-36c3-10-4-17-12-15" fill="#FFC194" stroke="#73300E" stroke-width="3.4"/><path d="M236 94l14-54 6 1.6-14 54z" fill="#FFC194" stroke="#73300E" stroke-width="2"/><path d="M246 42c-4-14 0-30 6-34 8 0 22 4 26 10 2 8-6 24-14 32z" fill="#FFC194" stroke="#73300E" stroke-width="3"/><path d="M256 14l-4 14M264 16l-6 14M271 20l-7 12" fill="none" stroke="#73300E" stroke-width="1.6"/><path d="M232 112c-10-4-12-18-4-26 8-7 20-4 22 6 2 8-4 18-18 20z" fill="#FFC194" stroke="#73300E" stroke-width="3.2"/><path d="M282 46c6-8 8-18 6-28M290 56c8-10 10-24 6-36" fill="none" stroke="#73300E" stroke-width="1.6"/></g><g class="boil" data-entity="hut" data-fill="#8B79A5" data-ink="#2D2342" stroke-linecap="round" stroke-linejoin="round"><path d="M60 158L200 96l140 62z" fill="#8B79A5" stroke="#2D2342" stroke-width="3.4"/><path d="M86 152l114-50 114 50" fill="none" stroke="#2D2342" stroke-width="1.4"/><path d="M80 156C162.8 154.6 237.2 157.4 320 156Q324 156 324 160C325.4 224.6 322.6 283.4 324 348Q324 352 320 352C237.2 353.4 162.8 350.6 80 352Q76 352 76 348C74.6 283.4 77.4 224.6 76 160Q76 156 80 156zM124 188C176 187 224 189 276 188Q280 188 280 192C281 230.7 279 267.3 280 306Q280 310 276 310C224 311 176 309 124 310Q120 310 120 306C119 267.3 121 230.7 120 192Q120 188 124 188z" fill="#8B79A5" stroke="#2D2342" stroke-width="3.4" fill-rule="evenodd"/><path d="M80 178h240M80 200h36M284 200h36M80 222h36M284 222h36M80 244h36M284 244h36M80 266h36M284 266h36M80 288h36M284 288h36M80 310h240M80 332h240" fill="none" stroke="#2D2342" stroke-width="1.2"/><path d="M117 180C173.6 179 226.4 181 283 180Q288 180 288 185C289 228.3 287 269.7 288 313Q288 318 283 318C226.4 319 173.6 317 117 318Q112 318 112 313C111 269.7 113 228.3 112 185Q112 180 117 180zM124 188C176 187 224 189 276 188Q280 188 280 192C281 230.7 279 267.3 280 306Q280 310 276 310C224 311 176 309 124 310Q120 310 120 306C119 267.3 121 230.7 120 192Q120 188 124 188z" fill="#8B79A5" stroke="#2D2342" stroke-width="3" fill-rule="evenodd"/><path d="M106 318c30-4 158-4 188 0l4 10c-34-3-162-3-196 0z" fill="#8B79A5" stroke="#2D2342" stroke-width="3"/><path d="M286 100v-30h14v38" fill="#8B79A5" stroke="#2D2342" stroke-width="2.6"/></g><g class="boil" data-entity="snowfield" data-fill="#B4BED6" data-ink="#7A86A6" stroke-linecap="round" stroke-linejoin="round"><path d="M60 156c40-14 100-22 140-24s100 10 140 24l-6 6c-40-12-90-20-134-20s-96 8-134 22z" fill="#B4BED6" stroke="#7A86A6" stroke-width="2.4"/></g><g class="boil" data-entity="snowfield" data-fill="#B4BED6" data-ink="#7A86A6" stroke-linecap="round" stroke-linejoin="round"><path d="M104 320c30-8 160-8 192 0l-2 8c-30-4-158-4-188 0z" fill="#B4BED6" stroke="#7A86A6" stroke-width="2"/><path d="M66 360c20-6 50-6 70 2M270 352c26-6 60-6 80 4" fill="none" stroke="#7A86A6" stroke-width="1.6"/></g></g><g class="boil" data-entity="snowfield" data-fill="#B4BED6" data-ink="#7A86A6" stroke-linecap="round" stroke-linejoin="round"><path d="M-20 402c60-10 120-8 170-2s140-8 270 2v40h-440z" fill="#B4BED6" stroke="#7A86A6" stroke-width="2.2"/><path d="M30 414c20-3 40-3 60 0M250 412c24-3 50-3 70 1" fill="none" stroke="#7A86A6" stroke-width="1.3"/></g><g class="boil" data-entity="window" data-fill="#D8EEFF" data-ink="#214D73" stroke-linecap="round" stroke-linejoin="round"><path d="M-1 -8C137.6 -9.6 262.4 -6.4 401 -8Q408 -8 408 -1C409.6 148.1 406.4 281.9 408 431Q408 438 401 438C262.4 439.6 137.6 436.4 -1 438Q-8 438 -8 431C-9.6 281.9 -6.4 148.1 -8 -1Q-8 -8 -1 -8zM22 18C145.4 17.2 254.6 18.8 378 18Q382 18 382 22C382.8 155.9 381.2 274.1 382 408Q382 412 378 412C254.6 412.8 145.4 411.2 22 412Q18 412 18 408C17.2 274.1 18.8 155.9 18 22Q18 18 22 18z" fill="#D8EEFF" stroke="#214D73" stroke-width="3.6" fill-rule="evenodd"/><path d="M41.9 3.7h33.3M45.9 425h29.1M121 4.7h33.3M125 424h29.1M200 3.7h33.3M204 425h29.1M279 4.7h33.3M283 424h29.1M358.1 3.7h33.3M362.1 425h29.1M3.7 125.8v62.4M395 237.3v53.5" fill="none" stroke="#214D73" stroke-width="1.3"/><path d="M20 20Q62.6 40.6 113.6 34.1M52.8 24.9l14.6 10.9M76.1 28.5l14.6 10.9M96.7 31.6l14.6 10.9M20 20Q56 61 113.1 77.1M52.6 40l14.6 -10.9M75.9 54.2l14.6 -10.9M96.3 66.8l14.6 -10.9M20 20Q32.6 58 66.6 85.1M36.3 42.8l14.6 10.9M47.9 59.1l14.6 10.9M58.2 73.4l14.6 10.9M20 20Q19.1 49.1 35.6 76.1M25.5 39.6l14.6 -10.9M29.3 53.7l14.6 -10.9M32.8 66l14.6 -10.9M380 410Q337.4 389.4 286.4 395.9M347.2 405.1l-14.6 -10.9M323.9 401.5l-14.6 -10.9M303.3 398.4l-14.6 -10.9M380 410Q344 369 286.9 352.9M347.4 390l-14.6 10.9M324.1 375.8l-14.6 10.9M303.7 363.2l-14.6 10.9M380 410Q367.4 372 333.4 344.9M363.7 387.2l-14.6 -10.9M352.1 370.9l-14.6 -10.9M341.8 356.6l-14.6 -10.9M380 410Q380.9 380.9 364.4 353.9M374.5 390.4l-14.6 10.9M370.7 376.3l-14.6 10.9M367.2 364l-14.6 10.9" fill="none" stroke="#214D73" stroke-width="1.2"/><path d="M-20 430c140-6 300-6 440 0v18h-440z" fill="#D8EEFF" stroke="#214D73" stroke-width="3.4"/><path transform="translate(44 388) rotate(-4) scale(22)" d="M0 0V1M0 0C0.62 0 0.66 0.22 0.66 0.5S0.6 1 0 1" fill="none" stroke="#214D73" stroke-width="0.1091"/><path transform="translate(63.8 386.6) rotate(-4) scale(22)" d="M0 1L0.32 0L0.64 1M0.12 0.64H0.52" fill="none" stroke="#214D73" stroke-width="0.1091"/><path transform="translate(83.5 385.2) rotate(-4) scale(22)" d="M0 0L0.32 0.5L0.64 0M0.32 0.5V1" fill="none" stroke="#214D73" stroke-width="0.1091"/><path transform="translate(113.1 383.2) rotate(-4) scale(22)" d="M0.08 0.22L0.32 0V1M0.06 1H0.6" fill="none" stroke="#214D73" stroke-width="0.1091"/></g><g class="boil" data-entity="hut-wall" data-fill="#3A3150" data-ink="#574B73" stroke-linecap="round" stroke-linejoin="round"><rect x="-20" y="448" width="440" height="80" fill="#3A3150"/><path d="M40 462h60M220 476h80" fill="none" stroke="#574B73" stroke-width="1.4"/></g><g class="boil" data-entity="nora" data-fill="#9EE6FF" data-ink="#0E456B" stroke-linecap="round" stroke-linejoin="round"><path d="M300 446c-4-16 6-28 20-28 14 0 22 12 18 28z" fill="#9EE6FF" stroke="#0E456B" stroke-width="3.2"/><path d="M306 430c-6-4-12 0-10 6M316 446v-10M328 446v-10" fill="none" stroke="#0E456B" stroke-width="1.5"/></g></svg></div></div></div>
+    <div id="shot6-caps">
+      <div id="shot6-cap1" class="cap clip" data-start="0.500" data-duration="2.007" data-track-index="2"><div class="cap-in"><p class="who" style="color:#9EE6FF">NORA</p><p class="line" style="color:#9EE6FF">ARE YOU THIRTY FEET AWAY?</p></div></div>
+      <div id="shot6-cap2" class="cap clip" data-start="2.507" data-duration="1.967" data-track-index="2"><div class="cap-in"><p class="who" style="color:#FFC194">OTTO</p><p class="line" style="color:#FFC194">thirty-one.</p></div></div>
+      <div id="shot6-cap3" class="cap clip" data-start="4.474" data-duration="1.644" data-track-index="2"><div class="cap-in"><p class="who" style="color:#9EE6FF">NORA</p><p class="line" style="color:#9EE6FF">minus forty-one.</p></div></div>
+      <div id="shot6-cap4" class="cap clip" data-start="6.118" data-duration="1.943" data-track-index="2"><div class="cap-in"><p class="who" style="color:#FFC194">OTTO</p><p class="line" style="color:#FFC194">forty. it warmed up.</p></div></div>
+      <div id="shot6-cap5" class="cap clip" data-start="8.061" data-duration="1.660" data-track-index="2"><div class="cap-in"><p class="paren">(spatula wave)</p></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#shot6-cam", { scale: 1 }, { scale: 1.035, duration: 9.761, ease: "none" }, 0);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 0.000);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 0.125);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 0.250);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 0.375);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 0.500);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 0.625);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 0.750);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 0.875);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 1.000);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 1.125);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 1.250);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 1.375);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 1.500);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 1.625);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 1.750);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 1.875);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 2.000);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 2.125);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 2.250);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 2.375);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 2.500);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 2.625);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 2.750);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 2.875);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 3.000);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 3.125);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 3.250);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 3.375);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 3.500);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 3.625);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 3.750);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 3.875);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 4.000);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 4.125);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 4.250);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 4.375);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 4.500);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 4.625);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 4.750);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 4.875);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 5.000);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 5.125);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 5.250);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 5.375);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 5.500);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 5.625);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 5.750);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 5.875);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 6.000);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 6.125);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 6.250);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 6.375);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 6.500);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 6.625);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 6.750);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 6.875);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 7.000);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 7.125);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 7.250);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 7.375);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 7.500);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 7.625);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 7.750);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 7.875);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 8.000);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 8.125);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 8.250);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 8.375);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 8.500);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 8.625);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 8.750);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 8.875);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 9.000);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 9.125);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 9.250);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 9.375);
+    tl.set("#shot6-noise", { attr: { seed: 7 } }, 9.500);
+    tl.set("#shot6-noise", { attr: { seed: 19 } }, 9.625);
+    tl.set("#shot6-noise", { attr: { seed: 1 } }, 9.750);
+    tl.fromTo("#shot6-cap1 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 0.500);
+    tl.fromTo("#shot6-cap2 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 2.507);
+    tl.fromTo("#shot6-cap3 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 4.474);
+    tl.fromTo("#shot6-cap4 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 6.118);
+    tl.fromTo("#shot6-cap5 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 8.061);
+    window.__timelines["shot6"] = tl;
+  </script>
+</template>

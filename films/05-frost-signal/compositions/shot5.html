@@ -1,0 +1,142 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #0B0910; overflow: hidden; }
+    #shot5-frame {
+      position: absolute; left: 108px; top: 44px; width: 864px; height: 1080px;
+      overflow: hidden; border-radius: 10px 10px 22px 22px; background: #0B0910;
+      -webkit-mask:
+        radial-gradient(circle at 50% 100%, #000 18px, transparent 18.5px) 0 0 / 36px 18px repeat-x,
+        linear-gradient(#000 0 0) 0 17px / 100% 100% no-repeat;
+      mask:
+        radial-gradient(circle at 50% 100%, #000 18px, transparent 18.5px) 0 0 / 36px 18px repeat-x,
+        linear-gradient(#000 0 0) 0 17px / 100% 100% no-repeat;
+    }
+    #shot5-cam { position: absolute; inset: 0; transform-origin: 50% 55%; }
+    #shot5-art svg { display: block; width: 864px; height: 1080px; }
+    #shot5-art .boil { filter: url(#shot5-boil); }
+    #shot5-caps .cap {
+      position: absolute; left: 60px; right: 60px; top: 1150px; height: 170px;
+      display: flex; align-items: center; justify-content: center; text-align: center;
+    }
+    #shot5-caps .cap-in { width: 100%; }
+    #shot5-caps p { margin: 0; }
+    #shot5-caps .who { font: 700 28px/1.2 Outfit, sans-serif; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.85; margin-bottom: 8px; }
+    #shot5-caps .line { font: 700 46px/1.15 Outfit, sans-serif; text-wrap: balance; }
+    #shot5-caps .paren { font: italic 400 36px/1.2 Nunito, sans-serif; color: #B9B0C8; }
+  </style>
+  <div id="root" data-composition-id="shot5" data-width="1080" data-height="1350">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <filter id="shot5-boil" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence id="shot5-noise" type="fractalNoise" baseFrequency="0.025" numOctaves="2" seed="1" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </svg>
+    <div id="shot5-frame"><div id="shot5-cam"><div id="shot5-art" data-layout-ignore><svg viewBox="0 0 400 500" role="img" aria-label="Tilted low angle: Nora's sleeve has wiped every tally off the frosted glass, which now reads DAY 1"><g transform="rotate(-17 200 250)"><g class="boil" data-entity="hut-wall" data-fill="#3A3150" data-ink="#574B73" stroke-linecap="round" stroke-linejoin="round"><rect x="-120" y="-120" width="640" height="590" fill="#3A3150"/><path d="M51 -30c2 141 -2 282 0 265M97.5 -20c2 141 -2 282 0 265M138.8 -40c2 141 -2 282 0 265M179.5 -30c2 141 -2 282 0 265M224.2 -20c2 141 -2 282 0 265M274.3 -40c2 141 -2 282 0 265M325.9 -30c2 141 -2 282 0 265M373.9 -20c2 141 -2 282 0 265" fill="none" stroke="#574B73" stroke-width="1.4"/></g><g class="boil" data-entity="hut-floor" data-fill="#2C2540" data-ink="#4A4062" stroke-linecap="round" stroke-linejoin="round"><rect x="-120" y="470" width="640" height="150" fill="#2C2540"/><path d="M-60 470H460" fill="none" stroke="#4A4062" stroke-width="3"/><path d="M20 484h70M60 491.5h90M100 499h70M140 506.5h90" fill="none" stroke="#4A4062" stroke-width="1.6"/></g><g class="boil" data-entity="window" data-fill="#D8EEFF" data-ink="#214D73" stroke-linecap="round" stroke-linejoin="round"><path d="M38 56C127.8 55.2 208.2 56.8 298 56Q302 56 302 60C302.8 163.8 301.2 256.2 302 360Q302 364 298 364C208.2 364.8 127.8 363.2 38 364Q34 364 34 360C33.2 256.2 34.8 163.8 34 60Q34 56 38 56z" fill="#D8EEFF" stroke="#214D73" stroke-width="2.2"/><path d="M25 40C123 38.4 213 41.6 311 40Q318 40 318 47C319.6 159 316.4 261 318 373Q318 380 311 380C213 381.6 123 378.4 25 380Q18 380 18 373C16.4 261 19.6 159 18 47Q18 40 25 40zM38 56C127.8 55.2 208.2 56.8 298 56Q302 56 302 60C302.8 163.8 301.2 256.2 302 360Q302 364 298 364C208.2 364.8 127.8 363.2 38 364Q34 364 34 360C33.2 256.2 34.8 163.8 34 60Q34 56 38 56z" fill="#D8EEFF" stroke="#214D73" stroke-width="3.6" fill-rule="evenodd"/><path d="M54 47.2h24M58 372h21M111 48.2h24M115 371h21M168 47.2h24M172 372h21M225 48.2h24M229 371h21M282 47.2h24M286 372h21M25.2 142v47.6M310 227v40.8" fill="none" stroke="#214D73" stroke-width="1.3"/><path d="M8 378c120 -2 240 -2 320 0l-4 14.4c-120 2 -240 2 -312 0z" fill="#D8EEFF" stroke="#214D73" stroke-width="3.2"/><path d="M36 58Q67.4 73.2 104.9 68.4M60.1 61.6l10.7 8M77.3 64.2l10.7 8M92.5 66.5l10.7 8M36 58Q62.5 88.2 104.5 100M60 72.7l10.7 -8M77.1 83.2l10.7 -8M92.2 92.5l10.7 -8M36 58Q45.3 86 70.3 106M48 74.8l10.7 8M56.6 86.8l10.7 8M64.1 97.3l10.7 8M36 58Q35.4 79.4 47.5 99.3M40 72.5l10.7 -8M42.9 82.8l10.7 -8M45.4 91.9l10.7 -8M300 362Q268.6 346.8 231.1 351.6M275.9 358.4l-10.7 -8M258.7 355.8l-10.7 -8M243.5 353.5l-10.7 -8M300 362Q273.5 331.8 231.5 320M276 347.3l-10.7 8M258.9 336.8l-10.7 8M243.8 327.5l-10.7 8M300 362Q290.7 334 265.7 314M288 345.2l-10.7 -8M279.4 333.2l-10.7 -8M271.9 322.7l-10.7 -8M300 362Q300.6 340.6 288.5 320.7M296 347.5l-10.7 8M293.1 337.2l-10.7 8M290.6 328.1l-10.7 8" fill="none" stroke="#214D73" stroke-width="1.2"/><path d="M44.7 320.9C87.6 86.8 248.4 74.5 294 271.6M66.2 345.5C114.4 148.4 221.6 136.1 269.8 320.9" fill="none" stroke="#214D73" stroke-width="1.1" stroke-dasharray="7 5 2 5"/><path d="M42.3 71.6l0.3 15.4M44.1 71.4l-0.1 15.4M46 71.2l-0.4 15.4M48.4 71.3l-0.1 15.4M41.2 84L50.1 73.2M55.2 71.2l-0.3 15.4M264.7 333.4l0.3 15.4M266.8 333.4l0.3 15.4M268.6 333.1l-0.2 15.4" fill="none" stroke="#214D73" stroke-width="1.1"/><path transform="translate(74.2 184.2) rotate(-3) scale(51.53846153846154)" d="M0 0V1M0 0C0.62 0 0.66 0.22 0.66 0.5S0.6 1 0 1" fill="none" stroke="#214D73" stroke-width="0.09"/><path transform="translate(120.5 181.8) rotate(-3) scale(51.53846153846154)" d="M0 1L0.32 0L0.64 1M0.12 0.64H0.52" fill="none" stroke="#214D73" stroke-width="0.09"/><path transform="translate(166.8 179.4) rotate(-3) scale(51.53846153846154)" d="M0 0L0.32 0.5L0.64 0M0.32 0.5V1" fill="none" stroke="#214D73" stroke-width="0.09"/><path transform="translate(236.3 175.7) rotate(-3) scale(51.53846153846154)" d="M0.08 0.22L0.32 0V1M0.06 1H0.6" fill="none" stroke="#214D73" stroke-width="0.09"/></g><g class="boil" data-entity="lamp-far" data-fill="#FFB36B" data-ink="#7A3408" stroke-linecap="round" stroke-linejoin="round"><path d="M291.2 82C291.3 83 290.5 84.6 289.6 85.3C288.7 86 287.2 86.2 286 86.2C284.8 86.3 283 86.2 282.2 85.5C281.4 84.8 281.2 83.1 281.2 82C281.3 80.9 281.8 79.6 282.5 78.8C283.3 78 284.9 77 286 77C287.1 77.1 288.4 78.2 289.2 79C290.1 79.9 291.2 81 291.2 82z" fill="#FFB36B" stroke="#7A3408" stroke-width="1.5"/><path d="M293.1 86.7L298.5 91.2M287.6 90.3L288.4 97.4M281.3 89.1L276.9 94.4M277.7 83.6L270.6 84.4M278.9 77.3L273.6 72.9M284.4 73.7L283.6 66.5M290.7 74.9L295 69.7M294.3 80.4L301.6 79.6" fill="none" stroke="#7A3408" stroke-width="1.25"/><path d="M293.1 86.7L296.5 89.7M287.6 90.3L288 94.8M281.3 89.1L278.3 92.5M277.7 83.6L273.2 84M278.9 77.3L275.5 74.3M284.4 73.7L284 69.2M290.7 74.9L293.7 71.5M294.3 80.4L298.8 80" fill="none" stroke="#FFB36B" stroke-width="1.1"/></g><g class="boil" data-entity="nora" data-fill="#9EE6FF" data-ink="#0E456B" data-mouth="#23638E" stroke-linecap="round" stroke-linejoin="round" transform="translate(530 170) scale(-1.16 1.16)"><path d="M170 266c-2 14 6 22 22 22s24-8 20-22" fill="#9EE6FF" stroke="#0E456B" stroke-width="3.4"/><path d="M140 38c54 0 92 30 94 80c1 14-4 24-10 30c12 10 18 28 14 42c8 14 8 34-2 46c4 16-6 32-24 36c-30 8-90 8-122 2c-20-4-30-20-26-38c-12-14-14-36-4-50c-4-20 2-40 16-50c-6-10-8-20-6-28c6-44 34-70 70-70z" fill="#9EE6FF" stroke="#0E456B" stroke-width="4.2"/><path d="M146 42c-26 22-34 62-28 104" fill="none" stroke="#0E456B" stroke-width="2.2"/><path d="M84 148c40 10 100 8 140 0M64 190c50 14 120 12 174 0M60 234c56 14 124 12 176 0" fill="none" stroke="#0E456B" stroke-width="1.7"/><path d="M110 196c-3 12-3 24 0 34M170 198c-2 12-2 22 0 32M96 242c-2 10-2 18 0 26" fill="none" stroke="#0E456B" stroke-width="1.4"/><path d="M231.3 119.5Q235.7 130 226.7 135.1Q226.6 145 218.4 147.5Q216.8 158.7 207.4 155.5Q202 161.9 195.1 158Q187.4 164.1 182.8 154.7Q174.5 155.5 172.2 146Q163.1 143.7 164.4 132.9Q155.6 127.4 160.4 117.1Q155.1 108.7 160.7 100.5Q155.6 89.7 165.3 84.9Q165.6 75.2 173.6 72.5Q175.3 61.5 184.6 64.5Q189.9 57.4 196.9 62Q204.4 56.9 209.2 65.3Q218.2 63.5 219.8 74Q228 77 227.6 87.1Q237.2 92.4 231.6 102.9Q236.5 111.3 231.3 119.5z" fill="#9EE6FF" stroke="#0E456B" stroke-width="2.4"/><path d="M229.5 118L235.1 121.1M225.4 133L229.9 137.8M217.9 145.2L220.4 151M207.6 153.2L208.2 159.7M196 156L194.4 161.7M184.4 153.2L180.7 158.4M174.1 145.2L169.3 148.2M166.6 133L160.2 134.4M162.5 118L156.8 116.9M162.5 102L156.4 98.8M166.6 87L162.7 82.5M174.1 74.8L171.2 68.4M184.4 66.8L184 61.1M196 64L197.6 57.3M207.6 66.8L210.9 62.6M217.9 74.8L223.5 70.9M225.4 87L230.6 86.2M229.5 102L236.5 102.9" fill="none" stroke="#0E456B" stroke-width="1.3"/><path d="M223.6 110C223.8 117.5 221.3 127.1 218.1 133.2C214.9 139.3 209.3 144.3 204.2 146.5C199.2 148.7 193 148.6 187.8 146.5C182.6 144.3 176.3 139.9 173.3 133.8C170.2 127.8 169.4 117.7 169.6 110C169.8 102.3 171.4 93.6 174.4 87.4C177.4 81.1 182.5 74.9 187.5 72.3C192.5 69.8 199.6 69.7 204.5 72.3C209.4 74.9 213.8 81.7 217 88C220.1 94.3 223.4 102.5 223.6 110z" fill="#9EE6FF" stroke="#0E456B" stroke-width="3.2"/><path d="M219 108c9 2 13 9 11 14s-8 5-12 3" fill="#9EE6FF" stroke="#0E456B" stroke-width="2.4"/><path d="M164.3 70L167.7 70M165.2 68.5L166.8 71.5M166.8 68.5L165.2 71.5M230 140L234 140M231 138.3L233 141.7M233 138.3L231 141.7" fill="none" stroke="#0E456B" stroke-width="1.2"/><path d="M239.9 129.7Q244.2 141.9 233.6 146.6Q233 157.8 223.6 160Q221.5 172.8 210.8 168.8Q204.7 176.3 196.7 172Q188.3 179.7 182.4 169.3Q173 171.4 169.5 161Q159 160.1 159.2 148Q148.5 143.6 152.5 131.3Q145.1 123.2 150 112.8Q141.9 102.2 152.1 94.3Q150 83.2 158.4 77.4Q157 64.3 168.4 64Q171.7 53.5 181.2 55.2Q186.9 45.8 195.3 52Q203.6 45.1 209.6 54.7Q218.8 53 222.5 63Q234.1 62.8 232.8 76Q241.3 81.6 239.5 92.7Q249.7 100.3 242 111.2Q247.5 121.4 239.9 129.7z" fill="#9EE6FF" stroke="#0E456B" stroke-width="2.6"/><path d="M234.9 112C234.8 121.1 232.5 131.7 229 139.1C225.5 146.4 219.4 151.4 213.9 156.1C208.4 160.9 202.3 167 196 167.7C189.7 168.4 181.8 165 176.4 160.2C171.1 155.3 166.7 146.5 163.8 138.4C160.8 130.4 159 120.9 158.9 112C158.8 103.1 160.3 93.3 163.2 85.1C166 76.8 170.5 66.8 175.9 62.6C181.4 58.4 189.6 59 196 59.7C202.4 60.4 208.8 62.5 214.4 66.6C220 70.8 226.2 76.9 229.6 84.4C233 92 235 102.9 234.9 112z" fill="#9EE6FF" stroke="#0E456B" stroke-width="3.4"/><path d="M174 70c6-2 10 2 16 0s10 2 16 0 10 2 12 0M178 63c6-2 10 2 15 0s10 2 15 0M180 77c5-2 9 1 14 0" fill="none" stroke="#0E456B" stroke-width="1.4"/><path d="M186 82c8-8 22-10 32-2" fill="none" stroke="#0E456B" stroke-width="4"/><ellipse cx="208" cy="100" rx="13" ry="15" fill="#9EE6FF" stroke="#0E456B" stroke-width="3"/><path d="M215.8 111.4L215 108.5L213.1 106.8M215 108.5L211.7 109.3M202.2 112.9L202.6 109.9L204.7 108.2M202.6 109.9L205.9 109.9M197 107.1L199.6 106.6L201.4 104.7M199.6 106.6L199.5 102.7M195.7 96.8L198.3 96.4L200.3 98.4M198.3 96.4L199.2 100.2M206.8 85.5L206.1 88.5L206.9 91.1M206.1 88.5L209.2 89.9M217.7 90.7L216.3 93.3L213.8 94M216.3 93.3L213.2 91.8M220.4 97.5L217.8 97L215.6 98.1M217.8 97L216.8 100.7" fill="none" stroke="#0E456B" stroke-width="1.1"/><circle cx="211" cy="100" r="3.9" fill="none" stroke="#0E456B" stroke-width="1.2"/><circle cx="211" cy="100" r="1.4" fill="#0E456B"/><path d="M196.4 93.2Q194.2 91.1 191.3 93.2M200.7 87.6Q199.3 83.9 195.3 83.9M206.8 85.1Q207.3 83.1 204.5 82.2M213.2 86.2Q215 83.9 213.1 81M218.3 90.8Q221.8 89.2 221.8 85M220.8 97.7Q222.8 98.2 223.6 95" fill="none" stroke="#0E456B" stroke-width="1.5"/><path d="M188.4 92.6L192 92.6M189.3 91.1L191.1 94.2M191.1 91.1L189.3 94.2M202.6 81L206.2 81M203.5 79.4L205.3 82.5M205.3 79.4L203.5 82.5M220.9 84.3L224.5 84.3M221.8 82.7L223.6 85.8M223.6 82.7L221.8 85.8" fill="none" stroke="#0E456B" stroke-width="1.1"/><path d="M190 96l-7-2M190 101l-8 1M191 106l-6 4" fill="none" stroke="#0E456B" stroke-width="1.3"/><path d="M196 118c5 4 15 4 22 0M199 123c4 2 11 2 16 0" fill="none" stroke="#0E456B" stroke-width="1.3"/><path d="M226 104c10 3 14 11 12 17s-9 6-13 3" fill="#9EE6FF" stroke="#0E456B" stroke-width="2.4"/><path d="M194 120c-8 8-10 20-6 30" fill="none" stroke="#0E456B" stroke-width="1.9"/><path d="M198 134c10-4 26-6 38-3c2 16-2 32-12 40c-12 1-22-6-25-16z" fill="#23638E" stroke="#0E456B" stroke-width="3.2"/><path d="M201 136c10-3 22-4 33-2l-1 5c-10-2-21-1-31 2z" fill="#9EE6FF" stroke="#0E456B" stroke-width="1.3"/><path d="M203.4 139v5.6q2.2 1.7 4 0V139zM208.2 139v5.1q2.2 1.7 4 0V139zM213.1 139v4q2.2 1.7 4 0V139zM217.9 139v6q2.2 1.7 4 0V139zM222.7 139v4.4q2.2 1.7 4 0V139zM227.6 139v4.5q2.2 1.7 4 0V139z" fill="#9EE6FF" stroke="#0E456B" stroke-width="1.2"/><path d="M207 163c8 2 16 2 22-1l-1-5c-6 2-13 2-20 1z" fill="#9EE6FF" stroke="#0E456B" stroke-width="1.2"/><path d="M208.4 158v-4.7q1.8 -1.4 3.2 0V158zM212.4 158v-4.2q1.8 -1.4 3.2 0V158zM216.4 158v-3.4q1.8 -1.4 3.2 0V158zM220.4 158v-5q1.8 -1.4 3.2 0V158zM224.4 158v-3.7q1.8 -1.4 3.2 0V158z" fill="#9EE6FF" stroke="#0E456B" stroke-width="1.1"/><path d="M210 154c4-5 14-5 17 1c-5 2-13 2-17-1z" fill="#9EE6FF" stroke="#0E456B" stroke-width="1.2"/><path d="M196 133l-4-2M196 138h-5M197 143l-4 2" fill="none" stroke="#0E456B" stroke-width="1.3"/><path d="M214 171c0 6-1 11 1 17" fill="none" stroke="#0E456B" stroke-width="1.1"/><circle cx="215" cy="190" r="1.8" fill="#9EE6FF" stroke="#0E456B" stroke-width="1.1"/></g><g class="boil" data-entity="nora" data-fill="#9EE6FF" data-ink="#0E456B" data-mouth="#23638E" stroke-linecap="round" stroke-linejoin="round"><path d="M332 420c-40 6-100 0-150-22-14-8-14-26 0-30 48 8 100 10 150 4z" fill="#9EE6FF" stroke="#0E456B" stroke-width="3.6"/><path d="M226 384c-2 8-2 16 2 22M262 390c-2 8-2 16 2 22M298 392c-2 8-2 14 2 20" fill="none" stroke="#0E456B" stroke-width="1.4"/><path d="M176 404c-26 6-46-8-46-30 0-20 18-32 38-28 18 4 26 22 20 40z" fill="#9EE6FF" stroke="#0E456B" stroke-width="3.6"/><path d="M146 360c-8-12-2-26 10-26 10 0 14 10 12 22" fill="#9EE6FF" stroke="#0E456B" stroke-width="3"/><path d="M150 380c8 4 18 4 26 0M148 392c8 3 16 3 22 0" fill="none" stroke="#0E456B" stroke-width="1.4"/><path d="M110 330c-10 10-14 24-12 38M96 316c-14 14-20 36-16 58M120 420l-8 14M134 430l-4 16" fill="none" stroke="#0E456B" stroke-width="2.2"/></g></g></svg></div></div></div>
+    <div id="shot5-caps">
+      <div id="shot5-cap1" class="cap clip" data-start="0.500" data-duration="2.000" data-track-index="2"><div class="cap-in"><p class="who" style="color:#9EE6FF">NORA</p><p class="line" style="color:#9EE6FF">you could&#x27;ve sent a signal.</p></div></div>
+      <div id="shot5-cap2" class="cap clip" data-start="2.500" data-duration="4.221" data-track-index="2"><div class="cap-in"><p class="who" style="color:#FFC194">OTTO</p><p class="line" style="color:#FFC194">i blink my light. every night. you never blink back.</p></div></div>
+      <div id="shot5-cap3" class="cap clip" data-start="6.721" data-duration="2.600" data-track-index="2"><div class="cap-in"><p class="who" style="color:#9EE6FF">NORA</p><p class="line" style="color:#9EE6FF">i thought you were the smoke alarm.</p></div></div>
+      <div id="shot5-cap4" class="cap clip" data-start="9.321" data-duration="1.960" data-track-index="2"><div class="cap-in"><p class="paren">(long squeak of glass)</p></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#shot5-cam", { scale: 1 }, { scale: 1.035, duration: 11.321, ease: "none" }, 0);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 0.000);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 0.125);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 0.250);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 0.375);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 0.500);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 0.625);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 0.750);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 0.875);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 1.000);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 1.125);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 1.250);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 1.375);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 1.500);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 1.625);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 1.750);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 1.875);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 2.000);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 2.125);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 2.250);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 2.375);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 2.500);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 2.625);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 2.750);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 2.875);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 3.000);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 3.125);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 3.250);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 3.375);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 3.500);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 3.625);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 3.750);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 3.875);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 4.000);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 4.125);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 4.250);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 4.375);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 4.500);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 4.625);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 4.750);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 4.875);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 5.000);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 5.125);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 5.250);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 5.375);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 5.500);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 5.625);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 5.750);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 5.875);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 6.000);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 6.125);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 6.250);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 6.375);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 6.500);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 6.625);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 6.750);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 6.875);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 7.000);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 7.125);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 7.250);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 7.375);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 7.500);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 7.625);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 7.750);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 7.875);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 8.000);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 8.125);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 8.250);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 8.375);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 8.500);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 8.625);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 8.750);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 8.875);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 9.000);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 9.125);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 9.250);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 9.375);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 9.500);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 9.625);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 9.750);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 9.875);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 10.000);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 10.125);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 10.250);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 10.375);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 10.500);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 10.625);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 10.750);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 10.875);
+    tl.set("#shot5-noise", { attr: { seed: 7 } }, 11.000);
+    tl.set("#shot5-noise", { attr: { seed: 19 } }, 11.125);
+    tl.set("#shot5-noise", { attr: { seed: 1 } }, 11.250);
+    tl.fromTo("#shot5-cap1 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 0.500);
+    tl.fromTo("#shot5-cap2 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 2.500);
+    tl.fromTo("#shot5-cap3 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 6.721);
+    tl.fromTo("#shot5-cap4 .cap-in", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.18, ease: "power3.out" }, 9.321);
+    window.__timelines["shot5"] = tl;
+  </script>
+</template>
